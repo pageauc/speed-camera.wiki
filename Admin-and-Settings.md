@@ -1,5 +1,3 @@
-There is a built in menu driven interface to manage speed-cam operation, settings and utilities
-
 ### menubox.sh
 You can use menubox.sh to manage most aspects of running speed-cam.py.  To run menubox.sh from logged in SSH or RPI desktop terminal session perform the following commands
 
