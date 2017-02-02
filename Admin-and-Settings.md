@@ -5,6 +5,7 @@ You can use menubox.sh to manage most aspects of running speed-cam.py.  To run m
     ./menubox.sh
 
 Screen shot of speed-cam main menu   
+***Note*** If you do not get menu box lines displayed in a putty SSH session. Open the top left putty window icon and select, Change Settings, Window, Translation, UTF-8 from pull down menu, then apply.  To make this the default putty, prior to apply select session, default then apply.    
 ![menubox main menu](https://github.com/pageauc/rpi-speed-camera/blob/master/menubox.png)
 
 use up/down arrows or select menu letter option on keyboard then enter to select menu.  Alteratively
