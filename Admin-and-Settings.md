@@ -1,7 +1,20 @@
 There is a built in menu driven interface to manage speed-cam operation, settings and utilities
 
 ### menubox.sh
+You can use menubox.sh to manage most aspects of running speed-cam.py.  To run menubox.sh from logged in SSH or RPI desktop terminal session perform the following commands
 
     cd ~/rpi-speed-camera
     ./menubox.sh
 
+Screen shot of speed-cam main menu
+[menubox main menu](https://github.com/pageauc/rpi-speed-camera/blob/master/menubox.png)
+
+### Configuration Settings  
+Variable values are stored in the config.py file and are imported
+when speed-cam.py is run.  Use the nano editor to modify these settings
+per the comments.  Most settings should be OK and should not need to be
+changed. Others may need to be fine tuned.  The openCV settings most
+likely won't need to be changed unless you are familiar with them.
+
+Note if log_data_to_file is set it will save tracking data to a .csv file
+in the same folder as speed-cam.py  eg speed-cam.csv 
