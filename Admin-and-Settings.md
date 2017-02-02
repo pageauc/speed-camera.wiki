@@ -7,6 +7,9 @@ You can use menubox.sh to manage most aspects of running speed-cam.py.  To run m
 Screen shot of speed-cam main menu   
 ![menubox main menu](https://github.com/pageauc/rpi-speed-camera/blob/master/menubox.png)
 
+use up/down arrows or select menu letter option on keyboard then enter to select menu.  Alteratively
+you can highlight menu item and press tab then select.
+
 ### Configuration Settings  
 Variable values are stored in the config.py file and are imported
 when speed-cam.py is run.  Use the nano editor to modify these settings
