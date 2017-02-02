@@ -1,5 +1,6 @@
 Welcome to the rpi-speed-camera wiki!
 
+This wiki will explain installation and operation of the rpi-speed-camera object motion speed tracking program.
 
 [Wiki Home](https://github.com/pageauc/rpi-speed-camera/wiki)     
 [Description](https://github.com/pageauc/rpi-speed-camera/wiki/Program-Description)   
@@ -7,5 +8,5 @@ Welcome to the rpi-speed-camera wiki!
 [How to Run](https://github.com/pageauc/rpi-speed-camera/wiki/How-to-Run)    
 [Settings and Admin](https://github.com/pageauc/rpi-speed-camera/wiki/Admin-and-Settings)  
 
-
+Admin speed-cam easier using menubox.sh
 ![menubox main menu](https://github.com/pageauc/rpi-speed-camera/blob/master/menubox.png)
