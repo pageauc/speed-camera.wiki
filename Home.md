@@ -7,7 +7,7 @@ This wiki will explain installation and operation of the rpi-speed-camera object
 [Installation](https://github.com/pageauc/rpi-speed-camera/wiki/Prerequisites-and-Install)   
 [How to Run](https://github.com/pageauc/rpi-speed-camera/wiki/How-to-Run)    
 [Settings and Admin](https://github.com/pageauc/rpi-speed-camera/wiki/Admin-and-Settings)  
-[Calibration](https://github.com/pageauc/rpi-speed-camera/wiki/Calibrate-Camera-for-Distance)
+[Calibration](https://github.com/pageauc/rpi-speed-camera/wiki/Calibrate-Camera-for-Distance)   
 [Github Repo](https://github.com/pageauc/rpi-speed-camera)
 
 Admin speed-cam easier using menubox.sh   
