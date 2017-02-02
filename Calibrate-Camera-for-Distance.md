@@ -37,12 +37,4 @@ IMAGE_VIEW_FT = (CAMERA_WIDTH * Ref_Obj_ft) / num_px_for_Ref_Object
 
 eg (320 * 18) / 80 = 72
   
-### Configuration Settings  
-Variable values are stored in the config.py file and are imported
-when speed-cam.py is run.  Use the nano editor to modify these settings
-per the comments.  Most settings should be OK and should not need to be
-changed. Others may need to be fine tuned.  The openCV settings most
-likely won't need to be changed unless you are familiar with them.
 
-Note if log_data_to_file is set it will save tracking data to a .csv file
-in the same folder as speed-cam.py  eg speed-cam.csv 
