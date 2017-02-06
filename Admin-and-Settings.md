@@ -20,8 +20,8 @@ likely won't need to be changed unless you are familiar with them.
 
 To accommodate different raspberry pi's there are two template files called.  The default setting uses the 720 config.py
 
-* config.py.720  - This takes a 720p HD video stream and 1280x720 speed images that works best with a quad core RPI
-* config.py.240  - This takes 240p SD video stream and 320x240 speed images that works best with a single core RPI
+* [config.py.720](https://github.com/pageauc/rpi-speed-camera/blob/master/config.py.720)  - This takes a 720p HD video stream and 1280x720 speed images that works best with a quad core RPI
+* [config.py.240](https://github.com/pageauc/rpi-speed-camera/blob/master/config.py.240)  - This takes 240p SD video stream and 320x240 speed images that works best with a single core RPI
   
 To replace existing config.py with one of the templates above, from a logged in SSH or terminal session
 
