@@ -40,7 +40,6 @@ This would be for an 18 ft vehicle with 80 px hatch marks and 1280 px image widt
 
 This would be for an 18 ft vehicle with 320 px hatch marks and 1280 px image width   
 (1280 * 18) / 320 = 72  
-   
-Post GitHub issue if you have problems
-Good Luck Claude ....
+
+[How to View Speed Data](https://github.com/pageauc/rpi-speed-camera/wiki/How-to-View-Data)   
 
