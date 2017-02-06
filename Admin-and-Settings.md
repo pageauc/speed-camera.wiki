@@ -31,7 +31,7 @@ To replace existing config.py with one of the templates above, from a logged in 
 
 or 
 
-    cp config.py.720 config.p
+    cp config.py.720 config.py
 
 Note if log_data_to_file is set it will save tracking data to a speed-cam.csv file
 in the same folder as speed-cam.py  eg speed-cam.csv This file is used for generating web pages using the makehtml.py script.
