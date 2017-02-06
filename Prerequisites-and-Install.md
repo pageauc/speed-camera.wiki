@@ -10,7 +10,7 @@ A quad core processor will greatly improve performance and uses default 720 sett
     
 ***IMPORTANT*** - Review settings in config.py file and edit variables with nano or menubox.sh Settings menu as required.
 You will need to perform a [calibration](https://github.com/pageauc/rpi-speed-camera/wiki/Calibrate-Camera-for-Distance) to set the correct value for IMAGE_VIEW_FT variable based on the distance from camera to objects being measured for speed.  
-See [YouTube Video](https://youtu.be/eRi50BbJUro) and this Readme.md below or [Wiki](https://github.com/pageauc/rpi-speed-camera/wiki) for more details. 
+See [YouTube Video](https://youtu.be/eRi50BbJUro) or [How to Calibrate](https://github.com/pageauc/rpi-speed-camera/wiki/Calibrate-Camera-for-Distance).  See [Wiki](https://github.com/pageauc/rpi-speed-camera/wiki) for more details. 
 
 ### Quick Install   
 Easy Install of speed-cam onto a Raspberry Pi Computer with latest Raspbian. 
@@ -21,7 +21,7 @@ From a computer logged into the RPI via ssh(Putty) session use mouse to highligh
 Then select ssh(Putty) window, mouse right click, paste.  The command should 
 download and execute the github speed-install.sh script for rpi-speed-camera object(vehicle) speed tracker.  
 This install can also be done directly on an Internet connected Raspberry Pi via a console or desktop terminal session and web browser.      
-Note - a raspbian apt-get update and upgrade will be performed as part of install 
+***Note*** - a raspbian apt-get update and upgrade will be performed as part of install 
 so it may take some time if these are not up-to-date
 
 #### or Manual Install   
