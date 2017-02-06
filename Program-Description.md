@@ -18,7 +18,7 @@ pixel length and speed reported.  Motion detection is
 restricted between y_upper, y_lower, x_left, x_right variables (road or area of interest).
 If a track is longer than track_len_trig variable then average speed will be 
 calculated (based on IMAGE_VIEW_FT variable) and a speed photo will be
-taken and saved in an images folder. If log_data_to_file=True then a
+taken and saved in an images folder. If config.py variable log_data_to_file=True then a
 speed-cam.csv file will be created/updated with event data stored in
 CSV (Comma Separated Values) format. This can be imported into a spreadsheet.
 
