@@ -12,7 +12,7 @@ then start speed-cam.py
 
 When motion is being tracked the detailed logging information will be displayed.
 
-#### View OpenCV Video Window
+### View OpenCV Video Window
 
 The opencv video window needs to run from the Raspberry Pi GUI Desktop.  This can be done from an attached monitor or using a remote VNC session from another computer on the network.
 
