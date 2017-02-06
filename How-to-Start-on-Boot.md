@@ -47,3 +47,6 @@ Add the following example entry to run makehtml.py every five (5) minutes
 Verify that the crontab entry is working.  You can also temporarily redirect output to a file instead of null
 
     */5 * * * * su pi -c "python /home/pi/rpi-speed-camera/makehtml.py > /home/pi/rpi-speed-camera/makehtml.log"
+
+[Github Repo](https://github.com/pageauc/rpi-speed-camera)
+
