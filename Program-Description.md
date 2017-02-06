@@ -17,7 +17,7 @@ restricted between y_upper and y_lower variables (road or area of interest).
 If a track is longer than track_len_trig variable then average speed will be 
 calculated (based on IMAGE_VIEW_FT variable) and a speed photo will be
 taken and saved in an images folder. If log_data_to_file=True then a
-speed2.csv file will be created/updated with event data stored in
+speed-cam.csv file will be created/updated with event data stored in
 CSV (Comma Separated Values) format. This can be imported into a spreadsheet.
 
 [How to Install](https://github.com/pageauc/rpi-speed-camera/wiki/Prerequisites-and-Install) 
