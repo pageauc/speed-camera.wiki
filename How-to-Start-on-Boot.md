@@ -34,4 +34,12 @@ To stop the speed-cam and or webserver background task.
 
 You can also do this using [menubox.sh](https://github.com/pageauc/rpi-speed-camera/wiki/Admin-and-Settings)
 
+###Automate makehtml.py
 
+If you are running speed-cam.py and webserver.py as background tasks on boot, you may wish to automate creation of web pages by adding makehtml.py to a crontab entry per the following
+
+    crontab -e
+    
+Add the following example entry to run makehtml.py every five (5) minutes
+
+    */5 * * * * su pi -c "python /home/pi/rpi-speed-camera/makehtml.py > /dev/null"
