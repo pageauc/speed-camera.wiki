@@ -59,3 +59,4 @@ other variables as desired.
 Use the calibrate option and follow instructions below to calculate an accurate
 value for IMAGE_VIEW_FT variable in the speed_settings.py
 
+[How to Change Settings](https://github.com/pageauc/rpi-speed-camera/wiki/Admin-and-Settings) 
