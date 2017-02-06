@@ -28,7 +28,9 @@ To replace existing config.py with one of the templates above, from a logged in 
     cd ~/rpi-speed-camera
     cp config.py config.py.bak
     cp config.py.240 config.py
+
 or 
+
     cp config.py.720 config.p
 
 Note if log_data_to_file is set it will save tracking data to a speed-cam.csv file
