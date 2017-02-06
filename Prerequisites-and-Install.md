@@ -8,7 +8,7 @@ earlier will work OK. If you experience slow performance with a single core comp
 
 A quad core processor will greatly improve performance and uses default 720 settings. Due to threading, a recent version of Raspbian Jessie operating system is recommended.  Speed-cam.py has been tested and runs using python3 and opencv3
     
-IMPORTANT - Review settings in config.py file and edit variables with nano or menubox.sh Settings menu as required.
+***IMPORTANT*** - Review settings in config.py file and edit variables with nano or menubox.sh Settings menu as required.
 You will need to perform a [calibration](https://github.com/pageauc/rpi-speed-camera/wiki/Calibrate-Camera-for-Distance) to set the correct value for IMAGE_VIEW_FT variable based on the distance from camera to objects being measured for speed.  
 See video and this Readme.md below or [Wiki](https://github.com/pageauc/rpi-speed-camera/wiki) for more details. 
 
