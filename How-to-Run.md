@@ -1,3 +1,13 @@
+### menubox.sh
+
+If you do not wish to see speed camera verbose tracking data you can run [menubox.sh](https://github.com/pageauc/rpi-speed-camera/wiki/Admin-and-Settings)
+
+### How to Run and view verbose log messages.
+Edit config.py and verify variable verbose = True
+
+    cd ~/rpi-speed-camera
+    ./speed-cam.py
+
 ### How to Run    
 To run speed-cam.py as a background task or on boot from /etc/rc.local then
 
@@ -48,3 +58,4 @@ other variables as desired.
 
 Use the calibrate option and follow instructions below to calculate an accurate
 value for IMAGE_VIEW_FT variable in the speed_settings.py
+
