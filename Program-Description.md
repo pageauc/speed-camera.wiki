@@ -19,7 +19,8 @@ There is a [menu driven admin tool](https://github.com/pageauc/rpi-speed-camera/
 The program will detect motion in the field of view and use opencv to calculate
 the largest contour and return its x,y coordinate.  Motion is tracked for a specified
 pixel length and speed reported.  Motion detection is
-restricted between y_upper, y_lower, x_left, x_right variables (road or area of interest).
+restricted between y_upper, y_lower, x_left, x_right variables (rectangle area of road or area of interest).
+Only motion within this rectangle is tracked.
 If a track is longer than track_len_trig variable then average speed will be 
 calculated (based on IMAGE_VIEW_FT variable) and a speed photo will be
 taken and saved in an images folder. If config.py variable log_data_to_file=True then a
