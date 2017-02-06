@@ -5,14 +5,15 @@ To Calibrate IMAGE_VIEW_FT variable perform the following
 
 * Setup the RPI camera to point to the view to be monitored.
 * Login to RPI using SSH or desktop terminal session and cd to rpi-speed-camera folder
-* Use nano to edit config.py. Edit variable calibrate=True  ctl-x y to save
-* Start speed-cam.py eg python ./speed-cam.py
-* Motion will automatically be detected and calibration images will be
-  put in images folder with prefix calib-
-* Monitor progress and calibration images. Press ctrl-c to Quit when done. 
-* Adjust the y_upper and y_lower variables to cover the road area.  Note
+* Run ./menubox.sh or nano config.py and Edit variable calibrate=True  ctl-x y to save
+* Adjust the y_upper and y_lower variables to cover the motion monitor area.  Note
   image 0,0 is the top left hand corner and values are in pixels.  Do not
-  exceed the CAMERA_HEIGHT default 240 value  
+  exceed the CAMERA_HEIGHT default image values  
+* Start speed-cam.py eg python ./speed-cam.py using menubox.sh or from command line
+* Motion will automatically be detected and calibration images will be
+  saved in images folder with prefix calib-
+* Use menubox.sh to run makehtml.py periodically, ensure webserver is running then view calibration images from web browser.
+* Monitor progress by checking the speed-cam.csv file and calibration images in images folder. Press ctrl-c to Quit speed-cam.py when done. 
 * Open calibration images with an image viewer program and use hash marks to
   record pixels for vehicle length
   Note each division is 10 pixels.  I use filezilla to transfer files to/from
