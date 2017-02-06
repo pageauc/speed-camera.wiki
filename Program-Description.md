@@ -13,7 +13,7 @@ using python2 or python3 and associated opencv version.
 ***Note*** opencv3 requires install
 from source.  I have a whiptail menu driven script to automate download, dependencies install, cmake and compile of opencv3, if you are interested enter a [github issue for this rpi-speed-camera repo](https://github.com/pageauc/rpi-speed-camera/issues)
 
-There is a [menu driven admin tool](https://github.com/pageauc/rpi-speed-camera/wiki/Admin-and-Settings)  called menubox.sh that can control most speed camera operations
+There is a [menu driven admin tool](https://github.com/pageauc/rpi-speed-camera/wiki/Admin-and-Settings)  called menubox.sh that can perform most speed camera operations
 
 ### Operation
 The program will detect motion in the field of view and use opencv to calculate
