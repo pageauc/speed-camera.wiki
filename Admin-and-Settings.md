@@ -18,5 +18,18 @@ per the comments.  Most settings should be OK and should not need to be
 changed. Others may need to be fine tuned.  The openCV settings most
 likely won't need to be changed unless you are familiar with them.
 
-Note if log_data_to_file is set it will save tracking data to a .csv file
+To accommodate different raspberry pi's there are two template files called.  The default setting uses the 720 config.py
+
+* config.py.720  - This takes a 720p HD video stream and 1280x720 speed images that works best with a quad core RPI
+* config.py.240  - This takes 240p SD video stream and 320x240 speed images that works best with a single core RPI
+  
+To replace existing config.py with one of the templates above, from a logged in SSH or terminal session
+
+    cd ~/rpi-speed-camera
+    cp config.py config.py.bak
+    cp config.py.240 config.py
+or 
+    cp config.py.720 config.p
+
+Note if log_data_to_file is set it will save tracking data to a speed-cam.csv file
 in the same folder as speed-cam.py  eg speed-cam.csv This file is used for generating web pages using the makehtml.py script.
