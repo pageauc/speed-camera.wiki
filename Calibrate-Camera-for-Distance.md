@@ -23,10 +23,11 @@ To Calibrate IMAGE_VIEW_FT variable perform the following
   to new calculated value.  Also change variable calibrate = False
 * Restart speed_cam.py and monitor console messages.
   Perform a test using a vehicle at a known speed to verify calibration.
-* Make sure y_upper and y_lower variables are correctly set for the area to monitor per the calibration images or opencv desktop window. This will restrict motion detection to area within these variable values.  Make sure top of vehicles is included.
+* Make sure y_upper and y_lower variables are correctly set for the area to monitor per the calibration images or opencv desktop window. This will restrict motion detection to area within these variable values.  Make sure top of object/vehicle(s) is included.
+* When done edit config.py to change variable calibrate=False
   
-Please note that if road is too close and/or vehicles are moving too quickly then
-the camera may not capture motion and/or record vehicle in speed photo.
+Please note that if road/distance to motion is too close and/or moving too quickly then
+the camera may not capture motion and/or record speed on photo.
   
 ### Calibration Formula  
 Use this formula to calculate a value for IMAGE_VIEW_FT
@@ -40,5 +41,6 @@ This would be for an 18 ft vehicle with 80 px hatch marks and 1280 px image widt
 This would be for an 18 ft vehicle with 320 px hatch marks and 1280 px image width   
 (1280 * 18) / 320 = 72  
    
-  
+Post GitHub issue if you have problems
+Good Luck Claude ....
 
