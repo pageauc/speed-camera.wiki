@@ -11,7 +11,7 @@ the largest moving object in the camera view. This program has been tested and r
 using python2 or python3 and associated opencv version.  
 
 ***Note*** opencv3 requires install
-from source.  I have a whiptail menu driven script to automate download, dependencies install, cmake and compile of opencv3, if you are interested enter a [github issue](https://github.com/pageauc/rpi-speed-camera/issues) for this rpi-speed-camera repo
+from source.  I have a whiptail menu driven script to automate download, dependencies install, cmake and compile of opencv3, if you are interested enter a [github issue](https://github.com/pageauc/rpi-speed-camera/issues) for this rpi-speed-camera repo and I can send you a copy.
 
 There is a [menu driven admin tool](https://github.com/pageauc/rpi-speed-camera/wiki/Admin-and-Settings)  called menubox.sh that can perform most speed camera operations
 
