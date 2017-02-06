@@ -50,10 +50,14 @@ The easiest way to view data via a web browser is to use menubox.sh
 * You must have a least 3 csv entries but more is better
 * Once there is csv and associated images run the Web Pages Menu Pick.  This will generate html pages in the html folder.
 * Select and run Start webserver menu pick. On startup it will display a message showing the IP:port required to access the speed-cam,py data.  Write this down.
-* From a computer web browser on the same local area network type the IP:port in the URL box.  If successful you will see the web pages for the speed camera.  You can bookmark the link for future use (assuming the RPI IP address does not change)
+* From a computer web browser on the same local area network type the IP:port Eg 192.168.1.121:8080 or http://192.168.1.121:8080 in the URL box.  If successful you will see the web pages for the speed camera.  Selecting a right pane page link will display data in Left iframe pane.  Click on image to view full size image in new browser tab.
+* You can bookmark the speed camera web link for easier future access (assuming the RPI IP address does not change)
 * To update the display rerun the menubox.sh Web Pages Menu Pick again.  This will update the web pages with any new data and images.
+* You can modify the speed-cam webserver.py settings using the menubox.sh settings menu or by manually editing config.py using nano. webserver variable settings will be near the bottom of the config.py file.
+* When done you can stop the webserver.py and/or speed-cam.py from menubox.sh or exit and log out and the speed camera will continue to collect data after logging out of the ssh or terminal session since menubox.sh will start these processes in the background.  
+* If you want to periodically update the html pages you will need to add a crontab entry to periodically run makehtml.py 
 
-
+[How to Start on Boot]( https://github.com/pageauc/rpi-speed-camera/wiki/How-to-Start-on-Boot) 
 
 
 
