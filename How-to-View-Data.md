@@ -1,5 +1,3 @@
-### How to View Speed Camera Data
-
 ###View console verbose logging
 
 Edit/Review config.py using nano or menubox.sh to verify the following variable settings (defaults) 
