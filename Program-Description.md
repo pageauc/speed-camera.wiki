@@ -11,7 +11,7 @@ the largest moving object in the camera view. This program has been tested and r
 using python2 or python3 and associated opencv version.  Note opencv3 requires install
 from source.  I have a whiptail menu driven script to automate download, dependencies install, cmake and compile of opencv3, if you are interested enter a [github issue for this rpi-speed-camera repo](https://github.com/pageauc/rpi-speed-camera/issues)
 
-####Operation
+### Operation
 The program will detect motion in the field of view and use opencv to calculate
 the largest contour and return its x,y coordinate.  Motion is tracked for a specified
 pixel length and speed reported.  Motion detection is
