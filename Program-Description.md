@@ -1,6 +1,6 @@
 Welcome to the rpi-speed-camera wiki!
 
-#speed-cam.py - RPI Object Speed Tracker
+#speed-cam.py a RPI Object Speed Tracker
 ####A Raspberry Pi Speed Camera using python, openCV, pi-camera, Video Stream
 
 ### Program Description   
