@@ -20,6 +20,8 @@ taken and saved in an images folder. If log_data_to_file=True then a
 speed2.csv file will be created/updated with event data stored in
 CSV (Comma Separated Values) format. This can be imported into a spreadsheet.
 
+[How to Install](https://github.com/pageauc/rpi-speed-camera/wiki/Prerequisites-and-Install) 
+
 ### Links  
 
 * YouTube Speed Camera Video https://youtu.be/eRi50BbJUro
