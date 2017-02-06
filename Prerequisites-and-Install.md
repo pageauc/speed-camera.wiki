@@ -17,12 +17,11 @@ Easy Install of speed-cam onto a Raspberry Pi Computer with latest Raspbian.
 
     curl -L https://raw.github.com/pageauc/rpi-speed-camera/master/speed-install.sh | bash
 
-From a computer logged into the RPI via ssh(Putty) session use mouse to highlight command above, right click, copy.  
-Then select ssh(Putty) window, mouse right click, paste.  The command should 
-download and execute the github speed-install.sh script for rpi-speed-camera object(vehicle) speed tracker.  
-This install can also be done directly on an Internet connected Raspberry Pi via a console or desktop terminal session and web browser.      
-***Note*** - a raspbian apt-get update and upgrade will be performed as part of install 
-so it may take some time if these are not up-to-date
+* From a computer logged into the RPI via ssh(Putty) session use mouse to highlight command above, right click, copy.  
+* Then select ssh(Putty) window, mouse right click, paste.  
+
+The command should download and execute the github speed-install.sh script for rpi-speed-camera object(vehicle) speed tracker. This install can also be done directly on an Internet connected Raspberry Pi via a console or desktop terminal session and web browser.      
+***Note*** - a raspbian apt-get update and upgrade will be performed as part of install so it may take some time if these are not up-to-date
 
 #### or Manual Install   
 From logged in RPI SSH session or console terminal perform the following.
