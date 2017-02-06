@@ -14,9 +14,8 @@ To Calibrate IMAGE_VIEW_FT variable perform the following
   saved in images folder with prefix calib-
 * Use menubox.sh to run makehtml.py periodically, ensure webserver is running then view calibration images from web browser.
 * Monitor progress by checking the speed-cam.csv file and calibration images in images folder. Press ctrl-c to Quit speed-cam.py when done. 
-* Open calibration images with an image viewer program and use hash marks to
-  record pixels for vehicle length
-  Note each division is 10 pixels.  I use filezilla to transfer files to/from
+* Open calibration images with an image viewer program or using a web browser. Use hash marks to
+  record pixels for vehicle length. Note each division is 10 pixels.  I use filezilla to transfer files to/from
   my PC and the RPI using sftp protocol and the RPI IP address.
 * Use formula below to calculate a value for IMAGE_VIEW_FT variable   
   You should use several photos to confirm and average results.
@@ -24,9 +23,7 @@ To Calibrate IMAGE_VIEW_FT variable perform the following
   to new calculated value.  Also change variable calibrate = False
 * Restart speed_cam.py and monitor console messages.
   Perform a test using a vehicle at a known speed to verify calibration.
-* Make sure y_upper and y_lower variables are correctly set for the area to
-  monitor. This will restrict motion detection to area between these variable
-  values.  Make sure top of vehicles is included.
+* Make sure y_upper and y_lower variables are correctly set for the area to monitor per the calibration images or opencv desktop window. This will restrict motion detection to area within these variable values.  Make sure top of vehicles is included.
   
 Please note that if road is too close and/or vehicles are moving too quickly then
 the camera may not capture motion and/or record vehicle in speed photo.
@@ -36,6 +33,12 @@ Use this formula to calculate a value for IMAGE_VIEW_FT
  
 IMAGE_VIEW_FT = (CAMERA_WIDTH * Ref_Obj_ft) / num_px_for_Ref_Object
 
-eg (320 * 18) / 80 = 72
+Eg 
+This would be for an 18 ft vehicle with 80 px hatch marks and 1280 px image width   
+(320 * 18) / 80 = 72 
+
+This would be for an 18 ft vehicle with 320 px hatch marks and 1280 px image width   
+(1280 * 18) / 320 = 72  
+   
   
 
