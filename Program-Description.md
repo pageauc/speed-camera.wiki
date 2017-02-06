@@ -24,7 +24,7 @@ CSV (Comma Separated Values) format. This can be imported into a spreadsheet.
 
 The results are recorded on speed photos and optionally in a CSV data file that can be
 imported to a spreadsheet or other program for additional processing.  The CSV data 
-can also used to creating web pages that can be viewed on web browser from another computer on the same network.  
+can also be used to creating web pages that can be [viewed on a web browser](https://github.com/pageauc/rpi-speed-camera/wiki/How-to-View-Data) from another computer on the same network.  
 
 [How to Install](https://github.com/pageauc/rpi-speed-camera/wiki/Prerequisites-and-Install) 
 
