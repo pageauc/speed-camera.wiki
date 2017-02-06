@@ -5,7 +5,7 @@
 [How to Run](https://github.com/pageauc/rpi-speed-camera/wiki/How-to-Run)  
 [How to Change Settings](https://github.com/pageauc/rpi-speed-camera/wiki/Admin-and-Settings)  
 [How to Calibrate](https://github.com/pageauc/rpi-speed-camera/wiki/Calibrate-Camera-for-Distance)    
-[How to View Camera Data](https://github.com/pageauc/rpi-speed-camera/wiki/How-to-View-Data)      
+[How to View Speed Data](https://github.com/pageauc/rpi-speed-camera/wiki/How-to-View-Data)      
 [How to Start on Boot]( https://github.com/pageauc/rpi-speed-camera/wiki/How-to-Start-on-Boot)   
 [Github Repo](https://github.com/pageauc/rpi-speed-camera)
 
