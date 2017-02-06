@@ -31,6 +31,32 @@ The opencv video windows should open and display the camera view with the motion
 
 When done reviewing camera video highlight the main video window and press q or press ctrl-c in the terminal window
 
-It is recommended this be used for trouble shooting only since it will slow performance.
+It is recommended GUI desktop method be used for trouble shooting only since it will slow performance especially when using a VNC remote session.
 
 ###View using Web Browser
+
+You can view data on another computer connected to the same local area network (LAN) as the RPI running speed-cam.py or from the RPI running speed-cam.py via the RPI desktop web browser.
+The easiest way to view data via a web browser is to use menubox.sh 
+
+* Open SSH or desktop terminal session.
+* Start menubox.sh
+
+    cd ~/rpi-speed-camera
+    ./menubox.sh
+
+^ Check settings to make sure variable log_data_to_file = True  (default)
+* From the menu Start speed-cam.py and capture speed data. A PID will be indicate process is running.
+* Run the View CSV menu pick to review contents of the speed-cam.csv file
+* You must have a least 3 csv entries but more is better
+* Once there is csv and associated images run the Web Pages Menu Pick.  This will generate html pages in the html folder.
+* Select and run Start webserver menu pick. On startup it will display a message showing the IP:port required to access the speed-cam,py data.  Write this down.
+* From a computer web browser on the same local area network type the IP:port in the URL box.  If successful you will see the web pages for the speed camera.  You can bookmark the link for future use (assuming the RPI IP address does not change)
+* To update the display rerun the menubox.sh Web Pages Menu Pick again.  This will update the web pages with any new data and images.
+
+
+
+
+
+
+    
+ 
