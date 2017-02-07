@@ -40,13 +40,13 @@ If you are running speed-cam.py and webserver.py as background tasks on boot, yo
 
     crontab -e
     
-Add the following example entry to run makehtml.py every five (5) minutes
+Add the following example entry to run makehtml.py every fifteen (15) minutes
 
-    */5 * * * * su pi -c "python /home/pi/rpi-speed-camera/makehtml.py > /dev/null"
+    */15 * * * * /home/pi/rpi-speed-camera/makehtml.py > /dev/null
 
 Verify that the crontab entry is working.  You can also temporarily redirect output to a file instead of null
 
-    */5 * * * * su pi -c "python /home/pi/rpi-speed-camera/makehtml.py > /home/pi/rpi-speed-camera/makehtml.log"
+    */15 * * * * /home/pi/rpi-speed-camera/makehtml.py > /home/pi/rpi-speed-camera/makehtml.log
 
 [Github Repo](https://github.com/pageauc/rpi-speed-camera)
 
