@@ -30,6 +30,7 @@ the camera may not capture motion and/or record speed on photo.
   
 ### Calibration Formula  
 Use this formula to calculate a value for IMAGE_VIEW_FT
+***NOTE*** Ref_Obj_ft is the actual length in feet of the vehicle in calibration image(s)
  
 IMAGE_VIEW_FT = (CAMERA_WIDTH * Ref_Obj_ft) / num_px_for_Ref_Object
 
