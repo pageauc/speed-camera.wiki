@@ -18,7 +18,7 @@ To Calibrate IMAGE_VIEW_FT variable perform the following
   record pixels for vehicle length. Note each division is 10 pixels.  I use filezilla to transfer files to/from
   my PC and the RPI using sftp protocol and the RPI IP address.
 * Use formula below to calculate a value for IMAGE_VIEW_FT variable   
-  You should use several photos to confirm and average results.
+  You should use several photos to confirm and average results. You will need to know the actual lengths of vehicles in the calibration images for use in the formula below.  This will normally be between 13 and 21 feet for cars and/or light trucks.
 * Use nano to edit the config.py and change IMAGE_VIEW_FT variable value
   to new calculated value.  Also change variable calibrate = False
 * Restart speed_cam.py and monitor console messages.
