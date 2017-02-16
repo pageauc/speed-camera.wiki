@@ -6,9 +6,9 @@ To Calibrate IMAGE_VIEW_FT variable perform the following
 * Setup the RPI camera to point to the view to be monitored.
 * Login to RPI using SSH or desktop terminal session and cd to rpi-speed-camera folder
 * Run ./menubox.sh or nano config.py and Edit variable calibrate=True  ctl-x y to save
-* Adjust the y_upper and y_lower variables to cover the motion monitor area.  Note
+* Adjust the y_upper, y_lower, x_left and x_right variables to cover the motion monitor area.  Note
   image 0,0 is the top left hand corner and values are in pixels.  Do not
-  exceed the CAMERA_HEIGHT default image values  
+  exceed the CAMERA_HEIGHT default image size width, height values.  Make sure track_length will fit between x_left and   x_right 
 * Start speed-cam.py eg python ./speed-cam.py using menubox.sh or from command line
 * Motion will automatically be detected and calibration images will be
   saved in images folder with prefix calib-
