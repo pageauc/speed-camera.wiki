@@ -1,5 +1,5 @@
 ### Calibration Procedure   
-speed-cam.py needs to be calibrated in order to display a correct speed.  If you can measure a vehicle/object using a tape measure or reference make and model lengths here http://www.automobiledimension.com/
+speed-cam.py needs to be calibrated in order to display a correct speed.  Measure vehicle/object using a tape measure or reference make and model lengths here http://www.automobiledimension.com/
 
 To Calibrate cal_obj_px and cal_obj_mm variables perform the following
 
