@@ -7,7 +7,7 @@ Edit/Review config.py using nano or menubox.sh to verify the following variable 
 
 then start speed-cam.py 
 
-    cd ~/rpi-speed-camera
+    cd ~/rpi-speed-camera   
     ./speed-cam.py
 
 When motion is being tracked the detailed logging information will be displayed.
@@ -18,14 +18,14 @@ The opencv video window needs to run from the Raspberry Pi GUI Desktop.  This ca
 
 Edit/Review config.py using nano or menubox.sh to verify the following variable settings (defaults) 
 
-    gui_window_on = True
-    show_thresh_on = True 
-    show_crop_on = False    (This is a color motion crop area and is optional)
+    gui_window_on = True    
+    show_thresh_on = True    
+    show_crop_on = False    (This is a color motion crop area and is optional)    
  
 From the Raspberry Pi desktop open a terminal session.  In the terminal session run speed-cam.py per the following
 
-    cd ~/rpi-speed-camera
-    ./speed-cam.py
+    cd ~/rpi-speed-camera    
+    ./speed-cam.py    
 
 The opencv video windows should open and display the camera view with the motion area displayed in a stationary line box. When motion is being tracked it will be highlighted with a moving box (default) or center circle.  See config.py motion settings for other variables to control text size etc.
 
@@ -41,8 +41,8 @@ The easiest way to view data via a web browser is to use menubox.sh
 * Open SSH or desktop terminal session.
 * Start menubox.sh
 
-    cd ~/rpi-speed-camera
-    ./menubox.sh
+    cd ~/rpi-speed-camera    
+    ./menubox.sh    
 
 ^ Check settings to make sure variable log_data_to_file = True  (default)
 * From the menu Start speed-cam.py and capture speed data. A PID will be indicate process is running.
