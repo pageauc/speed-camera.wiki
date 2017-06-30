@@ -1,4 +1,4 @@
-###View Console Verbose Logging
+### View Console Verbose Logging
 
 Edit/Review config.py using nano or menubox.sh to verify the following variable settings (defaults) 
 
@@ -33,7 +33,7 @@ When done reviewing camera video highlight the main video window and press q or 
 
 It is recommended GUI desktop method be used for trouble shooting only since it will slow performance especially when using a VNC remote session.
 
-###View Using Web Browser
+### View Using Web Browser
 
 You can view data on another computer connected to the same local area network (LAN) as the RPI running speed-cam.py or from the RPI running speed-cam.py via the RPI desktop web browser.
 The easiest way to view data via a web browser is to use menubox.sh 
