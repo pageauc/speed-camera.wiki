@@ -36,7 +36,7 @@ can also be used to creating web pages that can be [viewed on a web browser](htt
 ### Links  
 
 * YouTube Speed Camera Demo Video https://youtu.be/eRi50BbJUro
-* YouTube Speed Lapse A Day on the Street Video https://youtu.be/-xdB_x_CbC8 
+* YouTube Speed Lapse Video - A Day on the Street https://youtu.be/-xdB_x_CbC8 
 * Speed Camera RPI Forum post https://www.raspberrypi.org/forums/viewtopic.php?p=1004150#p1004150
 * YouTube motion-track video https://youtu.be/09JS7twPBsQ
 * YouTube Channel https://www.youtube.com/user/pageaucp 
