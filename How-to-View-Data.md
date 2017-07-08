@@ -35,8 +35,8 @@ It is recommended GUI desktop method be used for trouble shooting only since it 
 
 ### View Using Web Browser
 
-You can view data on another computer connected to the same local area network (LAN) as the RPI running speed-cam.py or from the RPI running speed-cam.py via the RPI desktop web browser.
-The easiest way to view data via a web browser is to use menubox.sh 
+You can view speed images or speed data html pages created by makehtml.py on another computer connected to the same local area network (LAN) as the RPI running speed-cam.py or from the RPI running speed-cam.py via the RPI desktop web browser.
+The easiest way to view images or html web page data via a web browser is to use menubox.sh 
 
 * Open SSH or desktop terminal session.
 * Start menubox.sh
@@ -45,7 +45,9 @@ The easiest way to view data via a web browser is to use menubox.sh
     ./menubox.sh    
 
 ^ Check settings to make sure variable log_data_to_file = True  (default)
-* From the menu Start speed-cam.py and capture speed data. A PID will be indicate process is running.
+* From menubox menu speed-cam.py and capture speed data. A PID will indicate process is running.
+* From menubox menu pick Start Webserver the PID will indicate process is running.
+* You can view images only by entering the web URL:Port indicated in webserver menu pick.  eg 192.168.1.233:8080  (your numbers will be different.
 * Run the View CSV menu pick to review contents of the speed-cam.csv file
 * You must have a least 3 csv entries but more is better
 * Once there is csv and associated images run the Web Pages Menu Pick.  This will generate html pages in the html folder.
