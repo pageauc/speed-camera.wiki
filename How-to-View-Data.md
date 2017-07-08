@@ -33,7 +33,7 @@ When done reviewing camera video highlight the main video window and press q or 
 
 It is recommended GUI desktop method be used for trouble shooting only since it will slow performance especially when using a VNC remote session.
 
-### View Using Web Browser
+### How to View Images and or data from a Web Browser
 
 You can view speed images or speed data html pages created by makehtml.py on another computer connected to the same local area network (LAN) as the RPI running speed-cam.py or from the RPI running speed-cam.py via the RPI desktop web browser.
 The easiest way to view images or html web page data via a web browser is to use menubox.sh 
@@ -48,10 +48,10 @@ The easiest way to view images or html web page data via a web browser is to use
 * From menubox menu speed-cam.py and capture speed data. A PID will indicate process is running.
 * From menubox menu pick Start Webserver the PID will indicate process is running.
 
-#### View speed Images on a Web Browser
+#### View Speed Images on a Web Browser
 * You can view images as they are produced by entering the web URL:Port indicated in webserver menu pick.  eg 192.168.1.233:8080  (your numbers will be different) into the URL bar of a network connected PC/device web browser.  When the page comes up select images menu item in right iframe menu.  A new web page will show the speed images.  Refresh the page to update images.
 
-#### View combined image/data html pages on a Web Browser.
+#### View Combined image/data html pages on a Web Browser.
 * From menubox Run the View CSV menu pick to review contents of the speed-cam.csv file
 * You must have a least 3 csv entries but more is better
 * Once there is csv and associated images run the Web Pages Menu Pick.  This will generate html pages in the html folder.
