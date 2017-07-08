@@ -47,8 +47,12 @@ The easiest way to view images or html web page data via a web browser is to use
 ^ Check settings to make sure variable log_data_to_file = True  (default)
 * From menubox menu speed-cam.py and capture speed data. A PID will indicate process is running.
 * From menubox menu pick Start Webserver the PID will indicate process is running.
-* You can view images only by entering the web URL:Port indicated in webserver menu pick.  eg 192.168.1.233:8080  (your numbers will be different.
-* Run the View CSV menu pick to review contents of the speed-cam.csv file
+
+#### View speed Images on a Web Browser
+* You can view images as they are produced by entering the web URL:Port indicated in webserver menu pick.  eg 192.168.1.233:8080  (your numbers will be different) into the URL bar of a network connected PC/device web browser.  When the page comes up select images menu item in right iframe menu.  A new web page will show the speed images.  Refresh the page to update images.
+
+#### View combined image/data html pages on a Web Browser.
+* From menubox Run the View CSV menu pick to review contents of the speed-cam.csv file
 * You must have a least 3 csv entries but more is better
 * Once there is csv and associated images run the Web Pages Menu Pick.  This will generate html pages in the html folder.
 * Select and run Start webserver menu pick. On startup it will display a message showing the IP:port required to access the speed-cam,py data.  Write this down.
