@@ -5,7 +5,7 @@ Occasionally you may want to track a particular vehicle/object.  It can be diffi
 
 ### How To Run
 1. Copy one or more speed image(s) from media/images to the default search folder media/search
-2. Run ./speed-search.py It will read each /media/search speed image file and perform a search on images in media/images
+2. Run ./speed-search.py It will read each /media/search speed image file and perform a search on all images in the media/images folder
 3. If the config.py variable copy_results_on=True then image match files including the original search file are copied to a subfolder with the same name as the search image filename but without the file extension. 
 4. Results can be reviewed from a web browser by running webserver.py and accessing link for search/subfolder
 
