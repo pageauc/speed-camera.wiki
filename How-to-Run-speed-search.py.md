@@ -1,0 +1,31 @@
+## How to Run speed-search.py
+
+### Introduction
+Occasionally you may want to track a particular vehicle/object.  It can be difficult going through thousands of images.  I wrote this utility to allow searching for similar images that can reduce the total number of files to review. It is not perfect but can be useful.  I find it works pretty will with white vehicles but others not as reliably. 
+
+### How To Run
+1. Copy one or more speed image(s) in media/images to the default search folder media/search
+2. Run ./speed-search.py It will read each /media/search speed image file and perform a search on images in media/images
+3. If the config.py variable copy_results_on=True then image match files including the original search file are copied to a subfolder with the same name as the search image filename but without the file extension. 
+4. Results can be reviewed from a web browser by running webserver.py and accessing link for search/subfolder
+
+### How to Change Settings
+
+You can change search settings by editing the config.py file directly using nano or use the menu driven menubox.sh bash script.  The relavent search variables are listed below.
+
+    search_value = 0.97           # Default = 0.97 Accuracy setting for Image Searches 0=Lowest .99=Highest
+    copy_results_on = True        # Copy matching image files to search_path subfolder (based on search filename minus ext)
+    search_path = 'media/search'  # Put file(s) to search in this folder.
+    MATCH_METHOD = 3             
+
+    # Valid MatchTemplate COMPARE_METHOD Int Values
+    # 0 = cv2.TM_SQDIFF
+    # 1 = cv2.TM_SQDIFF_NORMED
+    # 2 = cv2.TM_CCORR
+    # 3 = cv2.TM_CCORR_NORMED   Default
+    # 4 = cv2.TM_CCOEFF
+    # 5 = cv2.TM_CCOEFF_NORMED
+    # For other comparison methods
+    # see http://docs.opencv.org/3.1.0/d4/dc6/tutorial_py_template_matching.html
+
+(Note: speed-search.py is still under development)
