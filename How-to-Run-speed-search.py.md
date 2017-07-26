@@ -18,7 +18,6 @@ If you get a lot of results for a search then review the output and try increasi
     copy_results_on = True        # Copy matching image files to search_path subfolder (based on search filename minus ext)
     search_path = 'media/search'  # Put file(s) to search in this folder.
     MATCH_METHOD = 3             
-
     # Valid MatchTemplate COMPARE_METHOD Int Values
     # 0 = cv2.TM_SQDIFF
     # 1 = cv2.TM_SQDIFF_NORMED
@@ -27,6 +26,7 @@ If you get a lot of results for a search then review the output and try increasi
     # 4 = cv2.TM_CCOEFF
     # 5 = cv2.TM_CCOEFF_NORMED
     # For other comparison methods
-    # see http://docs.opencv.org/3.1.0/d4/dc6/tutorial_py_template_matching.html
+
+For details on MATCH_METHOD see http://docs.opencv.org/3.1.0/d4/dc6/tutorial_py_template_matching.html
 
 (Note: speed-search.py is still under development)
