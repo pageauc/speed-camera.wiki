@@ -11,8 +11,17 @@ Occasionally you may want to track a particular vehicle/object.  It can be diffi
 
 ### How to Change Settings
 
-You can change search settings by editing the config.py file directly using nano or use the menu driven menubox.sh bash script.  The relavent search variables are listed below.
-If you get a lot of results for a search then review the output and try increasing the search_value variable eg 0.98 or more.  This should reduce the number of results but may also eliminate some positive matches as well.  A little bit of trial and error can be used.  If testing it is recommended that you set variable copy_results_on = False so you can repeat search without having to recopy image file to media/search folder again.  Once you are happy set copy_results_on = True and the results will be copied to a media/search subfolder.  
+You can change search settings by editing the config.py file directly using nano or use the menu driven menubox.sh bash script.  The relevant search variables are listed below.
+
+If you get a lot of results for a search, then review the output and try increasing the search_value variable eg 0.98 or more.  This should reduce the number of results but may also eliminate some positive matches as well.  A little bit of trial and error can be used.  If testing, it is recommended that you set variable 
+
+    copy_results_on=False
+
+so you can repeat search without having to recopy image file to media/search folder again and/or delete the specific media/search/subfolder.  Once you are happy set config.py variable 
+
+    copy_results_on=True
+
+The results images will then be copied to a media/search subfolder for review.  
 
     search_value = 0.97           # Default = 0.97 Accuracy setting for Image Searches 0=Lowest .99=Highest
     copy_results_on = True        # Copy matching image files to search_path subfolder (based on search filename minus ext)
