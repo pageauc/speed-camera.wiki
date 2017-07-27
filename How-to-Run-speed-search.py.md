@@ -11,9 +11,12 @@ Occasionally you may want to track a particular vehicle/object.  It can be diffi
 4. Results can be reviewed from a web browser by running webserver.py and accessing link for search/subfolder
 
 #### Display opencv windows on GUI Desktop
-If you want to view search results directly as speed-search.py is running then.
-1. Edit config.py and set
+If you want to view Target and Searching image results directly as speed-search.py is running then.
+1. Edit config.py using menubox.sh or nano and set
 
+    cd ~/rpi-speed-camera
+    nano config.py
+    # In nano edit the variable below then ctrl-x y to save changes (you can also use menubox.sh)
     gui_window_on = True
 
 2. Access the RPI desktop session via HDMI monitor/TV (make sure a keyboard and mouse are attached) or access via VNC remote session
