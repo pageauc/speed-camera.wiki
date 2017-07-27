@@ -25,7 +25,7 @@ In nano edit the variable below then ctrl-x y to save changes (you can also edit
 3. Make sure there are search images in media/search folder
 4. From the RPI gui desktop open a terminal session then
 
-    cd ~    
+    cd ~/rpi-speed-camera    
     ./speed-search.py
 
 5. speed-search will open and display Target and Searching opencv windows showing the images being searched.  When a MSTCH is found the match image will be displayed for 4 seconds (hard coded in speed-search.py).  The terminal window will also display progress.
