@@ -7,6 +7,7 @@ Occasionally you may want to track a particular vehicle/object.  It can be diffi
 #### Run from SSH or Terminal Session 
 1. Copy one or more speed image(s) from media/images to the default search folder media/search
 2. From SSH or terminal session, Run 
+
     cd ~/rpi-speed-camera    
     ./speed-search.py 
 
