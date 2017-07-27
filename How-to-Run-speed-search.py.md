@@ -16,7 +16,9 @@ If you want to view Target and Searching image results directly as speed-search.
 
     cd ~/rpi-speed-camera
     nano config.py
-    # In nano edit the variable below then ctrl-x y to save changes (you can also use menubox.sh)
+
+In nano edit the variable below then ctrl-x y to save changes (you can also edit variable using menubox.sh)
+
     gui_window_on = True
 
 2. Access the RPI desktop session via HDMI monitor/TV (make sure a keyboard and mouse are attached) or access via VNC remote session
