@@ -6,7 +6,7 @@ Occasionally you may want to track a particular vehicle/object.  It can be diffi
 ### How To Run
 #### Run from SSH or Terminal Session 
 1. Copy one or more speed image(s) from media/images to the default search folder media/search. Make sure an up-to-date speed-cam.csv file is available.
-2. From SSH or terminal session, Run commands below.  speed-search.py will read each /media/search speed image file(s) and perform a search against all images in the media/images folder
+2. From SSH or terminal session, Run commands below.  speed-search.py will read each /media/search speed image file(s) and perform a search against all images in the media/images folder  
 
     cd ~/rpi-speed-camera    
     ./speed-search.py 
@@ -16,7 +16,7 @@ Occasionally you may want to track a particular vehicle/object.  It can be diffi
 
 #### Display opencv windows on GUI Desktop
 If you want to view Target and Searching image results directly as speed-search.py is running then.
-1. Edit config.py using menubox.sh or nano and set
+1. Edit config.py using menubox.sh or nano and set  
 
     cd ~/rpi-speed-camera    
     nano config.py
@@ -27,7 +27,7 @@ In nano edit the variable below then ctrl-x y to save changes (you can also edit
 
 2. Access the RPI desktop session via HDMI monitor/TV (make sure a keyboard and mouse are attached) or access via VNC remote session
 3. Make sure there are search images in media/search folder
-4. From the RPI gui desktop open a terminal session then
+4. From the RPI gui desktop open a terminal session then   
 
     cd ~/rpi-speed-camera    
     ./speed-search.py
@@ -39,11 +39,11 @@ In nano edit the variable below then ctrl-x y to save changes (you can also edit
 
 You can change search settings by editing the config.py file directly using nano or use the menu driven menubox.sh bash script.  The relevant search variables are listed below.
 
-If you get a lot of results for a search, then review the output and try increasing the search_value variable eg 0.98 or more.  This should reduce the number of results but may also eliminate some positive matches as well.  A little bit of trial and error can be used.  If testing, it is recommended that you set variable 
+If you get a lot of results for a search, then review the output and try increasing the search_value variable eg 0.98 or more.  This should reduce the number of results but may also eliminate some positive matches as well.  A little bit of trial and error can be used.  If testing, it is recommended that you set variable   
 
     copy_results_on=False
 
-so you can repeat search without having to recopy image file to media/search folder again and/or delete the specific media/search/subfolder.  Once you are happy set config.py variable 
+so you can repeat search without having to recopy image file to media/search folder again and/or delete the specific media/search/subfolder.  Once you are happy set config.py variable   
 
     copy_results_on=True
 
