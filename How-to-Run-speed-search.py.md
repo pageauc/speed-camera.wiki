@@ -11,7 +11,7 @@ Occasionally you may want to track a particular vehicle/object.  It can be diffi
     cd ~/rpi-speed-camera    
     ./speed-search.py 
 
-3. If the config.py variable copy_results_on=True then image match files including the original search file are copied to a subfolder with the same name as the search image filename but without the file extension. If copy_results_on=False then search is performed but no copying occurs and search image remains in media/search folder.  This is useful for testing various search settings allowing optimizing the result matches.    
+3. If the config.py variable copy_results_on=True then image match files including the original search file are copied to a subfolder with the same name as the search image filename but without the file extension. If copy_results_on=False then search is performed but no copying occurs and search image remains in media/search folder.  This is useful for testing various search settings to optimize search result matches prior to copying.    
 4. Results can be reviewed from a web browser by running webserver.py and accessing link for search/subfolder    
 
 #### Display opencv windows on GUI Desktop
