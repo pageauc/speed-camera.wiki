@@ -6,12 +6,11 @@ Occasionally you may want to track a particular vehicle/object.  It can be diffi
 ### How To Run
 #### Run from SSH or Terminal Session 
 1. Copy one or more speed image(s) from media/images to the default search folder media/search
-2. From SSH or terminal session, Run 
+2. From SSH or terminal session, Run commands below.  speed-search.py will read each /media/search speed image file(s) and perform a search against all images in the media/images folder
 
     cd ~/rpi-speed-camera    
     ./speed-search.py 
 
-It will read each /media/search speed image file(s) and perform a search against all images in the media/images folder
 3. If the config.py variable copy_results_on=True then image match files including the original search file are copied to a subfolder with the same name as the search image filename but without the file extension. If copy_results_on=False then search is performed but no copying occurs and search image remains in media/search folder.  This is useful for testing various search settings allowing optimizing the result matches.    
 4. Results can be reviewed from a web browser by running webserver.py and accessing link for search/subfolder    
 
