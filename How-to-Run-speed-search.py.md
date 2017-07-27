@@ -4,11 +4,13 @@
 Occasionally you may want to track a particular vehicle/object.  It can be difficult going through thousands of images.  I wrote this utility to allow searching for similar images that can reduce the total number of files to review. It is not perfect but can be useful.  I find it works reasonably well with white vehicles but others not as reliably. 
 
 ### How To Run
+#### Run from SSH or Terminal Session 
 1. Copy one or more speed image(s) from media/images to the default search folder media/search
 2. Run ./speed-search.py It will read each /media/search speed image file and perform a search on all images in the media/images folder
 3. If the config.py variable copy_results_on=True then image match files including the original search file are copied to a subfolder with the same name as the search image filename but without the file extension. 
 4. Results can be reviewed from a web browser by running webserver.py and accessing link for search/subfolder
 
+#### Display opencv windows on GUI Desktop
 If you want to view search results directly as speed-search.py is running then.
 1. Edit config.py and set
 
