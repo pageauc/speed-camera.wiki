@@ -14,7 +14,7 @@ Occasionally you may want to track a particular vehicle/object.  It can be diffi
 If you want to view Target and Searching image results directly as speed-search.py is running then.
 1. Edit config.py using menubox.sh or nano and set
 
-    cd ~/rpi-speed-camera
+    cd ~/rpi-speed-camera    
     nano config.py
 
 In nano edit the variable below then ctrl-x y to save changes (you can also edit variable using menubox.sh)
