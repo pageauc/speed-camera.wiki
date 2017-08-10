@@ -5,7 +5,7 @@ Occasionally you may want to track a particular vehicle/object.  It can be diffi
 
 ### How To Run
 #### Run from SSH or Terminal Session 
-1. Copy one or more speed image(s) from media/images to the default search folder media/search. Make sure an up-to-date speed-cam.csv file is available.
+1. Use menubox.sh SEARCH menu pick then SELECT menu pick to copy one or more speed image(s) from media/images to the default search folder media/search. Make sure an up-to-date speed-cam.csv file is available.
 2. From SSH or terminal session, Run commands below.  search-speed.py will read each /media/search speed image file(s) and perform a search against all images in the media/images folder  
 
     cd ~/rpi-speed-camera    
