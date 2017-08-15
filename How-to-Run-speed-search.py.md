@@ -8,7 +8,7 @@ Occasionally you may want to track a particular vehicle/object.  It can be diffi
 1. Use menubox.sh SEARCH menu pick then SELECT menu pick to copy one or more speed image(s) from media/images to the default search folder media/search. Make sure an up-to-date speed-cam.csv file is available.
 2. From SSH or terminal session, Run commands below.  search-speed.py will read each /media/search speed image file(s) and perform a search against all images in the media/images folder  
 
-    cd ~/rpi-speed-camera    
+    cd ~/speed-camera    
     ./search-speed.py 
 
 3. If the config.py variable copy_results_on=True then image match files including the original search file are copied to a subfolder with the same name as the search image filename but without the file extension. If copy_results_on=False then search is performed but no copying occurs and search image remains in media/search folder.  This is useful for testing various search settings to optimize search result matches prior to copying.    
@@ -18,18 +18,18 @@ Occasionally you may want to track a particular vehicle/object.  It can be diffi
 If you want to view Target and Searching image results directly as speed-search.py is running then.
 1. Edit config.py using menubox.sh or nano and set
 
-    cd ~/rpi-speed-camera    
+    cd ~/speed-camera    
     nano search_config.py
 
 In nano edit the variable below then ctrl-x y to save changes (you can also edit variable using menubox.sh)
 
     gui_window_on = True
 
-2. Access the RPI desktop session via HDMI monitor/TV (make sure a keyboard and mouse are attached) or access via VNC remote session
+2. Access the computer desktop session via monitor/TV (make sure a keyboard and mouse are attached) or access via VNC remote session
 3. Make sure there are search images in media/search folder
 4. From the RPI gui desktop open a terminal session then
 
-    cd ~/rpi-speed-camera    
+    cd ~/speed-camera    
     ./search-speed.py
 
 5. search-speed will open and display Target and Searching opencv windows showing the images being searched.  When a MATCH is found the match image will be momentarily displayed for 4 seconds (hard coded in search-speed.py).  The terminal window will also text display progress.
