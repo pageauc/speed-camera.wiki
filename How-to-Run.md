@@ -5,13 +5,13 @@ If you do not wish to see speed camera verbose tracking data you can run [menubo
 ### How to Run and view verbose log messages.
 Edit config.py and verify variable verbose = True
 
-    cd ~/rpi-speed-camera
+    cd ~/speed-camera
     ./speed-cam.py
 
 ### How to Run    
 To run speed-cam.py as a background task or on boot from /etc/rc.local then
 
-    cd ~/rpi-speed-camera
+    cd ~/speed-camera
     ./speed-cam.sh start
     
 or to run on boot edit /etc/rc.local file using nano editor per command below
@@ -20,7 +20,7 @@ or to run on boot edit /etc/rc.local file using nano editor per command below
 
 Then add line below before the exit line then ctrl-x y to save and reboot to test
 
-    /home/pi/rpi-speed-camera/speed-cam.sh start
+    /home/pi/speed-camera/speed-cam.sh start
     exit 0    
     
 Edit the speed-cam.sh script to suit your needs per comments.  
