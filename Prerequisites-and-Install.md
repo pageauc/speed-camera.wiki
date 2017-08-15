@@ -1,6 +1,5 @@
 ### Requirements
-Requires a Raspberry Pi computer with a RPI camera module installed, configured
-and tested to verify it is working. I used a RPI model B2 but a B+ , 3 or 
+Requires a Windows, Unix platform with a web camera or Raspberry Pi computer with a RPI camera module or web camera installed, configured and tested to verify it is working. I used a RPI model B2 but a B+ , 3 or 
 earlier will work OK. If you experience slow performance with a single core computer try replacing config.py with config.py.240 file per commands below
 
     cd ~/rpi-speed-camera
@@ -19,6 +18,8 @@ Easy Install of speed-cam onto a Raspberry Pi Computer with latest Raspbian.
 
 * From a computer logged into the RPI via ssh(Putty) session use mouse to highlight command above, right click, copy.  
 * Then select ssh(Putty) window, mouse right click, paste.  
+
+For Windows access the Speed Camera GitHub page here https://github.com/pageauc/rpi-speed-camera then select the Download button in the top right of the web page.  You can either clone or download a zip file.  For a not RPI unix platform like Debian the bash curl script install should work.
 
 The command should download and execute the github [speed-install.sh](https://github.com/pageauc/rpi-speed-camera/blob/master/speed-install.sh) script for the rpi-speed-camera object speed tracker. This install can also be done directly on an Internet connected Raspberry Pi via a console or desktop terminal session and web browser.      
 ***Note*** - a raspbian apt-get update and upgrade will be performed as part of install so it may take some time if these are not up-to-date
