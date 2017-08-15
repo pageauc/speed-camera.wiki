@@ -3,8 +3,8 @@ IMPORTANT: Change the config.py variable verbose=False to suppress console messa
 
 Make sure the files in rpi-speed-camera folder are all owned by pi before running process in background as user pi.  To change ownership execute the following command
 
-    sudo chown -R pi:pi /home/pi/rpi-speed-camera/*
-    ls -Rl /home/pi/rpi-speed-camera | more
+    sudo chown -R pi:pi /home/pi/speed-camera/*
+    ls -Rl /home/pi/speed-camera | more
 
 To auto launch speed-cam.py and/or webserver.py on boot-up of raspberry pi, perform the following
 
@@ -12,8 +12,8 @@ To auto launch speed-cam.py and/or webserver.py on boot-up of raspberry pi, perf
     
 In nano add the following command to the rc.local file just before the exit 0 command.  This will launch pi-timolo and the webserver in the background running under the pi user (not root).  Note the webserver startup is optional.
 
-    su pi -c "/home/pi/rpi-speed-camera/speed-cam.sh start > /dev/null"
-    su pi -c "/home/pi/rpi-speed-camera/webserver.sh start > /dev/null"
+    su pi -c "/home/pi/speed-camera/speed-cam.sh start > /dev/null"
+    su pi -c "/home/pi/speed-camera/webserver.sh start > /dev/null"
    
 ctrl-x y to save and exit nano editor
 
@@ -28,7 +28,7 @@ Login and check if speed-cam.sh and or webserver is running or verify they are r
 
 To stop the speed-cam and or webserver background task.
 
-    cd ~/rpi-speed-camera
+    cd ~/speed-camera
     ./speed-cam.sh stop 
     ./webserver.sh stop
 
@@ -42,11 +42,11 @@ If you are running speed-cam.py and webserver.py as background tasks on boot, yo
     
 Add the following example entry to run makehtml.py every fifteen (15) minutes
 
-    */15 * * * * /home/pi/rpi-speed-camera/makehtml.py > /dev/null
+    */15 * * * * /home/pi/speed-camera/makehtml.py > /dev/null
 
 Verify that the crontab entry is working.  You can also temporarily redirect output to a file instead of null
 
-    */15 * * * * /home/pi/rpi-speed-camera/makehtml.py > /home/pi/rpi-speed-camera/makehtml.log
+    */15 * * * * /home/pi/speed-camera/makehtml.py > /home/pi/rpi-speed-camera/makehtml.log
 
 [Github Repo](https://github.com/pageauc/rpi-speed-camera)
 
