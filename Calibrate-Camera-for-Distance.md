@@ -3,8 +3,8 @@ speed-cam.py needs to be calibrated in order to display a correct speed.  Measur
 
 To Calibrate cal_obj_px and cal_obj_mm variables perform the following
 
-* Setup the RPI camera to point to the view to be monitored.
-* Login to RPI using SSH or desktop terminal session and cd to rpi-speed-camera folder
+* Setup the speed camera to point to the view to be monitored.
+* Login to RPI using SSH or desktop terminal session and cd to speed-camera folder
 * Use nano to edit config.py.
 * Edit variable calibrate=True
 * if required Adjust the y_upper and y_lower variables to cover the road area. Note image 0,0 is the top left hand corner and values are in pixels. Do not exceed the CAMERA_HEIGHT value
