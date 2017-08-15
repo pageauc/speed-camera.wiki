@@ -1,7 +1,7 @@
 ### menubox.sh
 You can use menubox.sh to manage most aspects of running speed-cam.py and webserver.py.  To run menubox.sh from logged in SSH or RPI desktop terminal session perform the following commands
 
-    cd ~/rpi-speed-camera
+    cd ~/speed-camera
     ./menubox.sh
 
 ***Note*** If you do not get menu box lines displayed in a putty SSH session. Open the top left putty window icon and select, Change Settings, Window, Translation, UTF-8 from pull down menu, then apply.  To make this the default putty, prior to apply select session, default then apply. 
@@ -25,7 +25,7 @@ To accommodate different raspberry pi's there are two template files called.  Th
   
 To replace existing config.py with one of the templates above, from a logged in SSH or terminal session
 
-    cd ~/rpi-speed-camera
+    cd ~/speed-camera
     cp config.py config.py.bak
     cp config.py.240 config.py
 
