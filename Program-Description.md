@@ -4,11 +4,11 @@ Welcome to the rpi-speed-camera wiki!
 #### A Raspberry Pi Speed Camera using python, pi-camera, openCV, Video Stream
 
 ### Program Description   
-This is a raspberry pi computer and picamera openCV object motion speed tracker program.
+This is windows, unix and raspberry pi computer and openCV object motion speed tracker program.
 It is written in python and bash script and uses openCV to detect and track object motion and speed.
 This can used for vehicles or any other moving objects.  It tracks the speed of
 the largest moving object in the camera view. This program has been tested and runs
-using python2 or python3 and associated opencv version.  
+using python2 or python3 and associated opencv version.  For non Raspberry Pi computers you will need a web camera installed.  
 
 ***Note*** opencv3 requires install
 from source.  I have a whiptail menu driven script to automate download, dependencies install, cmake and compile of opencv3, if you are interested enter a [github issue](https://github.com/pageauc/rpi-speed-camera/issues) for this rpi-speed-camera repo and I can send you a copy.
