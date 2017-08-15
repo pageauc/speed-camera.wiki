@@ -7,7 +7,7 @@ Edit/Review config.py using nano or menubox.sh to verify the following variable 
 
 then start speed-cam.py 
 
-    cd ~/rpi-speed-camera   
+    cd ~/speed-camera   
     ./speed-cam.py
 
 When motion is being tracked the detailed logging information will be displayed.
@@ -24,7 +24,7 @@ Edit/Review config.py using nano or menubox.sh to verify the following variable 
  
 From the Raspberry Pi desktop open a terminal session.  In the terminal session run speed-cam.py per the following
 
-    cd ~/rpi-speed-camera    
+    cd ~/speed-camera    
     ./speed-cam.py    
 
 The opencv video windows should open and display the camera view with the motion area displayed in a stationary line box. When motion is being tracked it will be highlighted with a moving box (default) or center circle.  See config.py motion settings for other variables to control text size etc.
@@ -41,7 +41,7 @@ The easiest way to view images or html web page data via a web browser is to use
 * Open SSH or desktop terminal session.
 * Start menubox.sh
 
-    cd ~/rpi-speed-camera    
+    cd ~/speed-camera    
     ./menubox.sh    
 
 ^ Check settings to make sure variable log_data_to_file = True  (default)
