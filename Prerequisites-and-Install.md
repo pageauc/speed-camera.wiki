@@ -1,4 +1,4 @@
-### Requirements
+## Requirements
 Requires a Windows, Unix platform with a web camera or Raspberry Pi computer with a RPI camera module or web camera installed, configured and tested to verify it is working. I used a RPI model B2 but a B+ , 3 or 
 earlier will work OK. If you experience slow performance with a single core computer try replacing config.py with config.py.240 file per commands below
 
@@ -11,7 +11,7 @@ A quad core processor will greatly improve performance and uses default 720 sett
 You will need to perform a [calibration](https://github.com/pageauc/rpi-speed-camera/wiki/Calibrate-Camera-for-Distance) to set the correct value for IMAGE_VIEW_FT variable based on the distance from camera to objects being measured for speed.  
 See [YouTube Video](https://youtu.be/eRi50BbJUro) or [How to Calibrate](https://github.com/pageauc/rpi-speed-camera/wiki/Calibrate-Camera-for-Distance).  See [Wiki](https://github.com/pageauc/rpi-speed-camera/wiki) for more details. 
 
-### Quick Install   
+## Quick Install   
 Easy Install of speed-cam onto a Raspberry Pi Computer with latest Raspbian. 
 
     curl -L https://raw.github.com/pageauc/rpi-speed-camera/master/speed-install.sh | bash
@@ -24,7 +24,7 @@ For Windows access the Speed Camera GitHub page here https://github.com/pageauc/
 The command should download and execute the github [speed-install.sh](https://github.com/pageauc/rpi-speed-camera/blob/master/speed-install.sh) script for the speed camera object speed tracker. This install can also be done directly on an Internet connected Raspberry Pi via a console or desktop terminal session and web browser.      
 ***Note*** - a raspbian apt-get update and upgrade will be performed as part of install so it may take some time if these are not up-to-date
 
-#### or Manual Install   
+### Manual Install   
 From logged in RPI SSH session or console terminal perform the following.
 
     wget https://raw.github.com/pageauc/rpi-speed-camera/master/speed-install.sh
