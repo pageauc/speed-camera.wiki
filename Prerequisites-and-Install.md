@@ -12,7 +12,7 @@ You will need to perform a [calibration](https://github.com/pageauc/rpi-speed-ca
 See [YouTube Video](https://youtu.be/eRi50BbJUro) or [How to Calibrate](https://github.com/pageauc/rpi-speed-camera/wiki/Calibrate-Camera-for-Distance).  See [Wiki](https://github.com/pageauc/rpi-speed-camera/wiki) for more details. 
 
 ## Quick Install   
-Easy Install of speed-cam onto a Raspberry Pi Computer with latest Raspbian. 
+Easy Install of speed-cam onto a Raspberry Pi Computer with latest Raspbian or Debian. 
 
     curl -L https://raw.github.com/pageauc/rpi-speed-camera/master/speed-install.sh | bash
 
@@ -39,3 +39,11 @@ or menubox.sh
     ./menubox.sh
 
 [How to Run](https://github.com/pageauc/rpi-speed-camera/wiki/How-to-Run) 
+
+## Windows or Non RPI Unix Installs
+
+For Windows or Unix computer platforms (non RPI or Debian) ensure you have the most up-to-date python version. For Downloads visit https://www.python.org/downloads
+
+The latest python versions include numpy and recent opencv that is required to run this code. You will also need a USB web cam installed and working. To install this program access the GitHub project page at
+https://raw.github.com/pageauc/cam-track
+and select the green Clone or download zip option. the files will be cloned or zipped to a cam-track folder. You can run the code from console, gui desktop or from python IDLE application.
