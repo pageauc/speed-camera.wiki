@@ -10,7 +10,7 @@ This can be used for vehicles or any other moving objects.  It tracks the speed 
 the largest moving object in the camera view. This program has been tested and runs
 using python2 or python3 and associated opencv 2 or 3 version.  For non Raspberry Pi computers you will need a USB web camera installed.  
 
-***Note*** opencv3 requires install from source.  I have a whiptail menu driven script to automate download, dependencies install, cmake and compile of opencv3, if you are interested see my GitHub project [Whiptail Menu Automated OpenCV 3.0 Compile Script](https://github.com/pageauc/opencv3-setup).
+***Note*** opencv3 requires install from source.  I have a whiptail menu driven script to automate download, dependencies install, cmake and compile of opencv3, if you are interested see my GitHub project [Raspberry Pi Menu Driven OpenCV 3.2.0 Compile from Source Script](https://github.com/pageauc/opencv3-setup).
 
 There is a [menu driven admin tool](https://github.com/pageauc/rpi-speed-camera/wiki/Admin-and-Settings)  called menubox.sh that can perform most speed camera operations
 
