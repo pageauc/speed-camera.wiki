@@ -1,5 +1,5 @@
 ## Requirements
-Requires a Windows, Unix platform with a web camera or Raspberry Pi computer with a RPI camera module or web camera installed, configured and tested to verify it is working. I used a RPI model B2 but a B+ , 3 or 
+Requires a Windows, Unix platform with a [web camera](https://www.amazon.com/gp/product/B000VTQ3LU/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1) or Raspberry Pi computer with a RPI camera module or web camera installed, configured and tested to verify it is working. I used a RPI model B2 but a B+ , 3 or 
 earlier will work OK. If you experience slow performance with a single core computer try replacing config.py with config.py.240 file per commands below
 
     cd ~/speed-camera
