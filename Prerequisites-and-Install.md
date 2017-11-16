@@ -1,5 +1,5 @@
 ## Requirements
-Requires a Windows, Unix platform with a [web camera](https://www.amazon.com/gp/product/B000VTQ3LU/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1) This Sony Playstation Eye is my recommendation.  This is an inexpensive cam with high fps and quality but other USB web cameras will work Ok as well.  
+Requires a Windows, Unix platform with a [web camera](https://www.amazon.com/gp/product/B000VTQ3LU/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1) This Sony Playstation Eye is my recommendation This works out of the box on RPI On windows install drivers from here https://github.com/cboulay/PSMoveService/wiki/PSEye-Software-Setup-(Windows). This is an inexpensive cam with high fps and quality but other USB web cameras will work Ok as well.  
 or  
 Raspberry Pi computer with a RPI camera module or web camera installed, configured and tested to verify it is working. I used a RPI model 3, B2 but a B+ or earlier will work OK. If you experience slow performance with a single core computer try replacing config.py with config.py.240 file per commands below
 
