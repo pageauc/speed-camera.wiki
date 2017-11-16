@@ -15,14 +15,15 @@ Screen shot of speed-cam main menu
 speed-cam.py and webserver.py variable values are stored in the config.py file and are imported
 when speed-cam.py or webserver.py is run.  Use the nano editor to modify these settings
 per the comments.  Most settings should be OK and should not need to be
-changed. Others may need to be fine tuned.  The openCV settings most
-likely won't need to be changed unless you are familiar with them.
+changed. Others may need to be fine tuned.  The openCV settings most likely won't need to be changed unless you are familiar with them.
 
-To accommodate different raspberry pi's there are two template files called.  The default setting uses the 720 config.py
+To accommodate different raspberry pi's there are four template files called.  The default setting uses the 480 config.py
 
+* [config.py.240](https://github.com/pageauc/rpi-speed-camera/blob/master/config.py.240)  - This takes 240p SD video stream and 320x240 speed images that is best choice for single core RPI (Use this with 320x240 resolution web cam's)
+* Default - [config.py.480](https://github.com/pageauc/rpi-speed-camera/blob/master/config.py.480)  - This takes 480p Standard video stream and 640x480 speed images that is best with a single core RPI (Use this with 640x480 resolution web cam's)
 * [config.py.720](https://github.com/pageauc/rpi-speed-camera/blob/master/config.py.720)  - This takes a 720p HD video stream and 1280x720 speed images that works best with a quad core RPI
-* [config.py.240](https://github.com/pageauc/rpi-speed-camera/blob/master/config.py.240)  - This takes 240p SD video stream and 320x240 speed images that works best with a single core RPI (Use this with 320x240 resolution web cam's)
-  
+* Experimental - [config.py.1080](https://github.com/pageauc/rpi-speed-camera/blob/master/config.py.1080)  - This takes a 1080p HD video stream and 1920x1080 speed images that works best with a quad core RPI
+
 To replace existing config.py with one of the templates above, from a logged in SSH or terminal session
 
     cd ~/speed-camera
