@@ -1,5 +1,5 @@
 ## Requirements
-### Windows and Not RPI Unix Distro's
+### Windows and Non RPI Unix Distro's
 Requires a Windows, Unix platform with a [**USB Web Camera**](https://www.amazon.com/gp/product/B000VTQ3LU/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1) This Sony Playstation Eye is my recommendation This works out of the box on RPI On windows install drivers from here https://github.com/cboulay/PSMoveService/wiki/PSEye-Software-Setup-(Windows). This is an inexpensive cam with high fps and quality but other USB web cameras will work Ok as well. 
 
 ### Raspberry Pi Computer
