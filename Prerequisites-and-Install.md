@@ -1,6 +1,6 @@
 ## Requirements
 ### Windows and Non RPI Unix Distro's
-Requires a ***USB Web Camera*** with [python installed]( https://www.python.org/downloads) and configured including including opencv. 
+Requires a ***USB Web Camera*** with [python installed]( https://www.python.org/downloads) and configured including opencv. 
 
 ### Raspberry Pi Computer
 A Raspberry Pi computer with a **RPI camera module** or **web camera installed**, configured and tested to verify it is working. I used a RPI model 3, B2 but a B+ or earlier will work OK. If you experience slow performance with a single core computer try replacing config.py with config.py.240 file per commands below
