@@ -27,7 +27,7 @@ Edit the speed-cam.sh script to suit your needs per comments.
 Note you may need to change the sleep delay time if rc.local does not run script
 successfully at boot, since services may need more time to start.  
         
-To Run using python3 perform the following (Note you must have [***opencv setup for python3***](https://github.com/pageauc/opencv3-setup))
+To Run using python3 perform the following (***Note*** you must have [***opencv setup for python3***](https://github.com/pageauc/opencv3-setup))
 ***NOTE:*** IMHO operation under python3 is not faster compared to python2. I recommend you run under python2
 
     sudo apt-get install -y python3-pip  
