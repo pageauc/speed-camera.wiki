@@ -11,16 +11,17 @@ A Raspberry Pi computer with a **RPI camera module** or **web camera installed**
 A quad core processor will greatly improve performance and uses default 720 settings. Due to threading, a recent version of Raspbian Jessie operating system is recommended.  Speed-cam.py has been tested and runs using python3 and opencv3
     
 ***IMPORTANT*** - Review settings in config.py file and edit variables with nano or menubox.sh Settings menu as required.
-You will need to perform a [calibration](https://github.com/pageauc/rpi-speed-camera/wiki/Calibrate-Camera-for-Distance) to set the correct value for IMAGE_VIEW_FT variable based on the distance from camera to objects being measured for speed.  
+You will need to perform a [calibration](https://github.com/pageauc/rpi-speed-camera/wiki/Calibrate-Camera-for-Distance) to set the correct value for ***cal_obj_px =*** and ***cal_obj_mm=*** variables based on the distance from camera to objects being measured for speed.  
 See [YouTube Video](https://youtu.be/eRi50BbJUro) or [How to Calibrate](https://github.com/pageauc/rpi-speed-camera/wiki/Calibrate-Camera-for-Distance).  See [Wiki](https://github.com/pageauc/rpi-speed-camera/wiki) for more details. 
 
 ## Quick Install   
-Easy Install of speed-cam onto a Raspberry Pi Computer with latest Raspbian or Debian. 
+Easy Install of speed-cam onto a Raspberry Pi Computer with latest Raspbian or Debian.  
+**Step** 1 Highlight curl command in code box below using mouse left button. Right click mouse in highlighted area and Copy.   
+**Step 2** On RPI putty SSH or terminal session right click, select paste then Enter to download and run script.   
 
     curl -L https://raw.github.com/pageauc/rpi-speed-camera/master/speed-install.sh | bash
 
-* From a computer logged into the RPI via ssh(Putty) session use mouse to highlight command above, right click, copy.  
-* Then select ssh(Putty) window, mouse right click, paste.  
+curl command above will install required speed camera files and dependencies
 
 For Windows access the Speed Camera GitHub page here https://github.com/pageauc/rpi-speed-camera then select the Download button in the top right of the web page.  You can either clone or download a zip file.  For a not RPI unix platform like Debian the bash curl script install should work.
 
