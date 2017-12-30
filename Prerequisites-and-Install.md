@@ -23,9 +23,9 @@ Easy ***Install or Upgrade*** of speed camera files and dependencies onto a Rasp
 
 curl command above will install required speed camera files and dependencies
 
-For ***Windows Computers*** access the [Speed Camera GitHub page](https://github.com/pageauc/rpi-speed-camera) then select the green ***Clone download button*** in the top right of the web page.  You can either clone or download a zip file.  For a not RPI unix platform like Debian the bash curl script install should work. For additional details see [Windows or Non Debian Unix Installs](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#windows-or-non-rpi-unix-installs)
+For ***Windows Computers*** access the [Speed Camera GitHub page](https://github.com/pageauc/rpi-speed-camera) then select the green ***Clone download button*** in the top right of the web page.  You can either clone or download a zip file.  For a not RPI unix platform like Debian the bash curl script install should work. For additional details see [***Windows or Non Debian Unix Installs***](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#windows-or-non-rpi-unix-installs)
 
-The command should download and execute the github [speed-install.sh](https://github.com/pageauc/rpi-speed-camera/blob/master/speed-install.sh) script for the speed camera object speed tracker. This install can also be done directly on an Internet connected Raspberry Pi via a console or desktop terminal session and web browser.      
+The curl install command should download and execute the github [speed-install.sh](https://github.com/pageauc/rpi-speed-camera/blob/master/speed-install.sh) script for the speed camera object speed tracker. This install can also be done directly on an Internet connected Raspberry Pi via a console or desktop terminal session and web browser.      
 ***Note*** - a raspbian apt-get update and upgrade will be performed as part of install so it may take some time if these are not up-to-date
 
 ## Manual Install   
