@@ -23,7 +23,7 @@ Easy ***Install or Upgrade*** of speed camera files and dependencies onto a Rasp
 
 curl command above will install required speed camera files and dependencies
 
-For Windows access the Speed Camera GitHub page here https://github.com/pageauc/rpi-speed-camera then select the Download button in the top right of the web page.  You can either clone or download a zip file.  For a not RPI unix platform like Debian the bash curl script install should work.
+For ***Windows Computers*** access the [Speed Camera GitHub page](https://github.com/pageauc/rpi-speed-camera) then select the Download button in the top right of the web page.  You can either clone or download a zip file.  For a not RPI unix platform like Debian the bash curl script install should work.
 
 The command should download and execute the github [speed-install.sh](https://github.com/pageauc/rpi-speed-camera/blob/master/speed-install.sh) script for the speed camera object speed tracker. This install can also be done directly on an Internet connected Raspberry Pi via a console or desktop terminal session and web browser.      
 ***Note*** - a raspbian apt-get update and upgrade will be performed as part of install so it may take some time if these are not up-to-date
@@ -46,9 +46,9 @@ or menubox.sh
 
 ## Windows or Non RPI Unix Installs
 
-For Windows or Unix computer platforms (non RPI or Debian) ensure you have the most up-to-date python version. For Downloads visit https://www.python.org/downloads
+For Windows or Unix computer platforms (non RPI or Debian) ensure you have the most up-to-date python version. For python program downloads visit https://www.python.org/downloads.  Download and run python install for your computer and Operating system. The latest python versions include numpy and a recent opencv version that is required to run this code. You will also need a USB web cam installed and working. 
 
-The latest python versions include numpy and recent opencv that is required to run this code. You will also need a USB web cam installed and working. 
+To install this program access the [Speed Camera GitHub project page](https://raw.github.com/pageauc/cam-track) then
+select the ***green Clone button at top right corner*** or ***download zip option***. The files will be cloned or unzipped to a ***speed-camera*** folder. ***NOTE:*** If you are downloading a zip version I recommend using 7zip per http://www.7-zip.org/download.html
 
-To install this program access the GitHub project page at https://raw.github.com/pageauc/cam-track
-and select the green Clone or download zip option. The files will be cloned or zipped to a cam-track folder. You can run the code from console, gui desktop or from python IDLE application (recommended).
+You can run the code ***speed-cam.py*** from python IDLE application (recommended), command prompt or GUI desktop.  Edit config.py using a text editor appropriate for your operating system.  Also note ***.sh*** bash scripts will not work on windows computers.
