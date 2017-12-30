@@ -49,6 +49,6 @@ or menubox.sh
 For Windows or Unix computer platforms (non RPI or Debian) ensure you have the most up-to-date python version. For python program downloads visit https://www.python.org/downloads.  Download and run python install for your computer and Operating system. The latest python versions include numpy and a recent opencv version that is required to run this code. You will also need a USB web cam installed and working. 
 
 To install this program access the [***Speed Camera GitHub project page***](https://github.com/pageauc/speed-camera) then
-select the ***green Clone button at top right corner*** or ***download zip option***. The files will be cloned or unzipped to a ***speed-camera*** folder. ***NOTE:*** If you are downloading a zip version I recommend using 7zip per http://www.7-zip.org/download.html
+select the green ***Clone or download*** button at top right corner and select desire option. The files will then be cloned or unzipped to a ***speed-camera*** folder. ***NOTE:*** If you are downloading a zip version I recommend using 7zip per http://www.7-zip.org/download.html
 
 You can run the code ***speed-cam.py*** from python IDLE application (recommended), command prompt or GUI desktop.  Edit config.py using a text editor appropriate for your operating system.  Also note ***.sh*** bash scripts will not work on windows computers.
