@@ -15,7 +15,7 @@ You will need to perform [***Calibration Steps***](https://github.com/pageauc/rp
 See [YouTube Video](https://youtu.be/eRi50BbJUro) or [How to Calibrate](https://github.com/pageauc/rpi-speed-camera/wiki/Calibrate-Camera-for-Distance).  See [Wiki](https://github.com/pageauc/rpi-speed-camera/wiki) for more details. 
 
 ## Quick Install   
-Easy Install of speed-cam onto a Raspberry Pi Computer with latest Raspbian or Debian.  
+Easy ***Install or Upgrade*** of speed camera files and dependencies onto a Raspberry Pi Computer with latest Raspbian or Debian.  
 **Step** 1 Highlight curl command in code box below using mouse left button. Right click mouse in highlighted area and Copy.   
 **Step 2** On RPI putty SSH or terminal session right click, select paste then Enter to download and run script.   
 
