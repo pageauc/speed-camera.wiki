@@ -51,6 +51,6 @@ For Windows or Unix computer platforms (non RPI or Debian) ensure you have the m
 To install this program access the [***Speed Camera GitHub project page***](https://github.com/pageauc/speed-camera) then
 select the green ***Clone or download*** button at top right corner and select desire option. The files will then be GitHub cloned or zip file downloaded. If you are downloading zip create a suitable folder location.  Default folder name is ***speed-camera*** depending on your unzip method. ***NOTE:*** If you are downloading a zip version I recommend using the [free 7zip open source program](http://www.7-zip.org/download.html)
 
-You can run the code ***speed-cam.py*** from ***python IDLE application (recommended)***, command prompt or GUI desktop.  To Edit config.py file, use a text editor appropriate for your operating system. On windows I use the free [notepad++ Editor](https://notepad-plus-plus.org/download/v7.5.3.html). 
+You can run the code ***speed-cam.py*** from the ***python IDLE IDE*** (recommended), command prompt or GUI desktop.  To Edit config.py file, use a text editor appropriate for your operating system. On windows I use the free [notepad++ Editor](https://notepad-plus-plus.org/download/v7.5.3.html). 
 
 Also note ***.sh*** bash scripts will not by default NOT work on windows computers.  I have had no problem running speed-cam.py from a python IDLE session where you can easily edit configuration files as well.  This would be my choice if you do not have access to a Raspberry Pi computer.
