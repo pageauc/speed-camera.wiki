@@ -53,4 +53,4 @@ select the green ***Clone or download*** button at top right corner and select d
 
 You can run the code ***speed-cam.py*** from the ***python IDLE IDE*** (recommended), command prompt or GUI desktop.  To Edit config.py file, use a text editor appropriate for your operating system. On windows I use the free [notepad++ Editor](https://notepad-plus-plus.org/download/v7.5.3.html). 
 
-Also note ***.sh*** bash scripts will not by default NOT work on windows computers.  I have had no problem running speed-cam.py from a python IDLE session where you can easily edit configuration files as well.  This would be my choice if you do not have access to a Raspberry Pi computer.
+Also note ***.sh*** bash scripts will NOT work on windows computers (unless bash support is installed).  I have had no problem running speed-cam.py from a python IDLE session where you can easily edit configuration files as well.  This would be my choice if you do not have access to a Raspberry Pi computer.
