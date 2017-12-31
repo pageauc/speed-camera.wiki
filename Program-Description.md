@@ -3,6 +3,7 @@ Speed Camera is a python program that uses opencv computer vision to visually tr
 
 ## Program Features
 * Uses video streaming to track largest moving objects in camera view
+* Includes a whiptail menubox.sh script that allows start/stop and managing program features
 * Settings cam be configured in a config.py file that is not overwritten by an upgrade
 * Can capture a video stream image with a variety of resolutions possible
 * Tracks motion in a customizatable area. This area is cropped for motion tracking
