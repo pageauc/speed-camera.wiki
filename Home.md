@@ -12,5 +12,5 @@
 [Github Repo](https://github.com/pageauc/rpi-speed-camera)
 
 ### menubox.sh
-Admin speed-cam Easier using [menubox.sh](https://github.com/pageauc/rpi-speed-camera/wiki/Admin-and-Settings)  
+Admin speed camera Easier using [menubox.sh](https://github.com/pageauc/rpi-speed-camera/wiki/Admin-and-Settings)  
 ![menubox main menu](https://github.com/pageauc/rpi-speed-camera/blob/master/menubox.png)
