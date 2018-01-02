@@ -1,6 +1,4 @@
-## Raspberry Pi Speed Camera Object Motion Tracker Wiki
-Welcome to the rpi-speed-camera wiki!
-This wiki will explain installation and operation of the rpi-speed-camera object motion tracker program.
+## SPEED CAMERA - Wiki Home [![Mentioned in Awesome <INSERT LIST NAME>](https://awesome.re/mentioned-badge.svg)](https://github.com/thibmaek/awesome-raspberry-pi)
 
 [Wiki Home](https://github.com/pageauc/rpi-speed-camera/wiki)     
 [Description](https://github.com/pageauc/rpi-speed-camera/wiki/Program-Description)   
