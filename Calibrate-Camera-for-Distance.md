@@ -1,5 +1,5 @@
 ## Calibration Procedure   
-speed-cam.py needs to be calibrated in order to display a correct speed.
+speed-cam.py needs to be calibrated in order to display a better speed result.
   
 ***IMPORTANT:*** If you are using a plugin then the calibration settings will be in each plugin file.  Make sure you change the plugin setting rather than the config.py settings.   
 
