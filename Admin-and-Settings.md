@@ -25,18 +25,16 @@ To accommodate different raspberry pi's there are plugin files.  The default set
 * [picam720 and webcam720](https://github.com/pageauc/rpi-speed-camera/blob/master/plugins/picam720.py)  - This takes a 720p HD high definition video stream and 1280x720 speed images that works best with a quad core RPI
 * [picam1080](https://github.com/pageauc/rpi-speed-camera/blob/master/plugins/picam1080.py) ***Experimental*** - This takes a 1080p HD video stream and 1920x1080 speed images that works best with a quad core RPI.  Note performance will not be the best.
 
+To change or disable a plugin edit [***config.py***](https://github.com/pageauc/speed-camera/blob/master/config.py)
+us menubox.sh or nano to change settings below as required.
 
-To replace existing config.py with one of the templates above, from a logged in SSH or terminal session
+    # Plugins overlay the config.py variable settings
+    # -----------------------------------------------
+    pluginEnable = True
+    pluginName = "picam480"   # Specify filename in plugins subfolder without .py extension per below
+                             # picam240, picam480, picam720, picam1080, webcam480, webcam720
 
-    cd ~/speed-camera
-    cp config.py config.py.bak
-    cp config.py.240 config.py
-
-or 
-
-    cp config.py.720 config.py
-
-Note if log_data_to_file is set it will save tracking data to a speed-cam.csv file
+Note if log_data_to_file is set, it will save tracking data to a speed-cam.csv file
 in the same folder as speed-cam.py  eg speed-cam.csv This file is used for generating web pages using the makehtml.py script.
 
 [How to Calibrate](https://github.com/pageauc/rpi-speed-camera/wiki/Calibrate-Camera-for-Distance)
