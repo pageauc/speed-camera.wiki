@@ -7,7 +7,7 @@ There are lots of factors that can affect a real time computer vision program.  
 
 * Raspbian is not a real time operating system so occasionally it might be doing something else and thus miss processing some opencv motion tracking data.
 * My code only tracks the largest moving object in the camera view.  Occasionally two objects or one object that appears to opencv to be two or more may cross over or are very close in size and near each other.  This can cause contours to possibly jump to another location and affect results.  
-* There are timeouts in the configuration that may be delaying camera and missing a vehicle.  
+* There are timeouts in the configuration that may be delaying camera and object tracking.  
 * It takes time to save an image so this will cause a delay in opencv processing.  
 * If RPI is not a quad core the threading may cause a slowdown due to heating or cpu speed or mismatch in cpu vs camera framerate.   
 * Vehicle going in different directions on a road will be at different distances.  I have thought about adjusting calibration for different directions. 
