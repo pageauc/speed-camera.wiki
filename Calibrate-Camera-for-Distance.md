@@ -1,7 +1,7 @@
 ## Calibration Procedure   
 speed-cam.py needs to be calibrated in order to display a correct speed.
   
-***IMPORTANT:*** If you are using a plugin the the calibration settings will be in each plugin so make sure you change the plugin setting rather than the config.py settings.   
+***IMPORTANT:*** If you are using a plugin then the calibration settings will be in each plugin file.  Make sure you change the plugin setting rather than the config.py settings.   
 
 Measure vehicle/object using a tape measure or reference make and model lengths here http://www.automobiledimension.com/
 
