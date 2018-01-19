@@ -38,7 +38,7 @@ us menubox.sh or nano to change settings below as required.
     pluginName = "picam480"   # Specify filename in plugins subfolder without .py extension per below
                               # picam240, picam480, picam720, picam1080, webcam480, webcam720
 
-If plugin does not have a variable you want to manage for a plugin then copy the appropriate variable from config.py and paste into the desired plugin.  Change the variable setting and it will override the config.py value. 
+If a plugin file does not have a variable you want to manage for the plugin, then copy the appropriate variable from config.py and paste it into the desired plugin.  Change the variable setting and it will override the config.py value if ***pluginEnable*** = ***True*** and ***pluginName*** = the plugin name you want to use. 
 
 You can create your own plugin or edit an existing one.    
 ***IMPORTANT:*** Do NOT delete the ___***init***___.***py*** file since it is required for plugins to be imported.
