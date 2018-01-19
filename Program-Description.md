@@ -15,7 +15,7 @@ There are lots of factors that can affect a real time computer vision program.  
 * The center of the OpenCV contours are used as reference points for motion tracking.  This can jump around somewhat due to lighting or other factors causing change is tracking speed.  The final speed is an average between start and end of tracking trigger length.
 * Camera video streaming may slow opencv down.  Setting the fastest camera FRAMERATE does not always improve performance.  There is a balance between camera speed and processor speed.  I have tried to accommodate for this in the different configurations (now plugins) but would not know if computer was single core, quad core, overclocked, faster cpu, Etc.
 * There are differences between a USB web camera and a pi-camera that are not factored into the code.
-* Different pi-camra models will have different capabilities, speed and resolutions, Etc.  This also has not been factored into the code.
+* Different pi-camera models will have different capabilities, speed and resolutions, Etc.  This also has not been factored into the code. There are similar issues with usb web cameras as well.
 * There are differences between different versions of opencv 2 and 3 as well as compile and other opencv settings.  This can affect performance and operation of the speed camera.
 * There are differences in SD card and/or storage devices so this may slow processing when images are saved.
 
