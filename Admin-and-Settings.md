@@ -1,4 +1,4 @@
-### menubox.sh
+## menubox.sh
 You can use menubox.sh to manage most aspects of running speed-cam.py and webserver.py.  To run menubox.sh from logged in SSH or RPI desktop terminal session perform the following commands
 
     cd ~/speed-camera
@@ -11,7 +11,7 @@ Navigate menu using keyboard up/down arrow keys or press menu option letter to h
 Screen shot of speed-cam main menu 
 ![menubox main menu](https://github.com/pageauc/rpi-speed-camera/blob/master/menubox.png)
 
-### Configuration Settings  
+## Configuration Settings  
 ***speed-cam.py*** and ***webserver.py*** variable values are stored in the [***config.py***](https://github.com/pageauc/speed-camera/blob/master/config.py) file and are imported
 when speed-cam.py or webserver.py is run.  If plugins are enabled in the config.py file then the appropriate plugin file will be loaded and the specified plugin settings will override the matching config.py variable setting. Use menubox.sh or nano editor to modify the config.py and/or plugin settings per the comments.   
 
