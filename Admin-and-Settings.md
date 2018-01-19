@@ -18,6 +18,9 @@ when speed-cam.py or webserver.py is run.  If [***plugins***](https://github.com
 Most settings should be OK and should not need to be
 changed. Others may need to be fine tuned.  The openCV settings most likely won't need to be changed unless you are familiar with them.
 
+***NOTE:*** if log_data_to_file is set, it will save tracking data to a speed-cam.csv file
+in the same folder as speed-cam.py  eg speed-cam.csv This file is used for generating web pages using the makehtml.py script.
+
 ## How to Manage Plugins
 To accommodate different speed camera requirements there are plugin files.  The default setting uses the picam480.py
 
@@ -37,8 +40,5 @@ us menubox.sh or nano to change settings below as required.
 
 You can create your own plugin or edit an existing one.    
 ***IMPORTANT:*** Do NOT delete the ___***init***___.***py*** file since it is required for plugins to be imported.
-
-Note if log_data_to_file is set, it will save tracking data to a speed-cam.csv file
-in the same folder as speed-cam.py  eg speed-cam.csv This file is used for generating web pages using the makehtml.py script.
 
 [How to Calibrate](https://github.com/pageauc/rpi-speed-camera/wiki/Calibrate-Camera-for-Distance)
