@@ -18,7 +18,8 @@ when speed-cam.py or webserver.py is run.  If plugins are enabled in the config.
 Most settings should be OK and should not need to be
 changed. Others may need to be fine tuned.  The openCV settings most likely won't need to be changed unless you are familiar with them.
 
-To accommodate different raspberry pi's there are plugin files.  The default setting uses the picam480.py
+## How to Manage Plugins
+To accommodate different speed camera requirements there are plugin files.  The default setting uses the picam480.py
 
 * [picam240](https://github.com/pageauc/rpi-speed-camera/blob/master/plugins/picam240.py)  - This takes 240p SD standard definition video stream and 320x240 speed images that is best choice for single core RPI (Use this with 320x240 resolution web cam's)
 * [picam480 and webcam240](https://github.com/pageauc/rpi-speed-camera/blob/master/plugins/picam480.py) ***default*** - This takes 480p SD standard definition video stream and 640x480 speed images that is best with a single core RPI (Use this with 640x480 resolution web cam's)
@@ -32,7 +33,9 @@ us menubox.sh or nano to change settings below as required.
     # -----------------------------------------------
     pluginEnable = True
     pluginName = "picam480"   # Specify filename in plugins subfolder without .py extension per below
-                             # picam240, picam480, picam720, picam1080, webcam480, webcam720
+                              # picam240, picam480, picam720, picam1080, webcam480, webcam720
+
+You can create your own plugin or edit an existing one.  Do NOT delete the ___***init***___***.py*** file since it is required for plugins to be imported.
 
 Note if log_data_to_file is set, it will save tracking data to a speed-cam.csv file
 in the same folder as speed-cam.py  eg speed-cam.csv This file is used for generating web pages using the makehtml.py script.
