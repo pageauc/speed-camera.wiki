@@ -5,7 +5,8 @@ Speed Camera is a python program that uses opencv computer vision to visually tr
 ## Accuracy Issues
 There are lots of factors that can affect a real time computer vision program.  Lighting is a critical factor but there are other issues that are not coded into this demo program.  I have tried to list some factors below.
 
-* Raspbian is not a real time operating system so occasionally it might be doing something else and thus miss processing some opencv motion tracking data.  
+* Raspbian is not a real time operating system so occasionally it might be doing something else and thus miss processing some opencv motion tracking data.
+* My code only tracks the largest moving object in the camera view.  Occasionally two objects or one object that appears to opencv to be two or more may cross over or are very close in size and near each other.  This can cause contours to possibly jump to another location and affect results.  
 * There are timeouts in the configuration that may be delaying camera and missing a vehicle.  
 * It takes time to save an image so this will cause a delay in opencv processing.  
 * If RPI is not a quad core the threading may cause a slowdown due to heating or cpu speed or mismatch in cpu vs camera framerate.   
