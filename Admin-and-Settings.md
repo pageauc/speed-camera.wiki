@@ -1,10 +1,10 @@
-## menubox.sh
+## Manage Settings using menubox.sh
 You can use menubox.sh to manage most aspects of running speed-cam.py and webserver.py.  To run menubox.sh from logged in SSH or RPI desktop terminal session perform the following commands
 
     cd ~/speed-camera
     ./menubox.sh
 
-***Note*** If you do not get menu box lines displayed in a putty SSH session. Open the top left putty window icon and select, Change Settings, Window, Translation, UTF-8 from pull down menu, then apply.  To make this the default putty, prior to apply select session, default then apply. 
+***NOTE:*** If you do not get menu box lines displayed in a putty SSH session. Open the top left putty window icon and select, Change Settings, Window, Translation, UTF-8 from pull down menu, then apply.  To make this the default putty, prior to apply select session, default then apply. 
    
 Navigate menu using keyboard up/down arrow keys or press menu option letter to highlight menu item, then press Enter key to select option.  Alternatively you can highlight menu item then press tab highlight selection, then press Enter key.
 
