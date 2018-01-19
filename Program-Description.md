@@ -1,5 +1,25 @@
 ## Description
 Speed Camera is a python program that uses opencv computer vision to visually track the largest moving object in the camera designated tracking area and determines the speed and direction.  It records and saves an Image and optionally speed data to a CSV (Comma Separated Value) file for later processing.
+***NOTE:*** I have release speed-camera version 7.0 That implements plugins to make it easier to manage custom settings. Webserver now has a < BACK button link and no longer opens a new browser tab for navigation.
+
+## Accuracy Issues
+There are lots of factors that can affect a real time computer vision program.  Lighting is a critical factor but there are other issues that are not coded into this demo program.  I have tried to list some factors below.
+Please Note I have just release speed-camera version 7.0 That implements plugins to make it easier to manage custom settings. Webserver now has a < BACK button link and no longer opens a new browser tab for navigation.
+
+* Raspbian is not a real time operating system so occasionally it might be doing something else and thus miss processing some opencv motion tracking data.  
+* There are timeouts in the configuration that may be delaying camera and missing a vehicle.  
+* It takes time to save an image so this will cause a delay in opencv processing.  
+* If RPI is not a quad core the threading may cause a slowdown due to heating or cpu speed or mismatch in cpu vs camera framerate.   
+* Vehicle going in different directions on a road will be at different distances.  I have thought about adjusting calibration for different directions. 
+* Tracking at edge of image will be farther away than in the middle of the image.  This can affect calculations depending on angles.
+* OpenCV uses the center of the object contour as a reference point for tracking.  This can jump around somewhat due to lighting or other factors.
+* Camera speed video streaming may slow opencv down.  Setting the fastest camera FRAMERATE does not always improve performance.  There is a balance between camera speed and processor speed.  I have tried to accommodate for this in the different configurations (now plugins) but would not know if computer was single core, quad core, overclocked, faster cpu, Etc.
+* There are differences between a USB web camera and a pi-camera that are not factored into the code.
+* Different pi-camra models will have different capabilities, speed and resolutions, Etc.  This also has to be factored into the code.
+* There are differences in opencv 2 and 3 and also opencv versions and settings.  This can affect performance and operation of the speed camera.
+* There are differences in SD card and/or storage devices so this may slow processing when images are saved.
+
+This demo was written as a learning opportunity for me.  If you are interested you can review code and try customizing some settings to see if it improves results. Let me know your results.
 
 ## Program Features
 * Uses video streaming to track largest moving objects in camera view and records speed based on calibration settings.
