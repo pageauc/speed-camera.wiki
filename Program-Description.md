@@ -4,7 +4,6 @@ Speed Camera is a python program that uses opencv computer vision to visually tr
 
 ## Accuracy Issues
 There are lots of factors that can affect a real time computer vision program.  Lighting is a critical factor but there are other issues that are not coded into this demo program.  I have tried to list some factors below.
-Please Note I have just release speed-camera version 7.0 That implements plugins to make it easier to manage custom settings. Webserver now has a < BACK button link and no longer opens a new browser tab for navigation.
 
 * Raspbian is not a real time operating system so occasionally it might be doing something else and thus miss processing some opencv motion tracking data.  
 * There are timeouts in the configuration that may be delaying camera and missing a vehicle.  
