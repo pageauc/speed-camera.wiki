@@ -12,17 +12,19 @@ Screen shot of speed-cam main menu
 ![menubox main menu](https://github.com/pageauc/rpi-speed-camera/blob/master/menubox.png)
 
 ### Configuration Settings  
-speed-cam.py and webserver.py variable values are stored in the config.py file and are imported
-when speed-cam.py or webserver.py is run.  Use the nano editor to modify these settings
-per the comments.  Most settings should be OK and should not need to be
+***speed-cam.py*** and ***webserver.py*** variable values are stored in the [***config.py***](https://github.com/pageauc/speed-camera/blob/master/config.py) file and are imported
+when speed-cam.py or webserver.py is run.  If plugins are enabled in the config.py file then the appropriate plugin file will be loaded and the specified plugin settings will override the matching config.py variable setting. Use menubox.sh or nano editor to modify the config.py and/or plugin settings per the comments.   
+
+Most settings should be OK and should not need to be
 changed. Others may need to be fine tuned.  The openCV settings most likely won't need to be changed unless you are familiar with them.
 
-To accommodate different raspberry pi's there are four template files called.  The default setting uses the 480 config.py
+To accommodate different raspberry pi's there are plugin files.  The default setting uses the picam480.py
 
-* [config.py.240](https://github.com/pageauc/rpi-speed-camera/blob/master/config.py.240)  - This takes 240p SD standard definition video stream and 320x240 speed images that is best choice for single core RPI (Use this with 320x240 resolution web cam's)
-* Default - [config.py.480](https://github.com/pageauc/rpi-speed-camera/blob/master/config.py.480)  - This takes 480p SD standard definition video stream and 640x480 speed images that is best with a single core RPI (Use this with 640x480 resolution web cam's)
-* [config.py.720](https://github.com/pageauc/rpi-speed-camera/blob/master/config.py.720)  - This takes a 720p HD high definition video stream and 1280x720 speed images that works best with a quad core RPI
-* Experimental - [config.py.1080](https://github.com/pageauc/rpi-speed-camera/blob/master/config.py.1080)  - This takes a 1080p HD video stream and 1920x1080 speed images that works best with a quad core RPI
+* [picam240](https://github.com/pageauc/rpi-speed-camera/blob/master/plugins/picam240.py)  - This takes 240p SD standard definition video stream and 320x240 speed images that is best choice for single core RPI (Use this with 320x240 resolution web cam's)
+* [picam480 and webcam240](https://github.com/pageauc/rpi-speed-camera/blob/master/plugins/picam480.py) ***default*** - This takes 480p SD standard definition video stream and 640x480 speed images that is best with a single core RPI (Use this with 640x480 resolution web cam's)
+* [picam720 and webcam720](https://github.com/pageauc/rpi-speed-camera/blob/master/plugins/picam720.py)  - This takes a 720p HD high definition video stream and 1280x720 speed images that works best with a quad core RPI
+* [picam1080](https://github.com/pageauc/rpi-speed-camera/blob/master/plugins/picam1080.py) ***Experimental*** - This takes a 1080p HD video stream and 1920x1080 speed images that works best with a quad core RPI.  Note performance will not be the best.
+
 
 To replace existing config.py with one of the templates above, from a logged in SSH or terminal session
 
