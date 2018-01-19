@@ -1,5 +1,5 @@
 ## Description
-Speed Camera is a python program that uses opencv computer vision to visually track the largest moving object in the camera designated tracking area and determines the speed and direction.  It records and saves an Image and optionally speed data to a CSV (Comma Separated Value) file for later processing.
+Speed Camera is a python program that uses opencv computer vision to visually track the largest moving object in the camera designated tracking area and determines the speed and direction.  It records and saves an Image and optionally speed data to a CSV (Comma Separated Value) file for later processing.    
 ***NOTE:*** I have release speed-camera version 7.0 That implements plugins to make it easier to manage custom settings. Webserver now has a < BACK button link and no longer opens a new browser tab for navigation.
 
 ## Accuracy Issues
