@@ -1,7 +1,7 @@
 * [Requirements for Windows and Non RPI Unix Distro's](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#requirements-for-windows-and-non-rpi-unix-distros)
 * [Requirements for Raspberry Pi Computer](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#requirements-for-raspberry-pi-computer)
 * [Quick Install](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#quick-install)
-* [Manual Install]()
+* [Manual Install](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#manual-install)
 * [Windows or Non RPI Unix Installs](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#windows-or-non-rpi-unix-installs)
 
 ## Requirements for Windows and Non RPI Unix Distro's
