@@ -31,7 +31,7 @@ To accommodate different speed camera requirements there are plugin files.  The 
 * [secpicam480 and secwebcam480](https://github.com/pageauc/speed-camera/blob/master/plugins/secpicam480.py) - ***Security Camera Plugins*** This takes 480p SD standard definition video stream and 640x480 speed images designed for security camera usage that is best with a single core RPI (Use this with 640x480 resolution web cam's). This puts files in media/security and recent in media/recent/security with No Sub Folders.  There is an rclone-security-sync-recent.sh that will sync files to a remote storage drive. ***NOTE:*** No Calibration is required since this feature is using motion tracking and not utilizing speed data.
 
 To change or disable a plugin edit [***config.py***](https://github.com/pageauc/speed-camera/blob/master/config.py)
-us menubox.sh or nano to change settings below as required.
+using ***menubox.sh*** SETTINGS menu or nano file directly to change settings below as required.
 
     # Plugins overlay the config.py variable settings
     # -----------------------------------------------
