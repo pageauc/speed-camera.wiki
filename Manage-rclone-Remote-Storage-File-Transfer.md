@@ -4,12 +4,12 @@ Manage transfer of media files to an Internet Remote Storage Service. Eg Google 
 * [How to Test rclone sync](https://github.com/pageauc/speed-camera/wiki/Manage-rclone-Remote-Storage-File-Transfer#how-to-test-rclone)  
 * [Sample rclone- scripts](https://github.com/pageauc/speed-camera/wiki/Manage-rclone-Remote-Storage-File-Transfer#sample-rclone-scripts) 
 * [Change sync to Something Else](https://github.com/pageauc/speed-camera/wiki/Manage-rclone-Remote-Storage-File-Transfer#change-sync-to-something-else)  
-* [How to Automate using crontab](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-automate-rclone)  
+* [How to Automate using crontab](https://github.com/pageauc/speed-camera/wiki/Manage-rclone-Remote-Storage-File-Transfer#how-to-automate-rcloneF)  
 
-***NOTICE :***  Rclone is the speed-camera default installed by ***speed-install.sh*** and is at ***/usr/bin/rclone***.  You can also install rclone separately per these [Rclone Install Instructions](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-install-rclone-if-not-already-installed-by-pi-timolo-installsh).  If you have another project where you want rclone support see my [rclone4pi GitHub repository](https://github.com/pageauc/rclone4pi)
+***NOTICE :***  Rclone is the speed-camera default installed by ***speed-install.sh*** and is at ***/usr/bin/rclone***.    If you have another project where you want rclone support see my [rclone4pi GitHub repository](https://github.com/pageauc/rclone4pi)
 
 ## Introduction
-Rclone is a command line program to sync files and directories to and from many remote storage services. This utility can be used to update pi-timolo media folders/files to one or more remote services. For more information about rclone See
+Rclone is a command line program to sync files and directories to and from many remote storage services. This utility can be used to update speed-camera media folders/files to one or more remote services. For more information about rclone See
  https://rclone.org and/or https://github.com/ncw/rclone
     
 ## How to Configure a Remote Storage Service
@@ -74,7 +74,7 @@ To remote service name gdmedia: and media/motion folder
 
     rclone sync -v /home/pi/speed-camera/media/images gdmedia:speed/images
 
-* ***IMPORTANT:*** If the media/motion folder has a large number of files and you just want recent status then edit pi-timolo config.py motionRecentMax= variable to required recent entries. Then rclone the media/recent/motion folder or whatever foldermotionRecentDir = variable is set to. 
+* ***IMPORTANT:*** If the media/motion folder has a large number of files and you just want recent status then edit speed-camera config.py motionRecentMax= variable to required recent entries. Then rclone the media/recent/motion folder or whatever foldermotionRecentDir = variable is set to. 
 
 ## Sample rclone Scripts
 Several sample ***rclone-*** sync scripts are stored in the ***rclone-samples** folder.  These are provided with the filename prefix ***rclone-*** and ***.sh*** extension.  ***menubox.sh*** has the RCLONE menu pick for managing rclone script files. You can Edit, Run or use nano to Save one of these bash script files to another name an/or folder.   
@@ -109,11 +109,11 @@ Sync makes the destination folder identical to the source folder. Files that are
 
 Use menubox.sh RCLONE, EDIT pick menu or nano directly and edit script variable ***rcloneParam***=. Change sync to copy or move per comments, then ***ctrl-x y*** to save and exit.  See rclone --help for other possible options
 
-    lockFileCheck=false             # true= Checks for pi-timolo.sync file. false = No Check (case sensitive)
+    lockFileCheck=false             # true= This is NOT USED (for pi-timolo only)
     rcloneName="gdmedia"            # Name of Remote Storage Service
-    syncRoot="/home/pi/pi-timolo"   # Root Folder to Start
-    localDir="media/motion"         # Source Folder on Local
-    remoteDir="mycam/motion"        # Destination Folder on Remote
+    syncRoot="/home/pi/speed-camera"   # Root Folder to Start
+    localDir="media/images"         # Source Folder on Local
+    remoteDir="speedcam/images"     # Destination Folder on Remote
     rcloneParam="sync"       # rclone option to perform  Eg  sync, copy, move
                              # IMPORTANT: sync will make remoteDir identical to localDir
                              # so remoteDir Files that do not exist on localDir will be Deleted.
