@@ -37,3 +37,6 @@ and reduces opencv processing on large image video streams.
 * Option to create subfolder based on max number of images in folder or age of folder before triggering creation of a new date/time named subfolder.
 * Option to manage disk space by specifying free space required before oldest files of specified type are deleted.
 * Speed Camera code can run under MS windows and Non RPI Unix Distros using USB Camera and auto detects when picamera not found.  Note bash scripts may not be compatible with standard windows OS.
+* Includes optional special purpose plugins that overlay variables in config.py.
+* Includes two plugins designed for use as simple security application for picam or webcam.
+* Includes rclone install and scripts for uploading media to a remote storage name.
