@@ -1,5 +1,5 @@
 Manage transfer of media files to an Internet Remote Storage Service. Eg Google Drive, DropBox, Etc.
-* [Introduction](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#introduction)  
+* [Introduction](https://github.com/pageauc/speed-camera/wiki/Manage-rclone-Remote-Storage-File-Transfer#introduction)  
 * [Configure a Remote Storage Service](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-configure-a-remote-storage-service)   
 * [How to Test rclone sync](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-test-rclone)  
 * [Sample rclone- scripts](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#sample-rclone-scripts) 
