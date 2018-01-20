@@ -5,7 +5,6 @@ Manage transfer of media files to an Internet Remote Storage Service. Eg Google 
 * [Sample rclone- scripts](https://github.com/pageauc/speed-camera/wiki/Manage-rclone-Remote-Storage-File-Transfer#sample-rclone-scripts) 
 * [Change sync to Something Else](https://github.com/pageauc/speed-camera/wiki/Manage-rclone-Remote-Storage-File-Transfer#change-sync-to-something-else)  
 * [How to Automate using crontab](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-automate-rclone)  
-* [Installation (optional if not already installed)](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-install-rclone-if-not-already-installed-by-pi-timolo-installsh)  
 
 ***NOTICE :***  Rclone is the speed-camera default installed by ***speed-install.sh*** and is at ***/usr/bin/rclone***.  You can also install rclone separately per these [Rclone Install Instructions](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#how-to-install-rclone-if-not-already-installed-by-pi-timolo-installsh).  If you have another project where you want rclone support see my [rclone4pi GitHub repository](https://github.com/pageauc/rclone4pi)
 
@@ -14,7 +13,7 @@ Rclone is a command line program to sync files and directories to and from many 
  https://rclone.org and/or https://github.com/ncw/rclone
     
 ## How to Configure a Remote Storage Service
-To configure one rclone remote storage service on a raspberry pi computer follow the steps below.  If a service is already installed you will see an interactive configuration menu that allows you to change/remove existing service(s) or add a new one. The example below is for setting up a google drive. For other remote services see [listings for other services](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#install-details-for-other-remote-storage-services)
+To configure one rclone remote storage service on a raspberry pi computer follow the steps below.  If a service is already installed you will see an interactive configuration menu that allows you to change/remove existing service(s) or add a new one. The example below is for setting up a google drive. For other remote services see [listings for other services](https://github.com/pageauc/speed-camera/wiki)
 
 ***Example Steps for Google Drive***    
 * Open putty SSH login session to Raspberry Pi and execute command below, then follow ***rclone config*** interactive prompts. You will be required to have a login account on the remote storage service.
@@ -73,7 +72,7 @@ To get command help, type ***rclone*** with no parameters or ***rclone --help***
 From RPI Folder media/motion
 To remote service name gdmedia: and media/motion folder
 
-    rclone sync -v /home/pi/pi-timolo/media/motion gdmedia:media/motion
+    rclone sync -v /home/pi/speed-camera/media/images gdmedia:speed/images
 
 * ***IMPORTANT:*** If the media/motion folder has a large number of files and you just want recent status then edit pi-timolo config.py motionRecentMax= variable to required recent entries. Then rclone the media/recent/motion folder or whatever foldermotionRecentDir = variable is set to. 
 
@@ -81,7 +80,7 @@ To remote service name gdmedia: and media/motion folder
 Several sample ***rclone-*** sync scripts are stored in the ***rclone-samples** folder.  These are provided with the filename prefix ***rclone-*** and ***.sh*** extension.  ***menubox.sh*** has the RCLONE menu pick for managing rclone script files. You can Edit, Run or use nano to Save one of these bash script files to another name an/or folder.   
 * ***HINT:*** If you select EDIT menu pick for one of the rclone-samples scripts and want to save to another location or filename then open a file WriteOut ***ctrl-O*** then change the directory path and/or filename and save to new location.  If you then use RUN menu pick, the saved script it will be changed executable if required and run.
    
-* ***IMPORTANT:*** The rclone- sample files in the ***rclone-samples*** folder will be overwritten during an upgrade so it is highly recommended that you copy a sample script to another name and/or folder or into the pi-timolo main folder so changes will not be lost.  
+* ***IMPORTANT:*** The rclone- sample files in the ***rclone-samples*** folder will be overwritten during an upgrade so it is highly recommended that you copy a sample script to another name and/or folder or into the speed-camera main folder so changes will not be lost.  
 
 Edit variables for your needs. Refer to rclone --help for command parameters. 
 
@@ -95,7 +94,7 @@ To test cleanup of trash.  This was tested with google drive.  DropBox does not 
 
 To copy a sample sync script
 
-    cd ~/pi-timolo
+    cd ~/speed-camera
     cp rclone-sync.sh rclone-mysync.sh
     nano rclone-mysync.sh
 
@@ -104,9 +103,9 @@ Edit the variables as desired then ***ctrl-x y*** to save and exit nano
 ## Change sync to Something Else   
 Sync makes the destination folder identical to the source folder. Files that are not in the source folder are sent to the destination remote name trash. You should be able to find them there. Rclone can do many things including copy. Type ***rclone*** --***help*** for all the commands. You can copy one of the rclone sample batch files and replace the sync command with the copy or another command per variable ***rcloneParam***.  Copy new files and won't delete files on the destination that do Not exist on the source.  Use with caution since this can generate more files and take more storage space on the remote storage name.
 
-    cd ~/pi-timolo
-    cp rclone-samples/rclone-mo-sync-lockfile.sh ./
-    nano rclone-mo-sync-lockfile.sh
+    cd ~/speed-camera
+    cp rclone-samples/rclone-security-sync ./
+    nano rclone-security-sync.sh
 
 Use menubox.sh RCLONE, EDIT pick menu or nano directly and edit script variable ***rcloneParam***=. Change sync to copy or move per comments, then ***ctrl-x y*** to save and exit.  See rclone --help for other possible options
 
@@ -134,7 +133,7 @@ nano to customize and save it to a new filename.  You can also test execution of
 
 To avoid multiple instances of rclone running, a small batch file called rclone-sync.sh will only allow one instance to run. Run commands below to edit the rclone-sync.sh script variables.
 
-    cd ~/pi-timolo
+    cd ~/speed-camera
     nano rclone-sync.sh
 
 Edit variables for source, destination, remote storage name as required
@@ -142,7 +141,7 @@ Edit variables for source, destination, remote storage name as required
 
 Test script per commands below. After a short delay you should see sync progress.
 
-    ./rclone-sync.sh
+    ./rclone-security-sync-recent.sh
 
 The best way to automate rclone is to add a crontab entry to run sync script(s) at regular intervals. See example below
 
@@ -150,38 +149,11 @@ The best way to automate rclone is to add a crontab entry to run sync script(s) 
     
 Example entries to crontab per below. If using nano ***ctrl-x y*** to save changes and exit.
 
-    */6 * * * * su pi -c "/home/pi/pi-timolo/rclone-mo-sync-recent.sh >/dev/null 2>&1"
-    */10 * * * * su pi -c "/home/pi/pi-timolo/rclone-mo-sync-lockfile.sh >/dev/null 2>&1"
-    0 5 * * MON su pi -c "/home/pi/pi-timolo/rclone-cleanup.sh >/dev/null 2>&1"
-    */10 * * * * si pi -c "/home/pi/pi-timolo/watch-app.sh >/dev/nul 2>&1"
+    */6 * * * * su pi -c "/home/pi/speed-camera/rclone-security-sync-recent.sh >/dev/null 2>&1"
+    0 5 * * MON su pi -c "/home/pi/speed-camera/rclone-cleanup.sh >/dev/null 2>&1"
 
-* First entry runs ***pi-timolo/rclone-mo-sync-recent.sh*** every six minutes and make the remote folder identical to the source folder.      
-* Second entry runs ***rclone-mo-sync-lockfile.sh*** at 10 minutes.  Checks is pi-timolo.sync file exists indicating files ready to sync.    
-* Third entry runs ***rclone-cleanup.sh*** once a week at 5 am on Monday.     
+* First entry runs ***speed-camera/rclone-security-sync-recent.sh*** every six minutes and make the remote folder identical to the source folder.      
+* Second entry runs ***rclone-cleanup.sh*** once a week at 5 am on Monday.     
 
 You can change the frequency to what every you like.  Just make sure you leave enough time to upload files. 
 
-## How to Install rclone (if Not already installed by pi-timolo-install.sh)
-Rclone is installed with the **pi-timolo-install.sh** script at ***/usr/bin/rclone***. If for some reason you want to run rclone-install.sh separately use the Quick Install curl script or manual install per below.
-
-### Quick Install (if not already installed by pi-timolo-install.sh)
-Change to the folder where you want rclone-samples subfolder installed.  This will normally be the ***/home/pi/pi-timolo*** folder but if you can install to another folder if required by changing ***cd*** to folder of your choice.
-
-    cd ~/pi-timolo
-
-Step 1 Highlight curl command in code box below using mouse left button. Right click mouse in highlighted area and Copy.   
-Step 2 On RPI putty SSH or terminal session right click, select paste then Enter to download and run script.   
-
-    curl -L https://raw.github.com/pageauc/pi-timolo/master/source/rclone-install.sh | bash
-
-This will download and install latest rclone version to ***/usr/bin/rclone*** and upgrade ***rclone-samples*** folder scripts to latest GitHub versions
-
-### Manual Install   
-You can also download it separately using wget and manually install.  This allows you to inspect script before executing.
-
-    wget -O rclone-install.sh https://raw.github.com/pageauc/pi-timolo/master/source/rclone-install.sh
-    chmod +x rclone-install.sh
-    ./rclone-install.sh
-
-### Upgrade
-To upgrade/repair Rclone you can simply rerun the [Quick Install curl script](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-rclone#quick-install-if-not-already-installed-by-pi-timolo-installsh) above, Run the [***pi-timolo-install.sh*** curl command](https://github.com/pageauc/pi-timolo/wiki/How-to-Install-or-Upgrade#quick-install) or manual install.  You can also upgrade pi-timolo from ***menubox.sh*** UPGRADE Main Menu pick.  
