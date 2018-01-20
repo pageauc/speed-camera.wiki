@@ -1,14 +1,14 @@
-### menubox.sh
+## menubox.sh
 
 If you do not wish to see speed camera verbose tracking data you can run [menubox.sh](https://github.com/pageauc/rpi-speed-camera/wiki/Admin-and-Settings)
 
-### How to Run and view verbose log messages.
+## How to Run and view verbose log messages.
 Edit config.py and verify variable verbose = True
 
     cd ~/speed-camera
     ./speed-cam.py
 
-### How to Run    
+## How to Run    
 To run speed-cam.py as a background task or on boot from /etc/rc.local then
 
     cd ~/speed-camera
