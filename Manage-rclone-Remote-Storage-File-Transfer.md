@@ -4,7 +4,7 @@ Manage transfer of media files to an Internet Remote Storage Service. Eg Google 
 * [How to Test rclone sync](https://github.com/pageauc/speed-camera/wiki/Manage-rclone-Remote-Storage-File-Transfer#how-to-test-rclone)  
 * [Sample rclone- scripts](https://github.com/pageauc/speed-camera/wiki/Manage-rclone-Remote-Storage-File-Transfer#sample-rclone-scripts) 
 * [Change sync to Something Else](https://github.com/pageauc/speed-camera/wiki/Manage-rclone-Remote-Storage-File-Transfer#change-sync-to-something-else)  
-* [How to Automate using crontab](https://github.com/pageauc/speed-camera/wiki/Manage-rclone-Remote-Storage-File-Transfer#how-to-automate-rcloneF)  
+* [How to Automate using crontab](https://github.com/pageauc/speed-camera/wiki/Manage-rclone-Remote-Storage-File-Transfer#how-to-automate-rclone)  
 
 ***NOTICE :***  Rclone is the speed-camera default installed by ***speed-install.sh*** and is at ***/usr/bin/rclone***.    If you have another project where you want rclone support see my [rclone4pi GitHub repository](https://github.com/pageauc/rclone4pi)
 
