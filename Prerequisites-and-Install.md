@@ -1,4 +1,9 @@
-## Requirements
+* [Requirements for Windows and Non RPI Unix Distro's]()
+* [Requirements for Raspberry Pi Computer]()
+* [Quick Install]()
+* [Manual Install]()
+* [Windows or Non RPI Unix Installs]()
+
 ## Windows and Non RPI Unix Distro's
 Requires a ***USB Web Camera*** with [python installed]( https://www.python.org/downloads) and configured. See [Details for Windows or non RPI unix distro's](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#windows-or-non-rpi-unix-installs) 
 
