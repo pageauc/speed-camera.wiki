@@ -1,7 +1,6 @@
-[Admin with menubox.sh]()
-[How to Run and view verbose log messages]()
-[How to Run]()
-
+^ [Admin with menubox.sh](https://github.com/pageauc/speed-camera/wiki/How-to-Run#admin-with-menuboxsh)
+* [How to Run and view verbose log messages]()
+* [How to Run]()
 
 ## Admin with menubox.sh
 If you do not wish to see speed camera verbose tracking data you can run [menubox.sh](https://github.com/pageauc/rpi-speed-camera/wiki/Admin-and-Settings)
