@@ -48,12 +48,11 @@ Edit variables below per comments
 
     rclone_name="gdmedia"           # Name you gave remote storage service
 
-    sync_dir="mycam-config-sync"      # Name of folder to manage when watch_config_on=true
+    sync_dir="speedcam-config-sync"      # Name of folder to manage when watch_config_on=true
 
     # List of file names to monitor for updates
-    sync_files=("config.py" "speed-cam.py" "video.conf" \
-    "watch-app-err.log" "reboot.force" "remote-run.sh")
-
+    sync_files=("config.py" "speed-cam.py" "rclone-security-sync-recent.sh" \
+    "search-config.py" "reboot.force" "remote-run.sh")
 '
 ***ctrl-x y*** to save nano editor changes
  
