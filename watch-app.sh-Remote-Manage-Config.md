@@ -1,7 +1,7 @@
 Remotely Manage picamera config.py settings and camera operations from your favorite rclone storage service. 
 * [Introduction](https://github.com/pageauc/speed-camera/wiki/watch-app.sh-Remote-Manage-Config#introduction)
 * [Prerequisites](https://github.com/pageauc/speed-camera/wiki/watch-app.sh-Remote-Manage-Config#prerequisites)
-* [How to Edit ***watch-app.sh*** Variables](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-edit-watch-appsh-variables)   
+* [How to Edit ***watch-app.sh*** Variables](https://github.com/pageauc/speed-camera/wiki/watch-app.sh-Remote-Manage-Config#how-to-edit-watch-appsh-variables)   
 * [How to Implement Remote Configuration](https://github.com/pageauc/speed-camera/wiki/watch-app.sh-Remote-Manage-Config#how-to-implement-remote-config)
 * [How to Setup a ***watch-app.sh*** crontab Schedule](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-setup-a-watch-appsh-crontab-schedule) 
 * [How to Manage pi-timolo Files from Remote Storage Sync Folder](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-manage-pi-timolo-files-from-the-remote-storage-service-folder)  
