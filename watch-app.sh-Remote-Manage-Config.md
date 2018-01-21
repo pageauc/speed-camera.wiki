@@ -73,7 +73,7 @@ After all files are processed speed-cam.py will be restarted.  If speed-cam.py e
 ***NOTE:*** Changes below can be done using menubox.sh REMOTE menu pick
 
 * Edit watch-app.sh variable ***watch_config_on=true***   
-* Edit ***rclone_name=*** variable for a previously [setup rclone remote storage service name](https://github.com/pageauc/speed-camera/wiki/How-to-Setup-rclone)   
+* Edit ***rclone_name=*** variable for a previously [setup rclone remote storage service name](https://github.com/pageauc/speed-camera/wiki/Manage-rclone-Remote-Storage-File-Transfer#how-to-configure-a-remote-storage-service)   
 * Optionally Edit ***sync_dir=*** and/or ***sync_files=*** variables  
 * Run ***./watch-app.sh*** and the local and remote sync folders will be created with ***.done and .orig*** file extensions for each file in the ***sync_files*** variable list   
 * You can also enable ***watch_reboot_on=true*** and/or watch_app_on=true*** to turn on these features. default is false or turned off.  Note the watch_reboot_on will give a 15 second warning message if run from console.  This should only be used with running unattended to avoid surprise reboots if speed-cam.py fails for some reason.   
