@@ -4,7 +4,7 @@ Remotely Manage picamera config.py settings and camera operations from your favo
 * [How to Edit ***watch-app.sh*** Variables](https://github.com/pageauc/speed-camera/wiki/watch-app.sh-Remote-Manage-Config#how-to-edit-watch-appsh-variables)   
 * [How to Implement Remote Configuration](https://github.com/pageauc/speed-camera/wiki/watch-app.sh-Remote-Manage-Config#how-to-implement-remote-config)
 * [How to Setup a ***watch-app.sh*** crontab Schedule](https://github.com/pageauc/speed-camera/wiki/watch-app.sh-Remote-Manage-Config#how-to-setup-a-watch-appsh-crontab-schedule) 
-* [How to Manage pi-timolo Files from Remote Storage Sync Folder](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-manage-pi-timolo-files-from-the-remote-storage-service-folder)  
+* [How to Manage Speed Camera Files from Remote Storage Sync Folder](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-manage-pi-timolo-files-from-the-remote-storage-service-folder)  
 * [How To ***reboot.force*** RPI from Remote Storage Service](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-force-reboot-rpi-from-remote-storage-service)    
 * [How to Remotely Run a ***remote-run.sh*** Bash Script](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-remotely-run-a-remote-runsh-bash-script)  
 
@@ -92,7 +92,7 @@ ctrl-x y to save and exit.
 
 ***IMPORTANT:*** It is recommended that you disable plugins so all pi-timolo.py variables are controlled by config.py by setting config.py variable ***pluginEnable = False***.  
 
-## How to Manage pi-timolo Files from the Remote Storage Service folder
+## How to Manage Speed Camera Files from the Remote Storage Service folder
 ***watch-app.sh*** allows editing config.py and other allowed pi-timolo files per ***sync_files*** variable on a remote storage service folder per ***sync_dir*** variable.  A sync subfolder per variable ***sync_dir*** is automatically created on the local pi-timolo folder and remote storage service root if they do not exist. Files are given extensions ***.done, .orig and .prev*** . To implement a change remove the extension from one of the files (normally ***.done***). 
 
 The changed file(s) will be sync'd to the remote RPI sync per a scheduled crontab entry on the RPI.  The changes will then be copied to the pi-timolo folder and pi-timolo.py restarted.  If the change fails and pi-timolo does not restart successfully, the changes will be rolled back and the files will have ***.bad*** extension.  If successful the files will return with a ***.done*** extension to indicate change was successful. A ***.prev*** version will be the previous version before the last change attempt.  ***.orig*** will be a backup copy of the original working file when the the sync folder was created (unless later modified locally on the RPI or a new local sync folder is created). 
