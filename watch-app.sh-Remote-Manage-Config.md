@@ -5,7 +5,7 @@ Remotely Manage picamera config.py settings and camera operations from your favo
 * [How to Implement Remote Configuration](https://github.com/pageauc/speed-camera/wiki/watch-app.sh-Remote-Manage-Config#how-to-implement-remote-config)
 * [How to Setup a ***watch-app.sh*** crontab Schedule](https://github.com/pageauc/speed-camera/wiki/watch-app.sh-Remote-Manage-Config#how-to-setup-a-watch-appsh-crontab-schedule) 
 * [How to Manage Speed Camera Files from Remote Storage Sync Folder](https://github.com/pageauc/speed-camera/wiki/watch-app.sh-Remote-Manage-Config#how-to-manage-speed-camera-files-from-the-remote-storage-service-folder)  
-* [How To ***reboot.force*** RPI from Remote Storage Service](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-force-reboot-rpi-from-remote-storage-service)    
+* [How To ***reboot.force*** RPI from Remote Storage Service](https://github.com/pageauc/speed-camera/wiki/watch-app.sh-Remote-Manage-Config#how-to-remotely-run-a-remote-runsh-bash-script)    
 * [How to Remotely Run a ***remote-run.sh*** Bash Script](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-remotely-run-a-remote-runsh-bash-script)  
 
 ***NOTE:*** [watch-app.sh](https://github.com/pageauc/pi-timolo/blob/master/source/watch-app.sh) could be easily adapted for other projects since it is self contained and only needs [rclone installed](https://github.com/pageauc/rclone4pi) and a [service name configured](https://github.com/pageauc/rclone4pi/wiki#how-to-configure-a-remote-storage-service).  If you want to try it out, Download a copy to a RPI or Debian OS per commands below.
