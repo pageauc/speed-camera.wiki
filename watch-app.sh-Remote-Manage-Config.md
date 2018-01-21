@@ -8,9 +8,9 @@ Remotely Manage picamera config.py settings and camera operations from your favo
 * [How To ***reboot.force*** RPI from Remote Storage Service](https://github.com/pageauc/speed-camera/wiki/watch-app.sh-Remote-Manage-Config#how-to-remotely-run-a-remote-runsh-bash-script)    
 * [How to Remotely Run a ***remote-run.sh*** Bash Script](https://github.com/pageauc/speed-camera/wiki/watch-app.sh-Remote-Manage-Config#how-to-remotely-run-a-remote-runsh-bash-script)  
 
-***NOTE:*** [watch-app.sh](https://github.com/pageauc/pi-timolo/blob/master/source/watch-app.sh) could be easily adapted for other projects since it is self contained and only needs [rclone installed](https://github.com/pageauc/rclone4pi) and a [service name configured](https://github.com/pageauc/rclone4pi/wiki#how-to-configure-a-remote-storage-service).  If you want to try it out, Download a copy to a RPI or Debian OS per commands below.
+***NOTE:*** [watch-app.sh](https://github.com/pageauc/speed-camera/blob/master/watch-app.sh) could be easily adapted for other projects since it is self contained and only needs [rclone installed](https://github.com/pageauc/rclone4pi) and a [service name configured](https://github.com/pageauc/rclone4pi/wiki#how-to-configure-a-remote-storage-service).  If you want to try it out, Download a copy to a RPI or Debian OS per commands below.
 
-    wget -O watch-app.sh https://raw.github.com/pageauc/pi-timolo/master/source/watch-app.sh
+    wget -O watch-app.sh https://raw.github.com/pageauc/speed-camera/master/watch-app.sh
     chmod +x watch-app.sh
 
 Then [customize variables](https://github.com/pageauc/pi-timolo/wiki/How-to-Setup-config.py-Remote-Configuration#how-to-edit-watch-appsh-variables) for your requirements per details in this Wiki.  Let me know if you use this on any of your projects.
