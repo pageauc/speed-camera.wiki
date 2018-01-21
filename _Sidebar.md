@@ -8,7 +8,8 @@
 [rclone Remote Storage File Transfer](https://github.com/pageauc/speed-camera/wiki/Manage-rclone-Remote-Storage-File-Transfer)   
 [How to View Speed Data](https://github.com/pageauc/rpi-speed-camera/wiki/How-to-View-Data)   
 [How to Run speed-search.py](https://github.com/pageauc/rpi-speed-camera/wiki/How-to-Run-speed-search.py)        
-[How to Start on Boot]( https://github.com/pageauc/rpi-speed-camera/wiki/How-to-Start-on-Boot)   
+[How to Start on Boot]( https://github.com/pageauc/rpi-speed-camera/wiki/How-to-Start-on-Boot) 
+[How to Remotely Manage config](https://github.com/pageauc/speed-camera/wiki/watch-app.sh-Remote-Manage-Config)  
 [Github Repo](https://github.com/pageauc/rpi-speed-camera)
 
 
