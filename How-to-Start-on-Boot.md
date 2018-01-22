@@ -1,7 +1,7 @@
 [Introduction](https://github.com/pageauc/speed-camera/wiki/How-to-Start-on-Boot#introduction)   
 [Ownership of Files and Folders](https://github.com/pageauc/speed-camera/wiki/How-to-Start-on-Boot#ownership-of-files-and-folders)   
 [How To Start on Boot](https://github.com/pageauc/speed-camera/wiki/How-to-Start-on-Boot#how-to-start-on-boot)   
-[How to Automate makehtml.py]()   
+[How to Automate makehtml.py](https://github.com/pageauc/speed-camera/wiki/How-to-Start-on-Boot#how-to-automate-makehtmlpy)   
 
 ## Introduction
 speed-cam.sh is a bash script that runs speed-cam.py as a background task after a short wait period.  If the script is run a second time it will display the pid of the background task.  speed-cam.sh can be edited using nano to send verbose logging to a log file when running as a background task.  See code comments for changing the default behavior.  Default is no redirection of verbose logging. There is a 10 second wait in the script to allow time for RPI startup services to complete before starting speed-cam.py This can be increased if there is a problem.       
