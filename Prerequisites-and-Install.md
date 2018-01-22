@@ -38,7 +38,7 @@ The curl install command should download and execute the github [speed-install.s
 ## Manual Install   
 From logged in RPI SSH session or console terminal perform the following.
 
-    wget https://raw.github.com/pageauc/rpi-speed-camera/master/speed-install.sh
+    wget https://raw.github.com/pageauc/speed-camera/master/speed-install.sh
     chmod +x speed-install.sh
     ./speed-install.sh
     cd speed-camera
