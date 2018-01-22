@@ -49,7 +49,8 @@ also on raspberry pi 3's activate opengl support using
     sudo raspi-config,
 
 From 9 Advanced Options select AA GL Driver then enable driver and reboot 
-    
+
+## Install using git clone    
 You can also use git clone to copy the files to your RPI.
 
     cd ~
