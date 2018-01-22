@@ -1,10 +1,8 @@
-## How to Run search-speed.py
 
-### Introduction
+## Introduction
 Occasionally you may want to track a particular vehicle/object.  It can be difficult going through thousands of images.  I wrote this utility to allow searching for similar images that can reduce the total number of files to review. It is not perfect but can be useful.  I find it works reasonably well with white vehicles but others not as reliably. 
 
-### How To Run
-#### Run from SSH or Terminal Session 
+## Run from SSH or Terminal Session 
 1. Use menubox.sh SEARCH menu pick then SELECT menu pick to copy one or more speed image(s) from media/images to the default search folder media/search. Make sure an up-to-date speed-cam.csv file is available.
 2. From SSH or terminal session, Run commands below.  search-speed.py will read each /media/search speed image file(s) and perform a search against all images in the media/images folder  
 
@@ -14,7 +12,7 @@ Occasionally you may want to track a particular vehicle/object.  It can be diffi
 3. If the config.py variable copy_results_on=True then image match files including the original search file are copied to a subfolder with the same name as the search image filename but without the file extension. If copy_results_on=False then search is performed but no copying occurs and search image remains in media/search folder.  This is useful for testing various search settings to optimize search result matches prior to copying.    
 4. Results can be reviewed from a web browser by running webserver.py and accessing link for search/subfolder    
 
-#### Display opencv windows on GUI Desktop
+## Display opencv windows on GUI Desktop
 If you want to view Target and Searching image results directly as speed-search.py is running then.
 1. Edit config.py using menubox.sh or nano and set
 
@@ -35,7 +33,7 @@ In nano edit the variable below then ctrl-x y to save changes (you can also edit
 5. search-speed will open and display Target and Searching opencv windows showing the images being searched.  When a MATCH is found the match image will be momentarily displayed for 4 seconds (hard coded in search-speed.py).  The terminal window will also text display progress.
 6. Use a mouse to rearrange opencv desktop windows for better viewing
 
-### How to Change Settings
+## How to Change Settings
 
 You can change search settings by editing the config.py file directly using nano or use the menu driven menubox.sh bash script.  The relevant search variables are listed below.
 
