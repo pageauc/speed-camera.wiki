@@ -17,6 +17,10 @@ Screen shot of speed-cam main menu
 ## Configuration Settings  
 ***speed-cam.py*** and ***webserver.py*** variable values are stored in the [***config.py***](https://github.com/pageauc/speed-camera/blob/master/config.py) file and are imported
 when speed-cam.py or webserver.py is run.  If [***plugins***](https://github.com/pageauc/speed-camera/wiki/Admin-and-Settings#how-to-manage-plugins) are enabled in the config.py file then the appropriate plugin file will be loaded and the specified plugin settings will override the matching config.py variable setting. Use menubox.sh or nano editor to modify the config.py and/or plugin settings per the comments.   
+To edit config.py using nano editor perform the following from SSH or console session.   
+
+    cd ~/speed-camera
+    nano config.py
 
 Most settings should be OK and should not need to be
 changed. Others may need to be fine tuned.  The openCV settings most likely won't need to be changed unless you are familiar with them.
