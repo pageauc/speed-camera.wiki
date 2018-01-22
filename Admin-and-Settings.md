@@ -1,3 +1,7 @@
+Manage configuration and Plugin Settings
+[Manage Settings using menubox.sh]()   
+[Configuration Settings]()
+[How to Manage Plugins]()
 ## Manage Settings using menubox.sh
 You can use menubox.sh to manage most aspects of running speed-cam.py and webserver.py.  To run menubox.sh from logged in SSH or RPI desktop terminal session perform the following commands
 
