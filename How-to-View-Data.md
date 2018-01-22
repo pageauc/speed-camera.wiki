@@ -1,4 +1,4 @@
-[View Console Verbose Logging]()   
+[View Console Verbose Logging](https://github.com/pageauc/speed-camera/wiki/How-to-View-Data#view-console-verbose-logging)   
 [View OpenCV Video Window]()  
 [How to View Images and or data from a Web Browser]()  
 [View Speed Images on a Web Browser]()  
