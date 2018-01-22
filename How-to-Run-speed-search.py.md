@@ -1,7 +1,7 @@
 [Introduction](https://github.com/pageauc/speed-camera/wiki/How-to-Run-speed-search.py#introduction)   
-[Run from SSH or Terminal Session](https://github.com/pageauc/speed-camera/wiki/How-to-Run-speed-search.py#run-from-ssh-or-terminal-session)  
-[How to Change Settings]()      
-[Display opencv windows on GUI Desktop]()   
+[Run from SSH or Terminal Session](https://github.com/pageauc/speed-camera/wiki/How-to-Run-speed-search.py#run-from-ssh-or-terminal-session)    
+[Display opencv windows on GUI Desktop](https://github.com/pageauc/speed-camera/wiki/How-to-Run-speed-search.py#display-opencv-windows-on-gui-desktop)   
+[How to Change Settings]()    
 ## Introduction
 Occasionally you may want to track a particular vehicle/object.  It can be difficult going through thousands of images.  I wrote this utility to allow searching for similar images that can reduce the total number of files to review. It is not perfect but can be useful.  I find it works reasonably well with white vehicles but others not as reliably. 
 
