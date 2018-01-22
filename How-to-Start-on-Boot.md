@@ -1,11 +1,19 @@
-speed-cam.sh is a bash script that runs speed-cam.py as a background task after a short wait period.  If the script is run a second time it will display the pid of the background task.  speed-cam.sh can be edited using nano to send verbose logging to a log file when running as a background task.  See code comments for changing the default behavior.  Default is no redirection of verbose logging. There is a 10 second wait in the script to allow time for RPI startup services to complete before starting speed-cam.py This can be increased if there is a problem.    
-IMPORTANT: Change the config.py variable verbose=False to suppress console messages, otherwise messages will be sent to the foreground console session and may cause problems.
+[Introduction]()   
+[Ownership of Files and Folders]()   
+[How To Start on Boot]()   
+[How to Automate makehtml.py]()   
 
+## Introduction
+speed-cam.sh is a bash script that runs speed-cam.py as a background task after a short wait period.  If the script is run a second time it will display the pid of the background task.  speed-cam.sh can be edited using nano to send verbose logging to a log file when running as a background task.  See code comments for changing the default behavior.  Default is no redirection of verbose logging. There is a 10 second wait in the script to allow time for RPI startup services to complete before starting speed-cam.py This can be increased if there is a problem.       
+***IMPORTANT:*** Change the config.py variable verbose=False to suppress console messages, otherwise messages will be sent to the foreground console session and may cause problems.
+
+## Ownership of Files and Folders
 Make sure the files in rpi-speed-camera folder are all owned by pi before running process in background as user pi.  To change ownership execute the following command
 
     sudo chown -R pi:pi /home/pi/speed-camera/*
     ls -Rl /home/pi/speed-camera | more
 
+## How To Start on Boot
 To auto launch speed-cam.py and/or webserver.py on boot-up of raspberry pi, perform the following
 
     sudo nano /etc/rc.local
@@ -34,7 +42,7 @@ To stop the speed-cam and or webserver background task.
 
 You can also do this using [menubox.sh](https://github.com/pageauc/rpi-speed-camera/wiki/Admin-and-Settings)
 
-###Automate makehtml.py
+## How to Automate makehtml.py
 
 If you are running speed-cam.py and webserver.py as background tasks on boot, you may wish to automate creation of web pages by adding makehtml.py to a crontab entry per the following
 
