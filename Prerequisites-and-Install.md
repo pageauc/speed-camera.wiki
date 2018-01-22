@@ -3,6 +3,7 @@ What's Needed and How to Get It
 * [Requirements for Raspberry Pi Computer](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#requirements-for-raspberry-pi-computer)
 * [Quick Install](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#quick-install)
 * [Manual Install](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#manual-install)
+* [Install using git clone]()
 * [Windows or Non RPI Unix Installs](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#windows-or-non-rpi-unix-installs)
 
 ## Requirements for Windows and Non RPI Unix Distro's
@@ -50,6 +51,21 @@ or menubox.sh
 
 [How to Run](https://github.com/pageauc/rpi-speed-camera/wiki/How-to-Run) 
 
+## Install using git clone    
+You can also use git clone to copy the files to your RPI.
+
+    cd ~
+    git clone https://github.com/pageauc/rpi-speed-camera.git
+ 
+The speed-cam files will be in the /home/pi/rpi-speed-camera folder. You can
+then move them to another location if you wish.
+ 
+Note A default images folder will be created to store jpg speed photos. There is an
+image_path variable in the config.py file.  Use nano editor to change path and/or
+other variables as desired.
+
+Use the calibrate option and follow instructions below to calculate an accurate
+value for IMAGE_VIEW_FT variable in the speed_settings.py
 ## Windows or Non RPI Unix Installs
 
 For Windows or Unix computer platforms (non RPI or Debian) ensure you have the most up-to-date version of Python. See [***python.org Downloads***](https://www.python.org/downloads).  Download and run python install for your computer and Operating system. The latest python versions include numpy and a recent opencv version that is required to run this code. You will also need a USB web cam installed and working. 
