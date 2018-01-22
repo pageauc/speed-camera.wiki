@@ -51,7 +51,7 @@ or menubox.sh
 
 [How to Run](https://github.com/pageauc/rpi-speed-camera/wiki/How-to-Run) 
 
-## Install using git clone    
+## Install Using git clone    
 You can also use git clone to copy the files to your RPI.
 
     cd ~
