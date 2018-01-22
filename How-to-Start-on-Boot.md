@@ -1,6 +1,6 @@
 [Introduction](https://github.com/pageauc/speed-camera/wiki/How-to-Start-on-Boot#introduction)   
 [Ownership of Files and Folders](https://github.com/pageauc/speed-camera/wiki/How-to-Start-on-Boot#ownership-of-files-and-folders)   
-[How To Start on Boot]()   
+[How To Start on Boot](https://github.com/pageauc/speed-camera/wiki/How-to-Start-on-Boot#how-to-start-on-boot)   
 [How to Automate makehtml.py]()   
 
 ## Introduction
