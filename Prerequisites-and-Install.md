@@ -56,7 +56,12 @@ You can also use git clone to copy the files to your RPI.
 
     cd ~
     git clone https://github.com/pageauc/rpi-speed-camera.git
- 
+    cd speed-camera
+    chmod +x *sh
+    chmod +x *py
+    chmod -x config.py
+    chmod +x rclone-samples/*sh
+
 The speed-cam files will be in the /home/pi/rpi-speed-camera folder. You can
 then move them to another location if you wish.
  
