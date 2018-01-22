@@ -1,7 +1,7 @@
 [View Console Verbose Logging](https://github.com/pageauc/speed-camera/wiki/How-to-View-Data#view-console-verbose-logging)   
 [View OpenCV Video Window](https://github.com/pageauc/speed-camera/wiki/How-to-View-Data#view-opencv-video-window)  
 [How to View Images and or data from a Web Browser](https://github.com/pageauc/speed-camera/wiki/How-to-View-Data#how-to-view-images-and-or-data-from-a-web-browser)  
-[View Speed Images on a Web Browser]()  
+[View Speed Images on a Web Browser](https://github.com/pageauc/speed-camera/wiki/How-to-View-Data#view-speed-images-on-a-web-browser)  
 [View Combined image/data html pages on a Web Browser]()  
 ## View Console Verbose Logging
 Edit/Review config.py using nano or menubox.sh to verify the following variable settings (defaults) 
