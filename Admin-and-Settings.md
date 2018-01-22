@@ -1,4 +1,3 @@
-Manage configuration and Plugin Settings   
 [Manage Settings using menubox.sh](https://github.com/pageauc/speed-camera/wiki/Admin-and-Settings#manage-settings-using-menuboxsh)   
 [Configuration Settings](https://github.com/pageauc/speed-camera/wiki/Admin-and-Settings#configuration-settings)  
 [How to Manage Plugins](https://github.com/pageauc/speed-camera/wiki/Admin-and-Settings#how-to-manage-plugins)   
