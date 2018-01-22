@@ -50,20 +50,6 @@ also on raspberry pi 3's activate opengl support using
 
 From 9 Advanced Options select AA GL Driver then enable driver and reboot 
 
-## Install using git clone    
-You can also use git clone to copy the files to your RPI.
 
-    cd ~
-    git clone https://github.com/pageauc/rpi-speed-camera.git
- 
-The speed-cam files will be in the /home/pi/rpi-speed-camera folder. You can
-then move them to another location if you wish.
- 
-Note A default images folder will be created to store jpg speed photos. There is an
-image_path variable in the config.py file.  Use nano editor to change path and/or
-other variables as desired.
-
-Use the calibrate option and follow instructions below to calculate an accurate
-value for IMAGE_VIEW_FT variable in the speed_settings.py
 
 [How to Change Settings](https://github.com/pageauc/rpi-speed-camera/wiki/Admin-and-Settings) 
