@@ -22,7 +22,7 @@ To edit config.py using nano editor perform the following from SSH or console se
     cd ~/speed-camera
     nano config.py
 
-Most settings should be OK and should not need to be
+Most settings will be OK and should not need to be
 changed. Others may need to be fine tuned.  The openCV settings most likely won't need to be changed unless you are familiar with them.
 
 ***NOTE:*** if log_data_to_file is set, it will save tracking data to a speed-cam.csv file
