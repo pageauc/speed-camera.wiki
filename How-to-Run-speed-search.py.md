@@ -1,4 +1,7 @@
-
+[Introduction]()   
+[Run from SSH or Terminal Session]()
+[How to Change Settings]()  
+[Display opencv windows on GUI Desktop]()
 ## Introduction
 Occasionally you may want to track a particular vehicle/object.  It can be difficult going through thousands of images.  I wrote this utility to allow searching for similar images that can reduce the total number of files to review. It is not perfect but can be useful.  I find it works reasonably well with white vehicles but others not as reliably. 
 
