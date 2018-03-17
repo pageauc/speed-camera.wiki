@@ -9,11 +9,7 @@ What's Needed and How to Get It
 ## Requirements for Windows and Non RPI Unix Distro's
 Requires a ***USB Web Camera*** with [python installed]( https://www.python.org/downloads) and configured. See [Details for Windows or non RPI unix distro's](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#windows-or-non-rpi-unix-installs) 
 
-***NOTE*** If you want to try to use an IP camera here is a link to code.
-
-    https://github.com/BrandonJoffe/home_surveillance/blob/master/captureFeed.py
-
-You will need to change speed-cam.py to use the IP camera feed.  As I do not own an IP camera Let me know if you implement this for speed-cam.py
+***NOTE*** If you want to try to use an IP camera here is a link to code https://github.com/BrandonJoffe/home_surveillance/blob/master/captureFeed.py You will need to change speed-cam.py to use the IP camera feed.  As I do not own an IP camera Let me know if you implement this for speed-cam.py
 
 ## Requirements for Raspberry Pi Computer
 A Raspberry Pi computer with a **RPI camera module** or **web camera installed**, configured and tested to verify it is working. I used a RPI model 3, B2 but a B+ or earlier will work OK. If you experience slow performance with a single core computer try replacing config.py with config.py.240 file per commands below
