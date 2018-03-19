@@ -13,14 +13,15 @@ To Calibrate cal_obj_px and cal_obj_mm variables perform the following
 * Run ***./menubox.sh*** or ***nano config.py*** and edit [config.py](https://github.com/pageauc/speed-camera/blob/master/config.py) variable ***calibrate=True***
 * if required Adjust the y_upper and y_lower variables to cover the road area. Note image 0,0 is the top left hand corner and values are in pixels. Do not exceed the CAMERA_HEIGHT value
 * In nano save changes ( ctl-x y to save )
-* Use menubox.sh to stop the restart speed-cam.py so new settings will take effect.
+* Use ***menubox.sh*** to stop then restart speed-cam.py so new settings will take effect.
 * Motion will automatically be detected and calibration images will be put in images folder with prefix calib-
-* Monitor progress and calibration images. Press ctrl-c to Quit when done.
-* View calibration images with image viewer program or via webserver and use hash marks to record cal_obj_px for vehicle/object length Note each division is 10 pixels. I use filezilla to transfer files to/from my PC and the RPI using sftp protocol and the RPI IP address.
-* Record cal_obj_mm length of the speed object above in millimeters
-* You should use several photos to confirm and average results.
-* Use nano to edit the config.py and change values for variables cal_obj_px and cal_obj_mm to new values. Also change variable calibrate = False
-* Exit nano then start speed_cam.py and monitor console messages. Perform a test using a vehicle at a known speed to verify calibration.
+* Use web browser to view images and monitor progress and calibration images. 
+* Use ***menubox.sh*** to stop speed camera (No PID will be displayed.
+* From a web browser access webserver to View calibration images and use image hash marks to record cal_obj_px for vehicle/object length ***Note each division is 10 pixels***. I use filezilla to transfer files to/from my PC and the RPI using sftp protocol and the RPI IP address.
+* Record cal_obj_mm length of the speed object above in millimeters. You should use several photos to confirm and average results.
+* Use menubox.sh to edit the config.py settings.  Change values for variables ***cal_obj_px*** and ***cal_obj_mm*** to new values. Also change variable ***calibrate = False***.  and ***verbose = True***. ctrl-x y to save nano changes.
+* Use menubox.sh to stop speed-cam.py. PID will NOT be displayed on menu. 
+* Exit menubox.sh and start speed-cam.py from console.  ***./speed-cam.py*** then monitor console messages. Perform a test using a vehicle at a known speed to verify calibration.
 * Make sure y_upper and y_lower variables are correctly set for the area to monitor zone. This will restrict motion detection to area between these variable values. Make sure top of vehicles/objects is included.
 
 Please note that if road is too close and/or vehicles are moving too quickly then the camera may not capture motion and/or record vehicle in speed photo.
