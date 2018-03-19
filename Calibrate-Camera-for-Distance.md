@@ -10,7 +10,7 @@ To Calibrate cal_obj_px and cal_obj_mm variables perform the following
 * Login to RPI using SSH or desktop terminal session and [cd to speed-camera folder and run menubox.sh](https://github.com/pageauc/speed-camera/wiki/How-to-Run#admin-with-menuboxsh)
 * Use [menubox.sh](https://github.com/pageauc/speed-camera/wiki/How-to-Run#admin-with-menuboxsh) to run webserver and speed-cam.py as background tasks. 
 * Access [webserver images from a browser](https://github.com/pageauc/speed-camera/wiki/How-to-View-Data#how-to-view-images-and-or-data-from-a-web-browser) and adjust camera to point to the view to be monitored.
-* Run ***./menubox.sh*** or ***nano config.py*** and edit [config.py](https://github.com/pageauc/speed-camera/blob/master/config.py) variable ***calibrate=True***. If required Adjust the y_upper and y_lower variables to cover the road area. Note image 0,0 is the top left hand corner and values are in pixels. Do not exceed the CAMERA_HEIGHT value
+* Use ***menubox.sh*** to edit [config.py](https://github.com/pageauc/speed-camera/blob/master/config.py) variable ***calibrate=True***. If required Adjust the y_upper and y_lower variables to cover the road area. Note image 0,0 is the top left hand corner and values are in pixels. Do not exceed the CAMERA_HEIGHT value
 * In nano save changes ***ctl-x y to save***
 * Use ***menubox.sh*** to stop then restart speed-cam.py so new settings will take effect.
 * Motion will automatically be tracked and calibration images will be put in images folder with prefix calib-
