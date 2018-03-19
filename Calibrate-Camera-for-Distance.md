@@ -20,8 +20,8 @@ To Calibrate cal_obj_px and cal_obj_mm variables perform the following
 * Record cal_obj_mm length of the speed object above in millimeters. You should use several photos to confirm and average results.
 * Use menubox.sh to edit the config.py settings. Change values for variables ***cal_obj_px*** and ***cal_obj_mm*** to new values. Also change variable ***calibrate = False***.  and ***verbose = True***. ctrl-x y to save nano changes.
 * Use menubox.sh to stop speed-cam.py. PID will NOT be displayed on menu. 
-* Exit menubox.sh and start speed-cam.py from console.  ***./speed-cam.py*** then monitor console messages. Perform a test using a vehicle at a known speed to verify calibration.
-* Make sure y_upper and y_lower variables are correctly set for the area to monitor zone. This will restrict motion detection to area between these variable values. Make sure top of vehicles/objects is included.
+* Exit menubox.sh and [start speed-cam.py from console](https://github.com/pageauc/speed-camera/wiki/How-to-Run#how-to-run-and-view-verbose-log-messages).  Monitor ***./speed-cam.py*** console messages. Perform a test using a vehicle at a known speed to verify calibration.
+* Make sure y_upper and y_lower variables are correctly set for the area to monitor zone. This will restrict motion tracking to area between these variable values. Make sure top of vehicles/objects is included.
 
 Please note that if road is too close and/or vehicles are moving too quickly then the camera may not capture motion and/or record vehicle in speed photo.
 
