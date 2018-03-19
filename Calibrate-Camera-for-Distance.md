@@ -13,7 +13,7 @@ To Calibrate cal_obj_px and cal_obj_mm variables perform the following
 * Run ***./menubox.sh*** or ***nano config.py*** and edit [config.py](https://github.com/pageauc/speed-camera/blob/master/config.py) variable ***calibrate=True***
 * if required Adjust the y_upper and y_lower variables to cover the road area. Note image 0,0 is the top left hand corner and values are in pixels. Do not exceed the CAMERA_HEIGHT value
 * In nano save changes ( ctl-x y to save )
-* Start speed-cam.py eg python ./speed-cam.py
+* Use menubox.sh to stop the restart speed-cam.py so new settings will take effect.
 * Motion will automatically be detected and calibration images will be put in images folder with prefix calib-
 * Monitor progress and calibration images. Press ctrl-c to Quit when done.
 * View calibration images with image viewer program or via webserver and use hash marks to record cal_obj_px for vehicle/object length Note each division is 10 pixels. I use filezilla to transfer files to/from my PC and the RPI using sftp protocol and the RPI IP address.
