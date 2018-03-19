@@ -9,10 +9,11 @@ To Calibrate cal_obj_px and cal_obj_mm variables perform the following
 
 * Login to RPI using putty SSH or desktop terminal session and [***cd ~/speed-camera*** folder then run ***./menubox.sh***](https://github.com/pageauc/speed-camera/wiki/How-to-Run#admin-with-menuboxsh)
 * Use [***menubox.sh***](https://github.com/pageauc/speed-camera/wiki/How-to-Run#admin-with-menuboxsh) to START webserver.py (record browser url) and speed-cam.py as background tasks. PID (process ID) will be displayed when running. 
-* Access URL for speed camera [webserver using a network computer web browser](https://github.com/pageauc/speed-camera/wiki/How-to-View-Data#how-to-view-images-and-or-data-from-a-web-browser). Wait for a motion tracking event or manually tigger, then View speed images and adjust camera to point to the view to be monitored. ***Note*** you may need to ***vflip*** and/or ***hflip*** image by editing appropriate [***config.py***](https://github.com/pageauc/speed-camera/blob/master/config.py) setting. Then STOP/START speed-cam.py using ***menubox.sh*** PID will be displayed when running.
-* Use ***menubox.sh*** to edit [***config.py***](https://github.com/pageauc/speed-camera/blob/master/config.py) variable ***calibrate = True***. If required Adjust the ***y_upper*** and ***y_lower*** variables values to cover the road area. ***Note*** image 0,0 is the top left hand corner and values are in pixels. Do not exceed the CAMERA_HEIGHT value
-* In nano save changes ***ctl-x y to save***
-* Use ***menubox.sh*** to stop then restart speed-cam.py so new settings will take effect. PID will be displayed when running.
+* Access URL for speed camera [webserver using a network computer web browser](https://github.com/pageauc/speed-camera/wiki/How-to-View-Data#how-to-view-images-and-or-data-from-a-web-browser). Wait for a motion tracking event or manually tigger, then View speed images and adjust camera to point to the view to be monitored. 
+* Use ***menubox.sh*** to edit [***config.py***](https://github.com/pageauc/speed-camera/blob/master/config.py) variable ***calibrate = True***. If required Adjust the ***y_upper*** and ***y_lower*** variables values to cover the road area. ***Note*** image 0,0 is the top left hand corner and values are in pixels. Do not exceed the CAMERA_HEIGHT value. 
+You may need to ***vflip*** and/or ***hflip*** image by editing appropriate [***config.py***](https://github.com/pageauc/speed-camera/blob/master/config.py) setting. 
+* In nano press ***ctl-x y to save changes and exit***. 
+* Use ***menubox.sh*** to STOP/START speed-cam.py so new settings will take effect. PID will be displayed when running.
 * Motion will automatically be tracked and calibration images will be put in ***media/images*** folder with prefix calib-
 * Use web browser to view calibration images as motion tracking is triggered.  Refresh Web Browser to update display. You can also view the CSV data details using menubox.sh 
 * Use ***menubox.sh*** to stop speed camera (No PID will be displayed).
