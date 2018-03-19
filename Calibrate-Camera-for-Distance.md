@@ -7,10 +7,10 @@ Measure vehicle/object using a tape measure or reference make and model lengths 
 
 To Calibrate cal_obj_px and cal_obj_mm variables perform the following
 
-* Setup the speed camera to point to the view to be monitored.
+* Use [menubox.sh](https://github.com/pageauc/speed-camera/wiki/How-to-Run#admin-with-menuboxsh) to run webserver and speed-cam.py as background tasks. 
+* Access [webserver images from a browser](https://github.com/pageauc/speed-camera/wiki/How-to-View-Data#how-to-view-images-and-or-data-from-a-web-browser) and adjust seed camera to point to the view to be monitored.
 * Login to RPI using SSH or desktop terminal session and cd to speed-camera folder
-* Use nano to edit config.py.
-* Edit variable calibrate=True
+* Run ***./menubox.sh*** or ***nano config.py*** and edit config.py variable ***calibrate=True***
 * if required Adjust the y_upper and y_lower variables to cover the road area. Note image 0,0 is the top left hand corner and values are in pixels. Do not exceed the CAMERA_HEIGHT value
 * In nano save changes ( ctl-x y to save )
 * Start speed-cam.py eg python ./speed-cam.py
