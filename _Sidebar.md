@@ -1,6 +1,6 @@
 
 [Wiki Home](https://github.com/pageauc/rpi-speed-camera/wiki)     
-[Description](https://github.com/pageauc/rpi-speed-camera/wiki/Program-Description)   
+[Description, Issues, Features](https://github.com/pageauc/rpi-speed-camera/wiki/Program-Description)   
 [How to Install or Upgrade](https://github.com/pageauc/rpi-speed-camera/wiki/Prerequisites-and-Install)   
 [How to Run](https://github.com/pageauc/rpi-speed-camera/wiki/How-to-Run)  
 [Change Settings and Plugins](https://github.com/pageauc/rpi-speed-camera/wiki/Admin-and-Settings)  
