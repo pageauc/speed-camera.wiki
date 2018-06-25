@@ -45,3 +45,5 @@ and reduces opencv processing on large image video streams.
 * Includes optional special purpose plugins that overlay variables in config.py.
 * Includes two plugins designed for use as simple security application for picam or webcam.
 * Includes rclone install and scripts for uploading media to a remote storage name.
+* includes sqlite3 database for speed data including sql query reports.
+* Include gnuplot data graphing of speed data from sqlite3 database.
