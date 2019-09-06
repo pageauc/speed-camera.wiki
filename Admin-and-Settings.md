@@ -26,7 +26,7 @@ To edit config.py using nano editor perform the following from SSH or console se
 Most settings will be OK and should not need to be
 changed. Others may need to be fine tuned.  The openCV settings most likely won't need to be changed unless you are familiar with them.
 
-***NOTE:*** if log_data_to_file is set, it will save tracking data to a speed-cam.csv file
+***NOTE:*** if log_data_to_CSV is set, it will save tracking data to a speed-cam.csv file
 in the same folder as speed-cam.py  eg speed-cam.csv This file is used for generating web pages using the makehtml.py script.
 
 ## How to Manage Plugins
