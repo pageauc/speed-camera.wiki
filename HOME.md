@@ -10,7 +10,8 @@
 * [How to View Speed Data](https://github.com/pageauc/rpi-speed-camera/wiki/How-to-View-Data)  
 * [How to Run speed-search.py](https://github.com/pageauc/rpi-speed-camera/wiki/How-to-Run-speed-search.py) 
 * [How to Start on Boot]( https://github.com/pageauc/rpi-speed-camera/wiki/How-to-Start-on-Boot)   
-* [How to Remotely Manage config using watch-app.sh](https://github.com/pageauc/speed-camera/wiki/watch-app.sh-Remote-Manage-Config)       
+* [How to Remotely Manage config using watch-app.sh](https://github.com/pageauc/speed-camera/wiki/watch-app.sh-Remote-Manage-Config)  
+* [How to use OPENALPR with speed camera](https://github.com/pageauc/speed-camera/wiki/alpr-speed.py---Process-speed-images-with-OPENALPR-Automatic-License-Plate-Reader)   
 * [Github Repo](https://github.com/pageauc/rpi-speed-camera)
 
 ## menubox.sh
