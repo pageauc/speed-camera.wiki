@@ -1,6 +1,6 @@
 ## How to Use OPENALPR with speed-camera
 
-This sample [alpr-speed.py](https://github.com/pageauc/speed-camera/blob/master/alpr-speed.py) script will read speed-cam.py image paths from sqlite3 database entries.
+The sample [alpr-speed.py](https://github.com/pageauc/speed-camera/blob/master/alpr-speed.py) script will read speed-cam.py image paths from sqlite3 database entries.
 It will then use openalpr to search for license plate numbers in the speed-cam.py images.  This method takes advantage
 of speed-cam.py motion tracking to only process potential candidates for real moving vehicles or objects.
 
@@ -41,5 +41,10 @@ Since the camera will be positioned to read license plates the speed calibration
 Make sure openalpr is installed and can be run.
 Collect speed camera images with license plate(s) showing on the images.  The image entries will be added to the data/speed_cam.db database file.  The status column of the speed table will store the processing status of alpr-speed.py
 
-Open SSH or terminal session and 
+Open SSH or terminal session and run alpr-speed.py per
+
+    cd ~/speed-camera
+    ./alpr-speed.py
+
+Processing status will be displayed as images are read.  Any license data that is found will be displayed on the screen.  Note this script is still under development.
   
