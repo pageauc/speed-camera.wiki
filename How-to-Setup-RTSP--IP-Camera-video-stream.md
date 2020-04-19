@@ -13,7 +13,7 @@ To set the video source to an rtsp IP camera edit the config.py file using nano
 Above is just an example. Adjust the video stream rtsp:// setting to the IP address and connection string for your IP camera per documentation. 
 
 ## Examples from Tony Reinke treinke@gmail.com
-I have a Raspberry Pi 4 with 4gb of ram and I was able to push it to 1280x720 with consistent video video.  If someone asks about authentication, the pattern is 
+I have a Raspberry Pi 4 with 4gb of ram and I was able to push it to 1280x720 with consistent video.  If someone asks about authentication, the pattern is 
 
     WEBCAM_SRC = "rtsp://username:password@ipaddress"  
 
