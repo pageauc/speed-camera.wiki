@@ -1,8 +1,7 @@
 ## How to Use OPENALPR with speed-camera
 
 The sample [alpr-speed.py](https://github.com/pageauc/speed-camera/blob/master/alpr-speed.py) script will read speed-cam.py image paths from sqlite3 database entries.
-It will then use openalpr to search for license plate numbers in the speed-cam.py images.  This method takes advantage
-of speed-cam.py motion tracking to only process potential candidates for real moving vehicles or objects.
+It will then use openalpr to search for license plate numbers in the speed-cam.py images per the data/speed-cam.db sqlite database entries.  This method takes advantage of speed-cam.py motion tracking to only process potential candidates for real moving vehicles or objects.
 
 You will need to configure openalpr to suit your needs eg
 country and regions Etc.  As each image is processed the speed_cam.db speed table
@@ -24,6 +23,7 @@ csv or other file.
 I installed openalpr on RPI's per
 
     sudo apt-get install python-openalpr
+    sudo apt-get install python3-openalpr  
     sudo apt-get install openalpr install openalpr-daemon
     sudo apt-get openalpr-utils libopenalpr-dev
 
@@ -41,7 +41,7 @@ country/state province etc.  Default is us on  (Ontario Canada). See list of alp
     cd ~ speed-camera
     nano alpr-speed.py
 
-Edit the User variable section per sample below.
+Edit the User variable section per sample below. For more information about openalpr see https://github.com/openalpr/openalpr
 
     #=================
     # User Variables
