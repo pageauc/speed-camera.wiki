@@ -84,12 +84,17 @@ query the data/speed_cam.db database to display plate information.  Note there m
 
 Example query for licence plate data in the sqlite3 database.
   
-   cd ~/speed-camera
-   sqlite3 data/speed_cam.db
+    cd ~/speed-camera
+    sqlite3 data/speed_cam.db
     
 Perform the following query in the sqlite console
   
-   SELECT status, image_path FROM speed WHERE status NOT NULL;
-   or SELECT status, image_path FROM speed WHERE status LIKE 'Plate%'
+    SELECT status, image_path 
+    FROM speed 
+    WHERE status NOT NULL;
+
+or 
+
+    SELECT status, image_path FROM speed WHERE status LIKE 'Plate%'
 
 ctl-d to exit sqlite3 console
