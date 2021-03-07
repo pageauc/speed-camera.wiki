@@ -9,10 +9,10 @@ You will need to configure openalpr to suit your needs eg
 country and regions Etc.  As each image is processed the speed_cam.db speed table
 status field will be updated to 'none' or plate infor. image is only processed once.
 
-For more details regarding OPENALPR   
-Github repo at https://github.com/openalpr/openalpr
-and 
-OpenAlpr Docs at http://doc.openalpr.com/
+For more details regarding OPENALPR See    
+Github repo at https://github.com/openalpr/openalpr  
+and   
+OpenAlpr Docs at http://doc.openalpr.com/  
 
 
 ### Note
