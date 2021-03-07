@@ -81,13 +81,14 @@ Processing status will be displayed as images are read.  Any license data that i
 
 Run alpr-speed.py until plate data is found.  This can be viewed on the webserver images. If plates data has been found you can
 query the data/speed_cam.db database to display plate information.  Note there may be multiple plate data per image.
-Example query for licence plate data in the sqlite3 database
 
+Example query for licence plate data in the sqlite3 database.
+  
    cd ~/speed-camera
    sqlite3 data/speed_cam.db
-
+    
 Perform the following query in the sqlite console
-
+  
    SELECT status, image_path FROM speed WHERE status NOT NULL;
    or SELECT status, image_path FROM speed WHERE status LIKE 'Plate%'
 
