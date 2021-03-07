@@ -21,7 +21,7 @@ image for license plate capture purposes.  It is suggested you set speed-cam.py 
 image resolution WIDTH and HEIGHT to 640x480 with image_bigger = 1.0
 
 This script will print out the license plates info.  It will also add a license plate data 
-the status column of the data/speed_cam_db sqlite3 database.  This code is still under
+status column to the ***data/speed_cam_db*** sqlite3 database.  This demo code is still under
 development.  It is also possible to add code to save results to another sqlite database table,
 csv or other file.
 
