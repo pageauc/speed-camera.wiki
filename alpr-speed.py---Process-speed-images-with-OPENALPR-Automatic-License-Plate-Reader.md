@@ -11,8 +11,7 @@ status field will be updated to 'none' or plate infor. image is only processed o
 
 For more details regarding OPENALPR See    
 Github repo at https://github.com/openalpr/openalpr  
-and   
-OpenAlpr Docs at http://doc.openalpr.com/  
+and OpenAlpr Docs at http://doc.openalpr.com/  
 
 
 ### Note
