@@ -82,7 +82,8 @@ Open SSH or terminal session and run alpr-speed.py per
     cd ~/speed-camera
     ./alpr-speed.py
 
-Processing status will be displayed as images are read.  Any license data that is found will be displayed on the screen.  Note this script is still under development.
+Processing status will be displayed as images are read.  Any license data that is found will be displayed on the screen.   
+***Note*** this script is for demonstration purposes and you may need to customize to suit your needs.
   
 ### How to Query Sqlite3 DB for Plate data
 
