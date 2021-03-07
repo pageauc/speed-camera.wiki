@@ -95,6 +95,8 @@ Perform the following query in the sqlite console
 
 or 
 
-    SELECT status, image_path FROM speed WHERE status LIKE 'Plate%'
+    SELECT status, image_path 
+    FROM speed 
+    WHERE status LIKE 'Plate%'
 
 ctl-d to exit sqlite3 console
