@@ -9,6 +9,9 @@ You will need to configure openalpr to suit your needs eg
 country and regions Etc.  As each image is processed the speed_cam.db speed table
 status field will be updated to 'none' or plate infor. image is only processed once.
 
+For more details regarding OPENALPR See https://github.com/openalpr/openalpr and Docs at http://doc.openalpr.com/
+
+
 ### Note
 When using speed camera for openalpr purposes the speed settings will
 most likely not be needed and motion tracking will only be used for triggering
