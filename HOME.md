@@ -5,6 +5,7 @@
 * [How to Install or Upgrade](https://github.com/pageauc/rpi-speed-camera/wiki/Prerequisites-and-Install)   
 * [How to Run](https://github.com/pageauc/rpi-speed-camera/wiki/How-to-Run)    
 * [How to Edit Settings and Plugins](https://github.com/pageauc/rpi-speed-camera/wiki/Admin-and-Settings)
+* [How to Tune Motion Tracking](https://github.com/pageauc/speed-camera/wiki/How-to-Tune-Motion-Tracking-Settings)  
 * [How to Use an RTSP IP Camera video stream](https://github.com/pageauc/speed-camera/wiki/How-to-Setup-RTSP--IP-Camera-video-stream)  
 * [How to Calibrate](https://github.com/pageauc/rpi-speed-camera/wiki/Calibrate-Camera-for-Distance)  
 * [How to Manage rclone Remote Storage File Transfer](https://github.com/pageauc/speed-camera/wiki/Manage-rclone-Remote-Storage-File-Transfer)         
