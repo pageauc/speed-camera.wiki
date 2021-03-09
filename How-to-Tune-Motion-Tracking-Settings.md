@@ -1,4 +1,4 @@
-* [x-diff px distance between track points](https://github.com/pageauc/speed-camera/wiki/How-to-Tune-Motion-Tracking-Settings#x_diff-distance-in-pixels-from-last-track-point)  
+* [x-diff Distance in pixels from last track point](https://github.com/pageauc/speed-camera/wiki/How-to-Tune-Motion-Tracking-Settings#x_diff-distance-in-pixels-from-last-track-point)  
 
 
 
