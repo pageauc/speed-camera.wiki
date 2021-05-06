@@ -15,7 +15,7 @@ There are lots of factors that can affect a real time computer vision program.  
 * There are timeouts in the configuration that may be delaying camera and object tracking. Timeouts are designed to prevent an incomplete track from holding onto motion processing. 
 * It takes time to save an image so this will cause a delay in opencv processing.  
 * If RPI is not a quad core then threading may cause a slow down due to heating, reducing cpu speed or a mismatch in cpu processing versus camera framerate.   
-* Objects (vehicles) going in different directions on a road will be at different distances.  I implemented calibration settings for different directions. 
+* Objects (vehicles) going in different directions on a road will be at different distances.  There are now separate calibration settings for different directions. 
 * Tracking at edges of image will be farther away than in the middle of the image.  This can affect calculations depending on angles and camera setup.
 * The center of the OpenCV contours are used as reference points for motion tracking.  This can jump around somewhat due to lighting or other factors causing change in tracking speed.  The final speed is an average between start and end of track trigger length.
 * Camera video streaming may slow opencv down.  Setting the fastest camera FRAMERATE does not always improve performance.  There is a balance between camera speed and processor speed.  I have tried to accommodate for this in the different configurations (now plugins) but would not know if computer was single core, quad core, overclocked, faster cpu, Etc.
