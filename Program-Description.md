@@ -17,7 +17,7 @@ There are lots of factors that can affect a real time computer vision program.  
 * If RPI is not a quad core then threading may cause a slow down due to heating, reducing cpu speed or a mismatch in cpu processing versus camera framerate.   
 * Objects (vehicles) going in different directions on a road will be at different distances.  There are now separate calibration settings for different directions. 
 * Tracking at edges of image will be farther away than in the middle of the image.  This can affect calculations depending on angles and camera setup.
-* The center of the OpenCV contours are used as reference points for motion tracking.  This can jump around somewhat due to lighting or other factors causing change in tracking speed.  The final speed is an average between start and end of track trigger length.
+* The center of the OpenCV contours are used as reference points for motion tracking.  This can jump around somewhat due to lighting or other factors causing change in tracking speed.  The final speed is an average between start and final total track length.
 * Camera video streaming may slow opencv down.  Setting the fastest camera FRAMERATE does not always improve performance.  There is a balance between camera speed and processor speed.  I have tried to accommodate for this in the different configurations (now plugins) but would not know if computer was single core, quad core, overclocked, faster cpu, Etc.
 * There are differences between a USB web camera and a pi-camera that are not factored into the code.
 * Different pi-camera models will have different capabilities, speed and resolutions, Etc.  This also has not been factored into the code. There are similar issues with usb web cameras as well.
