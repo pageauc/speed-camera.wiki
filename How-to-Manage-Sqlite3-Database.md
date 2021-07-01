@@ -14,6 +14,7 @@ changing the DB_NAME in config.py.
 
 ### 2. Delete data/speed_cam.db
 
+    cd ~/speed-camera
     rm data/dpeed_cam.db
 
 Also see [How to View Speed Camera Data](https://github.com/pageauc/speed-camera/wiki/How-to-View-Data)
