@@ -24,8 +24,11 @@ The database and structure will be recreated on next restart but your db history
 
 ### 3. Change config.py sqlite3 variable settings
 
-You can change any of the following or any combination in [config.py](https://github.com/pageauc/speed-camera/blob/master/config.py). I suggest just creating a new
-db table.  eg DB_TABLE= "speed2".  The speed table will still exist and you can change back to it if you
+You can change any of the following or any combination in [config.py](https://github.com/pageauc/speed-camera/blob/master/config.py). I suggest just creating a new database table per config.py setting below 
+
+    DB_TABLE= "speed2"  
+
+The previous ***speed*** database table will still exist and you can change back to it if you
 want to run historical reports or graphs.
 
     # Sqlite3 Settings   in config.py
