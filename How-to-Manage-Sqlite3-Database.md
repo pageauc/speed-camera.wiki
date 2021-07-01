@@ -47,3 +47,6 @@ as new data and images are collected.
     rm media/recent/*
 
 (Optional) You can also create custom plugins for special database configuration changes or settings.
+
+
+Also see [How to View Speed Camera Data](https://github.com/pageauc/speed-camera/wiki/How-to-View-Data)
