@@ -10,8 +10,9 @@
 [rclone Remote Storage File Transfer](https://github.com/pageauc/speed-camera/wiki/Manage-rclone-Remote-Storage-File-Transfer)   
 [How to View Speed Data](https://github.com/pageauc/rpi-speed-camera/wiki/How-to-View-Data)   
 [How to Run speed-search.py](https://github.com/pageauc/rpi-speed-camera/wiki/How-to-Run-speed-search.py)        
-[How to Start on Boot]( https://github.com/pageauc/rpi-speed-camera/wiki/How-to-Start-on-Boot)     
-[How to use OPENALPR with speed camera](https://github.com/pageauc/speed-camera/wiki/alpr-speed.py---Process-speed-images-with-OPENALPR-Automatic-License-Plate-Reader)    
+[How to Start on Boot]( https://github.com/pageauc/rpi-speed-camera/wiki/How-to-Start-on-Boot)   
+[How to Manage Sqlite3 Database](https://github.com/pageauc/speed-camera/wiki/How-to-Manage-Sqlite3-Database)       
+[How to use OPENALPR with speed camera](https://github.com/pageauc/speed-camera/wiki/alpr-speed.py---Process-speed-images-with-OPENALPR-Automatic-License-Plate-Reader)     
 [watch-app.sh Remote config](https://github.com/pageauc/speed-camera/wiki/watch-app.sh-Remote-Manage-Config)    
 [Github Repo](https://github.com/pageauc/rpi-speed-camera)
 
