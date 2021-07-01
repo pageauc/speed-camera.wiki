@@ -3,7 +3,8 @@ The sqlite3 database and schema structure will automatically be created by speed
 
 First stop speed_cam.py using menubox.sh or from console using ***speed-cam.sh stop***
 
-## Rename data/speed_cam.db to another name
+Below is a list of options.
+## 1. Rename data/speed_cam.db to another name
 
     cd ~/speed-camera
     mv data/speed_cam.db data/speed_cam_30jun21.db
@@ -11,13 +12,13 @@ First stop speed_cam.py using menubox.sh or from console using ***speed-cam.sh s
 A fresh copy will be created on restart.  If you do not delete images you can restore back to old database by
 changing the DB_NAME in config.py.  
 
-## Delete data/speed_cam.db
+## 2. Delete data/speed_cam.db
 
     rm data/dpeed_cam.db
 
 The database and structure will be recreated on next restart but your db history will be lost.
 
-## Change config.py sqlite3 variable settings
+## 3. Change config.py sqlite3 variable settings
 
 You can change any of the following or any combination in config.py. I suggest just creating a new
 db table.  eg DB_TABLE= "speed2".  The speed table will still exist and you can change back to it if you
@@ -32,11 +33,14 @@ want to run historical reports or graphs.
 You can then decide if you want to keep media/images or start a new media/images folder or delete everything..  Depending on what you
 do above and how much space you have..
 
-Simplest would be just to change db name   eg DB_NAME = "speed_cam_2.db"
+Simplest would be just to change db name eg DB_NAME = "speed_cam_2.db"
 
 Restart speed_cam.py
 
 If you are having problems with media/recent then the symbolic links can just be deleted and new ones will be created
-as new data and images are collected.  eg rm media/recent/*
+as new data and images are collected.  
 
-You could also create custom plugins for special database configuration changes or settings.
+    cd~/speed-camera
+    rm media/recent/*
+
+(Optional) You can also create custom plugins for special database configuration changes or settings.
