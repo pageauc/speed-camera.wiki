@@ -46,17 +46,18 @@ or run the following unix command
 
 Sample output.  Note I have a usb hard disk attached for more storage space and less
 
-`Filesystem      Size  Used Avail Use% Mounted on`
-`/dev/root        15G  3.0G   11G  22% /`
-`devtmpfs        182M     0  182M   0% /dev`
-`tmpfs           186M     0  186M   0% /dev/shm`
-`tmpfs           186M   21M  165M  12% /run`
-`tmpfs           5.0M  4.0K  5.0M   1% /run/lock`
-`tmpfs           186M     0  186M   0% /sys/fs/cgroup`
-`/dev/mmcblk0p1   60M   22M   39M  37% /boot`
-`/dev/sda1       466G   12G  455G   3% /mnt/usb`
-`tmpfs            38M     0   38M   0% /run/user/1000`
-
+`
+Filesystem      Size  Used Avail Use% Mounted on`
+/dev/root        15G  3.0G   11G  22% /`
+devtmpfs        182M     0  182M   0% /dev`
+tmpfs           186M     0  186M   0% /dev/shm`
+tmpfs           186M   21M  165M  12% /run`
+tmpfs           5.0M  4.0K  5.0M   1% /run/lock`
+tmpfs           186M     0  186M   0% /sys/fs/cgroup`
+/dev/mmcblk0p1   60M   22M   39M  37% /boot`
+/dev/sda1       466G   12G  455G   3% /mnt/usb`
+tmpfs            38M     0   38M   0% /run/user/1000`
+`
 Simplest would be just to change db name eg DB_NAME = "speed_cam_2.db"
 
 Restart speed_cam.py in ssh or terminal to monitor logs 
