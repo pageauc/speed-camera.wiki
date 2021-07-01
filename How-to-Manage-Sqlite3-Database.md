@@ -44,7 +44,7 @@ or run the following unix command
 
     df -h
 
-Sample output.  Note I have a usb hard disk attached for more storage space and less
+Sample output below.  ***Note*** I have a usb hard disk attached for more data storage space and less SD card wear and tear.
 
     Filesystem      Size  Used Avail Use% Mounted on`
     /dev/root        15G  3.0G   11G  22% /`
