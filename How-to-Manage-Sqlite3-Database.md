@@ -5,6 +5,7 @@ First stop speed_cam.py using menubox.sh or from console using ***speed-cam.sh s
 
 ## Options
 ### 1. Rename data/speed_cam.db to another name
+At an ssh or terminal console run the following commands
 
     cd ~/speed-camera
     mv data/speed_cam.db data/speed_cam_30jun21.db
