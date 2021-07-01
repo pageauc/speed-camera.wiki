@@ -76,3 +76,32 @@ If objects are moving faster and you get a lot of track timeouts and incomplete 
 If objects are too close or too large eg camera is too close or objects too large in camera view then speed camera will have problems.  
 Take a look at your log tracking info and try to diagnose what your problem could be base on info above.
 
+### Tune Out smaller moving objects
+
+Recommend you Upgrade speed camera to the latest version using menubox.sh UPGRADE menu pick
+
+You can use the one or both config.py setting below to tune out smaller moving object like pedestrians, bikes, Etc. 
+
+    MIN_AREA = 200  
+
+and or
+
+    max_speed_over = 0  
+
+Start ./speed-cam.py with vebose enabled.  Monitor log activity to see what smaller moving object average square pixel value and speed are.
+In config.py set MIN_SREA = value and or max_speed_over = variables close to observed log values.  
+
+You can also view historical data by enabling csv logging by setting the config.py variable below
+
+    log_data_to_CSV = True
+
+Run speed camera for a while to collect data and update the speed-cam.csv
+ 
+Then run the ***./makehtml.py*** script.  This can also be run from menuubox.sh by running the HTML menu pick and viewing results in the web browser interface under html directory.
+
+***Note*** this report defaults to last 100 records but can be increased by editing the ***HTML_MAX_FILES*** variable in the ***makehtml.py*** script.
+I am looking at putting makehtml.py settings in config.py rather than in the makehtml.py
+
+***IMPORTANT***   Try not to make the ***MIN_AREA*** and/or ***max_speed_over*** variable too large since you may eliminate some objects that are tracked with smaller contours due to lighting or style. Example sometimes a wheel, trunk or other smaller areas can be tracked on larger moving objects.  This can depend on the camera distance away from the moving objects.  Ideally greater than approx 15 meters (50 feet)
+
+Also I have found I get best results by using a smaller stream image size that reduces the amount of opencv processing.  Default is 320x240 for webcam and pi-camera
