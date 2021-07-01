@@ -43,11 +43,11 @@ You can view speed images or speed data html pages created by makehtml.py on ano
 Sample screen shots of web browser displays and reports
 
 ![Speed Camera Web Recent View](https://github.com/pageauc/speed-camera/blob/master/speed_web_recent.png)
-![Speed Camera Web html speed list Report](https://github.com/pageauc/speed-camera/blob/master/speed_web_sqlite.png)
-![Speed Camera Web Recent View](https://github.com/pageauc/speed-camera/blob/master/speed_web_gnuplot.png)
+![Speed Camera Web html speed list Report](https://github.com/pageauc/speed-camera/blob/master/speed_web_reports.png)
+![Speed Camera Web Recent View](https://github.com/pageauc/speed-camera/blob/master/speed_web_recent.png)
 
 
-The easiest way to view images or html web page data via a web browser is to use menubox.sh 
+The easiest way to view images or html web page data is via a web browser after starting the webserver using menubox.sh 
 
 * Open SSH or desktop terminal session.
 * Start menubox.sh
