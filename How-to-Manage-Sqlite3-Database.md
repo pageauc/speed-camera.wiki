@@ -16,6 +16,9 @@ changing the DB_NAME in config.py.
 
     rm data/dpeed_cam.db
 
+Also see [How to View Speed Camera Data](https://github.com/pageauc/speed-camera/wiki/How-to-View-Data)
+
+
 The database and structure will be recreated on next restart but your db history will be lost.
 
 ## 3. Change config.py sqlite3 variable settings
