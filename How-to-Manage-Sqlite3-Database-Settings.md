@@ -1,5 +1,3 @@
-# How to Manage Sqlite3 Database Settings
-
 There are several ways to archive, reset or start a fresh speed camera sqlite3 database.
 The sqlite3 database and schema structure will automatically be created by speed-cam.py. 
 
