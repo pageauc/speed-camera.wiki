@@ -74,8 +74,17 @@ double check permissions in speed-camera
 You should see all files and folders owned by pi user.  If not check your fstab mount 
 
 ## Step 3
-Restart speed camera using menubox.sh or the specific shell scripts.
+Test operation of speed-camera.  Ensure config.py variable verbose = True
+
+    cd ~/speed-camera
+    ./speed-cam.py
+
+Review log entries to check operations. You can trigger motion tracking by moving your body, hand, Etc. in the camera view.
+
+Restart speed camera and webserver using menubox.sh or the specific shell scripts.
 
     cd ~/speed-camera
     ./menubox.sh
+
+Monitor webserver images in images and/or recent folders.
 
