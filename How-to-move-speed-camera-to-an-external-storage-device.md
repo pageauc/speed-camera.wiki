@@ -29,6 +29,8 @@ Here is an example of one of my ssd drives plugged in
 My ssd drive is located at /dev/sda1 per above.
 Below is an example of my /etc/fstab entry eg 
 
+    cd ~
+    mkdir ssd-mnt
     sudo nano /etc/fstab
 
 Add similar line to below (assumes ntfs storage device).  
