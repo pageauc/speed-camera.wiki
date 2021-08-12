@@ -13,7 +13,7 @@
 [How to Start on Boot]( https://github.com/pageauc/rpi-speed-camera/wiki/How-to-Start-on-Boot)   
 [watch-app.sh Remote config](https://github.com/pageauc/speed-camera/wiki/watch-app.sh-Remote-Manage-Config)    
 [How to Manage Sqlite3 Database](https://github.com/pageauc/speed-camera/wiki/How-to-Manage-Sqlite3-Database)          
-[How to move speed-camera to ext storage device](https://github.com/pageauc/speed-camera/wiki/How-to-move-speed-camera-to-an-external-storage-device)
+[How to move speed-camera to ext storage device](https://github.com/pageauc/speed-camera/wiki/How-to-move-speed-camera-to-an-external-storage-device)    
 [How to use OPENALPR with speed camera](https://github.com/pageauc/speed-camera/wiki/alpr-speed.py---Process-speed-images-with-OPENALPR-Automatic-License-Plate-Reader)     
 [Github Repo](https://github.com/pageauc/rpi-speed-camera)
 
