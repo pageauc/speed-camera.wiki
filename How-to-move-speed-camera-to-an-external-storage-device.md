@@ -1,6 +1,6 @@
 ## Introduction
-Currently I use small SSD drives for external storage  eg https://www.amazon.ca/gp/product/B07GXHPR6R/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
-but a memory stick or external disk drive with a power supply will also work. You can also plug a normal USB 3 2.5 inch hard drive into USB but older RPI may not have sufficient power to operate. Test to see if yours works OK.
+Currently I use small SSD drives for my Raspberry Pi external storage  eg https://www.amazon.ca/gp/product/B07GXHPR6R/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1
+but a memory stick or external usb disk drive with a power supply will also work. You can also plug a normal USB-3 2.5 inch hard drive into USB but older RPI's may not have sufficient power to operate properly. Test to see if yours works OK otherwise a USB drive with external power supply.
 
 I move all of the ~/speed-camera folder to the external drive and create a soft link to the mount location.  This allows moving the drive to another RPI and not loosing any data or configuration if the rpi system sd card fails, Also menubox UPGRADE menu pick will work correctly with no changes.
 
