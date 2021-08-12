@@ -4,6 +4,8 @@ but a memory stick or external usb disk drive with a power supply will also work
 
 I move all of the ~/speed-camera folder to the external drive and create a soft link to the mount location.  This allows moving the drive to another RPI and not loosing any data or configuration if the rpi system sd card fails, Also menubox UPGRADE menu pick will work correctly with no changes.
 
+Personally I prefer to format drives as ext4 using gparted program, when drives are not likely to be moved to a microsoft windows system.  This improves performance and permissions issues. Since most external drives are NTFS format, the following steps will allow mounting of the ntfs file system to a directory on your Raspberry Pi computer, although there will be posix permissions issues. 
+
 ## Step 1 
 Install and mount external storage device per 
 
