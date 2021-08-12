@@ -32,18 +32,19 @@ Below is an example of my /etc/fstab entry eg
     sudo nano /etc/fstab
 
 Add similar line to below (assumes ntfs storage device).  
-***Note*** you will have to use your disk uuid for your drive or just use /dev/sda1 but disk uuid is safer 
+***Note*** You will have to use your disk uuid, mount point, Etc for your drive or just use /dev/sda1 but disk uuid is safer 
 
-    UUID=7476C11B76C0DECC /home/pi/ssd-mnt ntfs-3g auto,uid=1000,exec,rw,async,noatime,nofail       0 0
+    UUID=7476C11B76C0DECC /home/pi/ssd-mnt ntfs-3g auto,uid=1000,exec,rw,async,noatime,nofail,x-systemd.device-timeout=1ms  0 0
 
- ctrl-x y to save changes. 
+press ctrl-x y to save changes and exit nano. 
  
 You can reboot or just mount manually per
 
-sudo mount ssd-mnt
+    sudo umount ssd-mnt
+    sudo mount ssd-mnt
 
 Make sure you can access the ssd drive and everything works OK including permissions.  If you have problems
-review the rpi org doc 
+review the rpi org doc and these instructions again. If problems persist create a github issue.
 
 ## Step 2
 Stop speed camera and webserver using menubox.sh or the shell scripts
