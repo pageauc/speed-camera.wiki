@@ -6,11 +6,12 @@ I move all of the ~/speed-camera folder to the external drive and create a soft 
 
 Personally I prefer to format drives as ext4 using gparted program, when drives are not likely to be moved to a microsoft windows system.  This improves performance and permissions issues. Since most external drives are NTFS format, the following steps will allow mounting of the ntfs file system to a directory on your Raspberry Pi computer, although there will be posix permissions issues. 
 
-## Step 1 
-Install and mount external storage device per 
+If your USB storage device is NOT NTFS formatted then see link below for details. 
 
 https://www.raspberrypi.org/documentation/computers/configuration.html#external-storage-configuration
 
+
+## Step 1
 I usually mount to /home/pi/ssd-mnt but you can mount to a folder of your choice. For this example I will assume mount point is ssd-mnt
 
     sudo apt update
@@ -44,7 +45,7 @@ press ctrl-x y to save changes and exit nano.
  
 You can reboot or just mount manually per
 
-    sudo umount ssd-mnt
+    sudo umount ssd-mnt   # Just in case already mounted
     sudo mount ssd-mnt
 
 Make sure you can access the ssd drive and everything works OK including permissions.  If you have problems
