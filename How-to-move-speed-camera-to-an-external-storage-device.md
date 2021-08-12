@@ -11,7 +11,7 @@ If your USB storage device is NOT NTFS formatted then see link below for details
 https://www.raspberrypi.org/documentation/computers/configuration.html#external-storage-configuration
 
 
-## Step 1
+## Step 1 Mount USB drive and setup fstab
 I usually mount to /home/pi/ssd-mnt but you can mount to a folder of your choice. For this example I will assume mount point is ssd-mnt
 
     sudo apt update
@@ -51,7 +51,7 @@ You can reboot or just mount manually per
 Make sure you can access the ssd drive and everything works OK including permissions.  If you have problems
 review the rpi org doc and these instructions again. If problems persist create a github issue.
 
-## Step 2
+## Step 2 Move speed-camera folder to USB drive and setup symlink
 Stop speed camera and webserver using menubox.sh or the shell scripts
 Move speed-camera folder to external storage device and create symbolic link per steps below
 Note this could take some time depending on size of media folder
@@ -73,7 +73,7 @@ double check permissions in speed-camera
 
 You should see all files and folders owned by pi user.  If not check your fstab mount 
 
-## Step 3
+## Step 3 Verify speed-camera operation.
 Test operation of speed-camera.  Ensure config.py variable verbose = True
 
     cd ~/speed-camera
