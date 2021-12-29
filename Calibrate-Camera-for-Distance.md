@@ -14,7 +14,7 @@ To Calibrate cal_obj_px and cal_obj_mm variables perform the following
 * If required Adjust the ***x_left***, ***x_right***, ***y_upper***, ***y_lower*** variable values to cover the road area of interest. ***Note*** image 0,0 is the top left hand corner and values are in pixels. Do not exceed the CAMERA_HEIGHT value. You may also need to ***vflip*** and/or ***hflip*** image by editing appropriate [***config.py***](https://github.com/pageauc/speed-camera/blob/master/config.py) setting. 
 * In nano press ***ctl-x y to save changes and exit***. 
 * Use ***menubox.sh*** to STOP/START speed-cam.py so new settings will take effect. PID will be displayed when running.
-* ***align_cam_on*** and/or motion tracking will automatically save calibration images and save in ***media/images*** folder with prefix ***calib-***
+* ***align_cam_on*** and/or motion tracking will automatically create calibration images and save in ***media/images*** folder with prefix ***calib-***
 * Use web browser to view calibration images as when saved. Refresh Web Browser to update display. You can also view the CSV data details using menubox.sh 
 * Use ***menubox.sh*** to STOP speed-cam.py (No PID will be displayed).
 * From a web browser access webserver to View calibration images and use image hash marks to record ***cal_obj_px*** for desired vehicle/object length ***Note each division is 10 pixels***.
