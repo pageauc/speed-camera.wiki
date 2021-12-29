@@ -15,7 +15,7 @@ To Calibrate cal_obj_px and cal_obj_mm variables perform the following
 * In nano press ***ctl-x y to save changes and exit***. 
 * Use ***menubox.sh*** to STOP/START speed-cam.py so new settings will take effect. PID will be displayed when running.
 * ***align_cam_on*** and/or motion tracking will automatically create calibration images and save in ***media/images*** folder with prefix ***calib-***
-* Use web browser to view calibration images as when saved. Refresh Web Browser to update display. You can also view the CSV data details using menubox.sh 
+* Use web browser to view calibration images. Refresh Web Browser to update display. You can also view the CSV data details using menubox.sh 
 * Use ***menubox.sh*** to STOP speed-cam.py (No PID will be displayed).
 * From a web browser, access webserver to View calibration images and use image hash marks to record ***cal_obj_px*** for desired vehicle/object length ***Note each division is 10 pixels***.
 * Record ***cal_obj_mm*** length of the speed object above in millimeters by measurement or [***lookup value***](http://www.automobiledimension.com/). You should use several images to confirm and average results in both directions. You may want to test using your own vehicle and logging actual speed and time for each run.  You can then measure your vehicles actual mm length. ***Note*** you may have to manually adjust config.py cal_obj_mm value higher or lower to correspond with actual speeds recorded, since motion tracking is based on opencv contour width and may have discrepancies. This may require several tries to get the best accuracy. See [***Accuracy Issues for More Details***](https://github.com/pageauc/speed-camera/wiki/Program-Description#accuracy-issues)
