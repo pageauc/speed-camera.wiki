@@ -1,7 +1,7 @@
 What's Needed and How to Get It
 
 * [Requirements for Raspberry Pi Computer](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#requirements-for-raspberry-pi-computer)  
-* [RPI Quick Curl Install](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#quick-install)  
+* [RPI Quick Curl Install](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#rpi-quick-curl-install)  
 * [Mac or Windows Docker Install](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#mac-or-windows-docker-install-quick-start)  
 * [RPI Manual Install](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#manual-install)  
 * [Requirements for Windows and Non RPI Unix Distro's](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#requirements-for-windows-and-non-rpi-unix-distros)
