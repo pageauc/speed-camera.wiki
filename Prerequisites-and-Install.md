@@ -1,5 +1,6 @@
 What's Needed and How to Get It
 * [Requirements for Windows and Non RPI Unix Distro's](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#requirements-for-windows-and-non-rpi-unix-distros)
+* Docker Q
 * [Requirements for Raspberry Pi Computer](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#requirements-for-raspberry-pi-computer)
 * [Quick Install](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#quick-install)
 * [Manual Install](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#manual-install)
@@ -52,6 +53,22 @@ or menubox.sh
     ./menubox.sh
 
 [How to Run](https://github.com/pageauc/rpi-speed-camera/wiki/How-to-Run) 
+
+## Mac or Windows Docker Install Quick Start
+speed camera supports a docker installation on    
+Apple Macintosh per [System requirements and Instructions](https://docs.docker.com/desktop/mac/install/)    
+and      
+Microsoft Windows 10/11 64 bit with BIOS Virtualization enabled
+and [Microsoft Windows Subsystem for Linux WSL 2](https://docs.microsoft.com/en-us/windows/wsl/install) 
+per [System requirements and Instructions](https://docs.docker.com/desktop/windows/install/).   
+
+1. Download and install [Docker Desktop](https://www.docker.com/get-started) for your System
+1. Clone the GitHub [Speed Camera repository](https://github.com/pageauc/speed-camera) using green Clone button (top right)
+1. Run [docker-compose up](https://docs.docker.com/compose/reference/up/) from the directory you cloned the repo into.
+1. The Docker container will likely exit because it is using a default config.
+1. Edit the configuration file @ `config/config.py`
+1. Run [docker-compose up](https://docs.docker.com/compose/reference/up/) per documentation
+1. Run [docker build](https://docs.docker.com/engine/reference/commandline/build/) command locally to get a fresh image.
 
 ## Install Using git clone    
 You can also use git clone to copy the files to your RPI.
