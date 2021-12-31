@@ -29,11 +29,6 @@ Easy ***Install or Upgrade*** of speed camera files and dependencies onto a Rasp
 
 curl command above will install required speed camera files and dependencies
 
-For ***Windows Computers*** access the [Speed Camera GitHub page](https://github.com/pageauc/rpi-speed-camera) then select the green ***Clone download button*** in the top right of the web page.  You can either clone or download a zip file.  For a not RPI unix platform like Debian the bash curl script install should work. For additional details see [***Windows or Non Debian Unix Installs***](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#windows-or-non-rpi-unix-installs)
-
-The curl install command should download and execute the github [speed-install.sh](https://github.com/pageauc/rpi-speed-camera/blob/master/speed-install.sh) script for the speed camera object speed tracker. This install can also be done directly on an Internet connected Raspberry Pi via a console or desktop terminal session and web browser.      
-***Note*** - a raspbian apt-get update and upgrade will be performed as part of install so it may take some time if these are not up-to-date
-
 ## RPI Manual Install   
 From logged in RPI SSH session or console terminal perform the following.
 
@@ -49,11 +44,6 @@ or menubox.sh
     ./menubox.sh
 
 See [How to Run](https://github.com/pageauc/rpi-speed-camera/wiki/How-to-Run) for more details 
-
-## Requirements for Windows and Non RPI Unix Distro's
-Requires a ***USB Web Camera*** with [python installed]( https://www.python.org/downloads) and configured. See [Details for Windows or non RPI unix distro's](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#windows-or-non-rpi-unix-installs) 
-
-***NOTE*** If you want to try to use an IP camera here is a link to code https://github.com/BrandonJoffe/home_surveillance/blob/master/captureFeed.py You will need to change speed-cam.py to use the IP camera feed.  As I do not own an IP camera Let me know if you implement this for speed-cam.py
 
 ## Mac or Windows Docker Install Quick Start
 speed camera supports a docker installation on    
@@ -71,7 +61,15 @@ per [System requirements and Instructions](https://docs.docker.com/desktop/windo
 1. Run [docker-compose up](https://docs.docker.com/compose/reference/up/) per documentation
 1. Run [docker build](https://docs.docker.com/engine/reference/commandline/build/) command locally to get a fresh image.
 
-## Install Using git clone    
+## Requirements for Windows and Non RPI Unix Distro's
+Requires a ***USB Web Camera*** with [python installed]( https://www.python.org/downloads) and configured. See [Details for Windows or non RPI unix distro's](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#windows-or-non-rpi-unix-installs) 
+
+***NOTE*** If you want to try to use an IP camera here is a link to code https://github.com/BrandonJoffe/home_surveillance/blob/master/captureFeed.py You will need to change speed-cam.py to use the IP camera feed.  As I do not own an IP camera Let me know if you implement this for speed-cam.py
+For ***Windows Computers*** access the [Speed Camera GitHub page](https://github.com/pageauc/rpi-speed-camera) then select the green ***Clone download button*** in the top right of the web page.  You can either clone or download a zip file.  For a not RPI unix platform like Debian the bash curl script install should work. For additional details see [***Windows or Non Debian Unix Installs***](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#windows-or-non-rpi-unix-installs)
+
+## RPI (UNIX PC distro) Install Using git clone 
+The curl install command should download and execute the github [speed-install.sh](https://github.com/pageauc/rpi-speed-camera/blob/master/speed-install.sh) script for the speed camera object speed tracker. This install can also be done directly on an Internet connected Raspberry Pi via a console or desktop terminal session and web browser.      
+ 
 You can also use git clone to copy the files to your RPI.
 
     cd ~
