@@ -39,7 +39,7 @@ For ***Windows Computers*** access the [Speed Camera GitHub page](https://github
 The curl install command should download and execute the github [speed-install.sh](https://github.com/pageauc/rpi-speed-camera/blob/master/speed-install.sh) script for the speed camera object speed tracker. This install can also be done directly on an Internet connected Raspberry Pi via a console or desktop terminal session and web browser.      
 ***Note*** - a raspbian apt-get update and upgrade will be performed as part of install so it may take some time if these are not up-to-date
 
-## Manual Install   
+## RPI Manual Install   
 From logged in RPI SSH session or console terminal perform the following.
 
     wget https://raw.github.com/pageauc/speed-camera/master/speed-install.sh
