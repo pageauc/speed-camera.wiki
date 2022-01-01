@@ -67,10 +67,17 @@ Requires a ***USB Web Camera*** with [python installed]( https://www.python.org/
 ***NOTE*** If you want to try to use an IP camera here is a link to code https://github.com/BrandonJoffe/home_surveillance/blob/master/captureFeed.py You will need to change speed-cam.py to use the IP camera feed.  As I do not own an IP camera Let me know if you implement this for speed-cam.py
 For ***Windows Computers*** access the [Speed Camera GitHub page](https://github.com/pageauc/rpi-speed-camera) then select the green ***Clone download button*** in the top right of the web page.  You can either clone or download a zip file.  For a not RPI unix platform like Debian the bash curl script install should work. For additional details see [***Windows or Non Debian Unix Installs***](https://github.com/pageauc/speed-camera/wiki/Prerequisites-and-Install#windows-or-non-rpi-unix-installs)
 
-## RPI (UNIX PC distro) Install Using git clone 
-The curl install command should download and execute the github [speed-install.sh](https://github.com/pageauc/rpi-speed-camera/blob/master/speed-install.sh) script for the speed camera object speed tracker. This install can also be done directly on an Internet connected Raspberry Pi via a console or desktop terminal session and web browser.      
+## Windows or Non RPI Unix Installs
+
+For Windows or Unix computer platforms (non RPI or Debian) ensure you have the most up-to-date version of Python. See [***python.org Downloads***](https://www.python.org/downloads).  Download and run python install for your computer and Operating system. The latest python versions include numpy and a recent opencv version that is required to run this code. You will also need a USB web cam installed and working. 
+
+To install this program access the [***Speed Camera GitHub project page***](https://github.com/pageauc/speed-camera) then
+select the green ***Clone or download*** button at top right corner and select desire option. The files will then be GitHub cloned or zip file downloaded. If you are downloading zip create a suitable folder location.  Default folder name is ***speed-camera*** depending on your unzip method. ***NOTE:*** If you are downloading a zip version I recommend using the [free 7zip open source program](http://www.7-zip.org/download.html)
+or  
+   
+Use curl install with Debian or compatible distro that use apt command. This should download and execute the github [speed-install.sh](https://github.com/pageauc/rpi-speed-camera/blob/master/speed-install.sh) script for the speed camera object speed tracker. This install can also be done directly on an Internet connected Raspberry Pi via a console or desktop terminal session and web browser.      
  
-You can also use git clone to copy the files to your RPI.
+You can also use git clone to copy the files to your a unix debian or compatible distro.
 
     cd ~
     git clone https://github.com/pageauc/rpi-speed-camera.git
@@ -89,12 +96,6 @@ other variables as desired.
 
 Use the calibrate option and follow instructions below to calculate an accurate
 value for IMAGE_VIEW_FT variable in the speed_settings.py
-## Windows or Non RPI Unix Installs
-
-For Windows or Unix computer platforms (non RPI or Debian) ensure you have the most up-to-date version of Python. See [***python.org Downloads***](https://www.python.org/downloads).  Download and run python install for your computer and Operating system. The latest python versions include numpy and a recent opencv version that is required to run this code. You will also need a USB web cam installed and working. 
-
-To install this program access the [***Speed Camera GitHub project page***](https://github.com/pageauc/speed-camera) then
-select the green ***Clone or download*** button at top right corner and select desire option. The files will then be GitHub cloned or zip file downloaded. If you are downloading zip create a suitable folder location.  Default folder name is ***speed-camera*** depending on your unzip method. ***NOTE:*** If you are downloading a zip version I recommend using the [free 7zip open source program](http://www.7-zip.org/download.html)
 
 You can run the code ***speed-cam.py*** from the ***python IDLE IDE*** (recommended), command prompt or GUI desktop.  To Edit config.py file, use a text editor appropriate for your operating system. On windows I use the free [notepad++ Editor](https://notepad-plus-plus.org/download/v7.5.3.html). 
 
