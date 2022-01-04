@@ -4,7 +4,7 @@ The python scripts below will generate single or multiple graphs using the sqlit
 
 ## sql-make-graph-count-totals.py
 
-### With Command Line Parameters
+#### With Command Line Parameters
 
 Selects Records per following parameters 
 
@@ -17,7 +17,7 @@ matplotlib will then create jpg graph images to auto created filenames.
 You can add optional datetime prefix by setting config.py GRAPH_ADD_DATE_TO_FILENAME boolean variable. Default is False (overwrites previous existing filenames) Graph will show record count totals for specified speeds over and days previous
 totaled by log_timestamp Grouping eg hour, day, month.
 
-### Without Command Line Parameters
+#### Without Command Line Parameters
 If NO command line parameters are supplied then multiple graphs can be created per the speed camera config.py
 GRAPH_RUN_DATA list variable.  This can generate multiple graph image files per specified list data criteria.
 See config.py comments for required GRAPH_RUN_DATA list values.
@@ -37,7 +37,7 @@ Graph Images can be viewed from Speed Camera Webserver
 This script will query the speed camera sqlite3 database per config.py settings or command line parameters.
 It will then generate matplotlib graph images per selection and grouping values.
 
-### With Command Line parameters
+#### With Command Line parameters
 Selects Records per 
 
     -s speed over
@@ -49,7 +49,7 @@ setting config.py GRAPH_ADD_DATE_TO_FILENAME boolean variable. Default is False 
 Graph will show record count totals for specified speeds over and days previous
 totaled by log_timestamp Grouping eg hour, day, month.
 
-### Without Command Line Parameters
+#### Without Command Line Parameters
 If NO command line parameters are supplied then multiple graphs can be created per the speed camera config.py
 GRAPH_RUN_DATA list variable.  This can generate multiple graph image files per specified list data criteria.
 See config.py comments for required GRAPH_RUN_DATA list values.
