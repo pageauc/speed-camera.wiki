@@ -10,15 +10,22 @@ graphs can be viewed in the webserver.
 
 #### With Command Line Parameters
 
-Selects Records per following parameters 
+Run a single graph by passing parameters to this script. For details See
 
-    -s speed over
-    -d days previous and groups counts by  
-    -t totals eg hour, day, month
+    cd ~/speed-camera
+    ./sql-make-graph-count-totals.py -h
+    ./sql-make-graph-count-totals.py -s 0 -d 14 -t hour
+
+This will run continuously and will generate graphs per config.py GRAPH_RUN_TIMER_HOURS variable.  Default is .05 or 30 minutes
+press ctrl-c to quit graph generation.
 
 matplotlib will then create jpg graph images to auto created filenames.  
 
-You can add optional datetime prefix by setting config.py GRAPH_ADD_DATE_TO_FILENAME boolean variable. Default is False (overwrites previous existing filenames) Graph will show record count totals for specified speeds over and days previous
+You can add optional datetime prefix to graph filename by setting config.py boolean variable
+
+    GRAPH_ADD_DATE_TO_FILENAME = True
+
+Default is False (overwrites previous existing filenames) Graph will show record count totals for specified speeds over and days previous
 totaled by log_timestamp Grouping eg hour, day, month.
 
 #### Without Command Line Parameters
@@ -27,14 +34,25 @@ GRAPH_RUN_DATA list variable.  This can generate multiple graph image files per 
 See config.py comments for required GRAPH_RUN_DATA list values.
 
 ***NOTE:*** 
-Run a single graph by passing parameters to this script. For details See
 
-    ./sql-make-graph-count-totals.py -h
+or Create Multiple Graphs from [config.py](https://github.com/pageauc/speed-camera/blob/master/config.py) file to Edit/Add/Remove Graph Images.
+Edit config.py GRAPH_RUN_LIST variable under config.py matplotlib settings.
 
-or Create Multiple Graphs from config.py
-To Edit/Add/Remove Graph Images.
-Edit config.py GRAPH_RUN_LIST variable under matplotlib settings.
-Graph Images can be viewed from Speed Camera Webserver
+    # matplotlib graph image settings
+    # -------------------------------
+    GRAPH_PATH = 'media/graphs'  # Directory path for storing graph images
+    GRAPH_ADD_DATE_TO_FILENAME = False  # True - Prefix graph image filenames with datetime default = False
+    GRAPH_RUN_TIMER_HOURS = 0.5   # Default= 0.5 Update Graphs every specified hours wait (Continuous).
+    # List of sql query Data for sql-make-graph-count-totals.py and sql-make-graph-speed-ave.py (with no parameters)
+    #                [[Group_By, Days_Prev, Speed_Over]]  where Group_By is 'hour', 'day' or 'month'
+    GRAPH_RUN_LIST = [
+                     ['day', 28, 10],
+                     ['hour', 28, 10],
+                     ['hour', 7, 0],
+                     ['hour', 2, 0]
+                     ]
+
+Graph Images can be viewed from Speed Camera Webserver.
 
 ## sql-make-graph-speed-ave.py
 
