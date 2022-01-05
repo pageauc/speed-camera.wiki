@@ -4,7 +4,7 @@ The python scripts below will read Data from the current sqlite3 speed camera da
 
 ***Note:*** Make sure enough speed data has been generated to make graphs meaningful for the period of time you are interested in.
 
-***Single graphs*** can be produced using command line parameters per -h parameter. Crontab entries can be used to automate production of a single graph or multiple commands can be put into an executable bash script with a crontab entry.  If [config.py](https://github.com/pageauc/speed-camera/blob/master/config.py) variable GRAPH_ADD_DATE_TO_FILENAME = True then separate unique date stamped filenames will be generated otherwise if GRAPH_ADD_DATE_TO_FILENAME = False then previous graphs will be overwritten if they exist. Graphs will be save per config.sys GRAPH_PATH variable.   
+***Single graphs*** can be produced using command line parameters per -h parameter. Crontab entries can be used to automate production of a single graph or multiple commands can be put into an executable bash script with a crontab entry.  If [config.py](https://github.com/pageauc/speed-camera/blob/master/config.py) variable GRAPH_ADD_DATE_TO_FILENAME = True then separate unique date stamped filenames will be generated otherwise if GRAPH_ADD_DATE_TO_FILENAME = False then previous graphs will be overwritten if they exist. Graphs will be save per config.py ***GRAPH_PATH*** variable.   
 or  
 ***Multiple graphs*** can be generated using [config.py](https://github.com/pageauc/speed-camera/blob/master/config.py) GRAPH variables when ***NO*** command line parameters are provided. Graphs will be generated on a frequency per GRAPH_RUN_TIMER_HOURS variable until ctrl-c is pressed to stop script.
 
