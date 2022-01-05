@@ -95,3 +95,7 @@ To Edit/Add/Remove Graph Images.
 
 Edit config.py GRAPH_RUN_LIST variable under matplotlib settings.
 Graph Images can be viewed from Speed Camera WebPage
+
+#### [sql-speed_gt.py](https://github.com/pageauc/speed-camera/blob/master/sql_speed_gt.py) 
+
+This python script will query the speed camera sqlite3 database and Generate html formatted reports with links to images.  The output will be saved to media/reports folder. This script Can accept parameters or will prompt user if run from console with no parameters
