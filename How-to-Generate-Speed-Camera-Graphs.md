@@ -55,9 +55,8 @@ See config.py comments for required GRAPH_RUN_DATA list values.
 This will run continuously per config.py GRAPH_RUN_TIMER_HOURS variable (default is 0.5 hours or 30 minutes).
 press ctrl-c to quit graph generation.
 
-***NOTE:*** 
-or Create Multiple Graphs from [config.py](https://github.com/pageauc/speed-camera/blob/master/config.py) file to Edit/Add/Remove Graph Images.
-Edit config.py GRAPH_RUN_LIST variable under config.py matplotlib settings.
+***NOTE:***   
+Edit [config.py](https://github.com/pageauc/speed-camera/blob/master/config.py) file to Change/Add/Remove Graph per GRAPH_RUN_LIST variable under config.py matplotlib settings.
 
 Graph Images can be viewed from Speed Camera Webserver.
 
