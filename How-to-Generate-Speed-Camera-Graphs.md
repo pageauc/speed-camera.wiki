@@ -1,6 +1,6 @@
 ## Introduction
 
-The python scripts below will read Data from the current sqlite3 speed camera database and generate matplotlib graphs that can be viewed using the webserver.  
+The python scripts below will read Data from the current sqlite3 speed camera database and generate matplotlib graphs that can be viewed using the webserver. Make sure enough speed data has been generated to make graphs meaningful for the period of time you are interested in.
 
 ***Single graphs*** can be produced using command line parameters per -h parameter. Crontab entries can be used to automate production of a single graph, if config.py GRAPH_ADD_DATE_TO_FILENAME = False, otherwise separate unique date stamped filenames will be generated.    
 or  
