@@ -26,7 +26,7 @@ Sample of [config.py](https://github.com/pageauc/speed-camera/blob/master/config
 
 You can modify, add or remove GRAPH_RUN_LIST entries to customize graphs generation to your needs. You can also copy a script and modify to customize for displaying other criteria.
  
-## sql-make-graph-count-totals.py
+## [sql-make-graph-count-totals.py](https://github.com/pageauc/speed-camera/blob/master/sql-make-graph-count-totals.py)
 
 This script will query the speed camera sqlite3 database per [config.py](https://github.com/pageauc/speed-camera/blob/master/config.py) matplotlib settings or command line parameters. It will generate matplotlib graphs for total counts per specified hour, day, month for a specified number of days previous from present date. Graphs can be viewed in the webserver.
 
@@ -61,7 +61,7 @@ press ctrl-c to quit graph generation.
 ***NOTE:***   
 Edit [config.py](https://github.com/pageauc/speed-camera/blob/master/config.py) file to Change/Add/Remove Graphs per GRAPH_RUN_LIST variable under config.py matplotlib GRAPH variable settings. Graph Images can be viewed from Speed Camera Webserver.
 
-## sql-make-graph-speed-ave.py
+## [sql-make-graph-speed-ave.py](https://github.com/pageauc/speed-camera/blob/master/sql-make-graph-speed-ave.py)
 
 This script will query the speed camera sqlite3 database per config.py settings or command line parameters. Graphs will display
 a summary of average speeds over specified speed totaled by hour, day or month for the specified number of previous days from now.
