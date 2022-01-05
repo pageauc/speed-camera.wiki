@@ -4,9 +4,7 @@ The python scripts below will generate single or multiple graphs using the sqlit
 
 ## sql-make-graph-count-totals.py
 
-This script will query the speed camera sqlite3 database per config.py settings or command line parameters.
-It will generate matplotlib graphs for total counts per specified hour, day, month for a specified number of days previous from present date.
-graphs can be viewed in the webserver.
+This script will query the speed camera sqlite3 database per [config.py](https://github.com/pageauc/speed-camera/blob/master/config.py) matplotlibe settings or command line parameters. It will generate matplotlib graphs for total counts per specified hour, day, month for a specified number of days previous from present date. Graphs can be viewed in the webserver.
 
 #### With Command Line Parameters
 
