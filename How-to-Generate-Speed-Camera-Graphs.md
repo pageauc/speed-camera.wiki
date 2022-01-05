@@ -30,9 +30,6 @@ Run a single graph by passing parameters to this script. For details See
     ./sql-make-graph-count-totals.py -h
     ./sql-make-graph-count-totals.py -s 0 -d 14 -t hour
 
-This will run continuously and will generate graphs per config.py GRAPH_RUN_TIMER_HOURS variable.  Default is .05 or 30 minutes
-press ctrl-c to quit graph generation.
-
 matplotlib will then create jpg graph images to auto created filenames.  
 
 You can add optional datetime prefix to graph filename by setting config.py boolean variable
@@ -47,8 +44,13 @@ If NO command line parameters are supplied then multiple graphs can be created p
 GRAPH_RUN_DATA list variable.  This can generate multiple graph image files per specified list data criteria.
 See config.py comments for required GRAPH_RUN_DATA list values.
 
-***NOTE:*** 
+    cd ~/speed-camera
+    ./sql-make-graph-count-totals.py
 
+This will run continuously per config.py GRAPH_RUN_TIMER_HOURS variable (default is 0.5 hours or 30 minutes).
+press ctrl-c to quit graph generation.
+
+***NOTE:*** 
 or Create Multiple Graphs from [config.py](https://github.com/pageauc/speed-camera/blob/master/config.py) file to Edit/Add/Remove Graph Images.
 Edit config.py GRAPH_RUN_LIST variable under config.py matplotlib settings.
 
