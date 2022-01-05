@@ -56,9 +56,7 @@ This will run continuously per config.py GRAPH_RUN_TIMER_HOURS variable (default
 press ctrl-c to quit graph generation.
 
 ***NOTE:***   
-Edit [config.py](https://github.com/pageauc/speed-camera/blob/master/config.py) file to Change/Add/Remove Graph per GRAPH_RUN_LIST variable under config.py matplotlib settings.
-
-Graph Images can be viewed from Speed Camera Webserver.
+Edit [config.py](https://github.com/pageauc/speed-camera/blob/master/config.py) file to Change/Add/Remove Graphs per GRAPH_RUN_LIST variable under config.py matplotlib GRAPH variable settings. Graph Images can be viewed from Speed Camera Webserver.
 
 ## sql-make-graph-speed-ave.py
 
