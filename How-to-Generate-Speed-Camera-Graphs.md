@@ -22,7 +22,7 @@ Sample of [config.py](https://github.com/pageauc/speed-camera/blob/master/config
                      ['hour', 2, 0]
                      ]
 
-You can modify, add or remove GRAPH_RUN_LIST entries to customize graphs generation to your needs.
+You can modify, add or remove GRAPH_RUN_LIST entries to customize graphs generation to your needs. You can also copy a script and modify to customize for displaying other criteria.
  
 ## sql-make-graph-count-totals.py
 
