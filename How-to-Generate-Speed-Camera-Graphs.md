@@ -2,7 +2,7 @@
 
 The python scripts below will read Data from the current sqlite3 speed camera database and generate matplotlib graphs that can be viewed using the webserver.  
 
-***Single graphs*** can be produced using command line parameters per -h parameter. Crontab entries can be used to automate production of a single graph if config.py GRAPH_ADD_DATE_TO_FILENAME = False otherwise separate unique date stamped filenames will be generated.    
+***Single graphs*** can be produced using command line parameters per -h parameter. Crontab entries can be used to automate production of a single graph, if config.py GRAPH_ADD_DATE_TO_FILENAME = False, otherwise separate unique date stamped filenames will be generated.    
 or  
 ***Multiple graphs*** can be generated using [config.py](https://github.com/pageauc/speed-camera/blob/master/config.py) GRAPH variables when ***NO*** command line parameters are provided. Graphs will be generated per GRAPH_RUN_TIMER_HOURS variable until ctrl-c is pressed to stop script.
 
