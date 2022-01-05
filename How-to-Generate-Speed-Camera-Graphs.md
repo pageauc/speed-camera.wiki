@@ -6,7 +6,7 @@ The python scripts below will read Data from the current sqlite3 speed camera da
 or  
 ***Multiple graphs*** can be generated using [config.py](https://github.com/pageauc/speed-camera/blob/master/config.py) GRAPH variables when ***NO*** command line parameters are provided. Graphs will be generated per GRAPH_RUN_TIMER_HOURS variable until ctrl-c is pressed to stop script.
 
-Sample of config.py GRAPH settings
+Sample of [config.py](https://github.com/pageauc/speed-camera/blob/master/config.py) GRAPH settings
 
     # matplotlib graph image settings
     # -------------------------------
