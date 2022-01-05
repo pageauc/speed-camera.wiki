@@ -45,7 +45,7 @@ Default is False (overwrites previous existing filenames) Graph will show record
 totaled by log_timestamp Grouping eg hour, day, month.
 
 #### Without Command Line Parameters
-If NO command line parameters are supplied then multiple graphs can be created per the speed camera config.py
+If NO command line parameters are supplied then multiple graphs can be created per the speed camera [config.py](https://github.com/pageauc/speed-camera/blob/master/config.py)
 GRAPH_RUN_DATA list variable.  This can generate multiple graph image files per specified list data criteria.
 See config.py comments for required GRAPH_RUN_DATA list values.
 
