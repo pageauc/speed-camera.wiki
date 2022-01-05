@@ -22,7 +22,8 @@ Sample of [config.py](https://github.com/pageauc/speed-camera/blob/master/config
                      ['hour', 2, 0]
                      ]
 
-
+You can modify, add or remove GRAPH_RUN_LIST entries to customize graphs generation to your needs.
+ 
 ## sql-make-graph-count-totals.py
 
 This script will query the speed camera sqlite3 database per [config.py](https://github.com/pageauc/speed-camera/blob/master/config.py) matplotlib settings or command line parameters. It will generate matplotlib graphs for total counts per specified hour, day, month for a specified number of days previous from present date. Graphs can be viewed in the webserver.
