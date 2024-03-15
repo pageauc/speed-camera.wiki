@@ -1,7 +1,6 @@
 * [Admin with menubox.sh](https://github.com/pageauc/speed-camera/wiki/How-to-Run#admin-with-menuboxsh)
 * [How to Run and view verbose log messages](https://github.com/pageauc/speed-camera/wiki/How-to-Run#how-to-run-and-view-verbose-log-messages)
 * [How to Run](https://github.com/pageauc/speed-camera/wiki/How-to-Run#how-to-run)
-* 
 
 There are several ways to start speed-cam.py and/or webserver.py
 1. ./run.sh can run speed-cam.py and websever.py using supervisorctrl service as background tasks. This will attempt autostart if running.
