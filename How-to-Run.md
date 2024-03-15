@@ -4,7 +4,7 @@
 
 There are several ways to start speed-cam.py and/or webserver.py
 1. ./run.sh can run speed-cam.py and websever.py using supervisorctrl service as background tasks. This will attempt autostart if running.
-logs are sent to /var/logs. 
+Logs are sent to /var/logs. 
 ./run.sh install creates symbolic links from ~/speed-cam/supervisor to /etc/supervisor/conf.d folder. This is required to initialize supervisorctl
 
 2. ./menubox.sh is a whiptail menu system that has menu picks to stop, start and display status
