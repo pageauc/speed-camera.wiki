@@ -4,10 +4,10 @@
 * 
 
 There are several ways to start speed-cam.py and webserver.py
-1 run.sh can run programs using supervisorctrl service as background tasks. This will try to autostart.
+1. run.sh can run programs using supervisorctrl service as background tasks. This will try to autostart.
 logs are sent to /var/logs
-2 menubox.sh is a whiptail menu system that has menu picks to stop, start and display status
-3 programs can be run directly from command line eg ./speed-cam.py
+2. menubox.sh is a whiptail menu system that has menu picks to stop, start and display status
+3. programs can be run directly from command line eg ./speed-cam.py
 
 
 ## Admin with menubox.sh
