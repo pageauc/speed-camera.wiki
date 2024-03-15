@@ -3,13 +3,15 @@
 * [How to Run](https://github.com/pageauc/speed-camera/wiki/How-to-Run#how-to-run)
 * 
 
-There are several ways to start speed-cam.py and webserver.py
-1. run.sh can run programs using supervisorctrl service as background tasks. This will try to autostart.
-logs are sent to /var/logs
-2. menubox.sh is a whiptail menu system that has menu picks to stop, start and display status
-3. programs can be run directly from command line eg ./speed-cam.py
+There are several ways to start speed-cam.py and/or webserver.py
+1. ./run.sh can run programs using supervisorctrl service as background tasks. This will attempt autostart if running.
+logs are sent to /var/logs. 
+2. ./menubox.sh is a whiptail menu system that has menu picks to stop, start and display status
+3. ./speed-cam.py or websever.py runs directly from command line. Useful for debugging  
+4. ./speed-cam.sh or ./webserver.sh will start, stop, status programs as background tasks so you can exit ssh or terminal session
+and continue running in background
 
-
+ 
 ## Admin with menubox.sh
 If you do not wish to see speed camera verbose tracking data you can run [menubox.sh](https://github.com/pageauc/rpi-speed-camera/wiki/Admin-and-Settings)
 
