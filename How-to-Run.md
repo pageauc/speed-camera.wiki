@@ -23,7 +23,8 @@ Logs are sent to /var/logs.
 
 2. ./menubox.sh is a whiptail menu system that has menu picks to stop, start and display status
 
-3. ./speed-cam.py or websever.py runs directly from command line. Useful for debugging  
+3. ./speed-cam.py or ./websever.py runs scripts directly from command line. Useful for debugging. 
+Also eg python3 speed-cam.py  
 
 4. ./speed-cam.sh or ./webserver.sh will start, stop, status programs as background tasks so you can exit ssh or terminal session
 and continue running in background
