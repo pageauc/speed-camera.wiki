@@ -2,6 +2,20 @@
 * [How to Run and view verbose log messages](https://github.com/pageauc/speed-camera/wiki/How-to-Run#how-to-run-and-view-verbose-log-messages)
 * [How to Run](https://github.com/pageauc/speed-camera/wiki/How-to-Run#how-to-run)
 
+## Admin with menubox.sh
+If you do not wish to see speed camera verbose tracking data you can run [menubox.sh](https://github.com/pageauc/rpi-speed-camera/wiki/Admin-and-Settings)
+
+    cd ~/speed-camera
+    ./menubox.sh
+
+## How to Run and view verbose log messages
+Edit config.py and verify variable verbose = True
+
+    cd ~/speed-camera
+    ./speed-cam.py
+
+## How to Run 
+
 There are several ways to start speed-cam.py and/or webserver.py
 1. ./run.sh can run speed-cam.py and websever.py using supervisorctrl service as background tasks. This will attempt autostart if running.
 Logs are sent to /var/logs. 
@@ -15,19 +29,6 @@ Logs are sent to /var/logs.
 and continue running in background
 
  
-## Admin with menubox.sh
-If you do not wish to see speed camera verbose tracking data you can run [menubox.sh](https://github.com/pageauc/rpi-speed-camera/wiki/Admin-and-Settings)
-
-    cd ~/speed-camera
-    ./menubox.sh
-
-## How to Run and view verbose log messages
-Edit config.py and verify variable verbose = True
-
-    cd ~/speed-camera
-    ./speed-cam.py
-
-## How to Run    
 To run speed-cam.py as a background task or on boot from /etc/rc.local then
 
     cd ~/speed-camera
