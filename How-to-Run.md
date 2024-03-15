@@ -1,6 +1,14 @@
 * [Admin with menubox.sh](https://github.com/pageauc/speed-camera/wiki/How-to-Run#admin-with-menuboxsh)
 * [How to Run and view verbose log messages](https://github.com/pageauc/speed-camera/wiki/How-to-Run#how-to-run-and-view-verbose-log-messages)
 * [How to Run](https://github.com/pageauc/speed-camera/wiki/How-to-Run#how-to-run)
+* 
+
+There are several ways to start speed-cam.py and webserver.py
+1 run.sh can run programs using supervisorctrl service as background tasks. This will try to autostart.
+logs are sent to /var/logs
+2 menubox.sh is a whiptail menu system that has menu picks to stop, start and display status
+3 programs can be run directly from command line eg ./speed-cam.py
+
 
 ## Admin with menubox.sh
 If you do not wish to see speed camera verbose tracking data you can run [menubox.sh](https://github.com/pageauc/rpi-speed-camera/wiki/Admin-and-Settings)
