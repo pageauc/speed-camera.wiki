@@ -23,7 +23,7 @@ For run.sh help run
 
     ./run.sh help
 
-'''
+''''
 ./run.sh ver 2.0  written by Claude Pageau
 Control speed-cam.py webserver.py
 
@@ -40,7 +40,7 @@ Options:
 
 Example:  ./run.sh status
 
-'''
+''''
 
 You must initialize the supervisorctl service for speed-cam.py and webserver.py per
 
