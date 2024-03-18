@@ -15,11 +15,16 @@ Make sure the files in rpi-speed-camera folder are all owned by pi before runnin
     ls -Rl /home/pi/speed-camera | more
 
 ## How To Start on Boot
+
+### Option 1 run.sh
+   For details see [How-to-use-run.sh](https://github.com/pageauc/speed-camera/wiki/How-to-use-run.sh)
+
+### Option 2 rc.local 
 To auto launch speed-cam.py and/or webserver.py on boot-up of raspberry pi, perform the following
 
     sudo nano /etc/rc.local
     
-In nano add the following command to the rc.local file just before the exit 0 command.  This will launch pi-timolo and the webserver in the background running under the pi user (not root).  Note the webserver startup is optional.
+In nano add the following command to the rc.local file just before the exit 0 command.  This will launch speed-cam.py and the webserver.py in the background running under the pi user (not root).  Note the webserver startup is optional.
 
     su pi -c "/home/pi/speed-camera/speed-cam.sh start > /dev/null"
     su pi -c "/home/pi/speed-camera/webserver.sh start > /dev/null"
@@ -34,6 +39,9 @@ successfully saved to your images folder (link to html/images).
 Login and check if speed-cam.sh and or webserver is running or verify they are running under pi user
 
     ps -ef | grep python | grep -v grep
+    or
+    pgrep -fa speed
+    pgrep -fa web
 
 To stop the speed-cam and or webserver background task.
 
