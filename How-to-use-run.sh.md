@@ -1,7 +1,7 @@
 ## Introduction
 
 run.sh uses supervisorctl service to start, stop, status, Etc speed-cam.py and webserver.py per the configuration files in the supervisor folder.
-This will run the programs as background tasks under the specified user. These processes will be auto started if there is a problem. Eg temporary communication timeout with a RTSP camera stream.
+This will run the programs as background tasks under the specified user. These processes will be auto started on boot and if there is a program problem. Eg temporary communication timeout with a RTSP camera stream.
 
 ## How to setup
 
