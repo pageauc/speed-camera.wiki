@@ -22,7 +22,7 @@ Logs are sent to /var/log/
 ./run.sh install creates symbolic links from ~/speed-cam/supervisor to /etc/supervisor/conf.d folder. This is required to initialize supervisorctl
 IMPORTANT: Make sure no other instances of speed-cam.py and/or webserver.py are running.  Disable any cron jobs or other boot startup processes.
 
-2. ./menubox.sh is a whiptail menu system that has menu picks to stop, start and display status
+2. [./menubox.sh](https://github.com/pageauc/speed-camera/wiki/How-to-Run#admin-with-menuboxsh) is a whiptail menu system that has menu picks to stop, start and display status
 
 3. ./speed-cam.py or ./websever.py runs scripts directly from command line. Useful for debugging. 
 Also eg python3 speed-cam.py  
