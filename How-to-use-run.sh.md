@@ -51,6 +51,7 @@ This will create symbolic links from the supervisor folder files to /etc/supervi
 Start supervisor background services for speed-cam.py and webserver.py per
 
     ./run.sh start
+    ./run.sh status
 
 Default location for log files is in /var/log.  To view file see examples below.
 
