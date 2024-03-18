@@ -16,10 +16,10 @@ Make sure the files in rpi-speed-camera folder are all owned by pi before runnin
 
 ## How To Start on Boot
 
-### Option 1 run.sh
+* Option 1 run.sh
    For details see [How-to-use-run.sh](https://github.com/pageauc/speed-camera/wiki/How-to-use-run.sh)
 
-### Option 2 rc.local 
+* Option 2 rc.local 
 To auto launch speed-cam.py and/or webserver.py on boot-up of raspberry pi, perform the following
 
     sudo nano /etc/rc.local
