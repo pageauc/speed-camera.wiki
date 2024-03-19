@@ -13,7 +13,7 @@ This will run the programs as background tasks under the specified user. These p
 2 Check /etc/rc.local for any speed-cam.py and/or webserver.py entries and comment out as required
 
 3 Check for any existing running speed-cam.py and/or webserver.py processed and stop and/or kill
-  Easiest way is to run menubox.sh and select top menu picks and stop speed-cam.py and webbserver.py
+  Easiest way is to run menubox.sh and select top menu picks and stop speed-cam.py and webserver.py
 
 4 The run.sh bash script manages supervisorctl processes for speed-cam.py and webserver.py per the appropriate conf files in the supervisor folder.
 
