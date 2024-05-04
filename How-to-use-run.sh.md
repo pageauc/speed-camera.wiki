@@ -15,9 +15,23 @@ This will run the programs as background tasks under the specified user. These p
 3 Check for any existing running speed-cam.py and/or webserver.py processed and stop and/or kill
   Easiest way is to run menubox.sh and select top menu picks and stop speed-cam.py and webserver.py
 
-4 The run.sh bash script manages supervisorctl processes for speed-cam.py and webserver.py per the appropriate conf files in the supervisor folder.
+4 Install supervisor service symlinks
 
-NOTE: If you have a non default speed-camera install eg not in /home/pi/speed-camera running under pi user then edit the appropriate conf file settings in the supervisor folder.
+NOTE: If you have a non default speed-camera install eg not in /home/pi/speed-camera running under pi user then edit the appropriate conf file settings in the supervisor folder per. 
+
+    nano ~/speed-camera/supervisor/speed-cam.conf
+    nano ~/speed-camera/supervisor/speed-web.conf
+
+Modify the user= and/or directory= entries as required.
+Initialize the supervisorctl service for speed-cam.py and webserver.py per
+
+    ./run.sh install
+
+This will create symbolic links from the ~/speed-camera/supervisor folder files to /etc/supervisor/conf.d folder.
+
+5 Reboot
+
+6 The run.sh bash script manages supervisorctl processes for speed-cam.py and webserver.py per the appropriate conf files in the supervisor folder.
 
 For run.sh help run
 
@@ -42,16 +56,12 @@ Example:  ./run.sh status
 
 ````
 
-You must initialize the supervisorctl service for speed-cam.py and webserver.py per
 
-    ./run.sh install
-
-This will create symbolic links from the supervisor folder files to /etc/supervisor/conf.d folder.
-
-Start supervisor background services for speed-cam.py and webserver.py per
+Example: Manually Start supervisor background services for speed-cam.py and webserver.py per
 
     ./run.sh start
     ./run.sh status
+    ./run.sh stop
 
 Default location for log files is in /var/log.  To view file see examples below.
 
