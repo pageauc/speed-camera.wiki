@@ -59,16 +59,18 @@ Example:  ./run.sh status
 
 Example: Manually Start supervisor background services for speed-cam.py and webserver.py per
 
+    ./run.sh stop
     ./run.sh start
     ./run.sh status
     ./run.sh stop
 
-Default location for log files is in /var/log.  To view file see examples below.
+Default location for log files is in /var/log.  To view log files see examples below.
 
     tail /var/log/speed-cam.log
     cat /var/log/speed-cam.log
     more /var/log/speed-cam.log
 
+    tail /var/log/speed-web.log
 
 
 
