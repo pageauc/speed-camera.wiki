@@ -32,13 +32,13 @@ in the same folder as speed-cam.py  eg speed-cam.csv This file is used for gener
 ## How to Manage Plugins
 To accommodate different speed camera requirements there are plugin files.  The default setting uses the picam480.py
 
-* [picam240](https://github.com/pageauc/rpi-speed-camera/blob/master/plugins/picam240.py)  - This takes 240p SD standard definition video stream and 320x240 speed images that is best choice for single core RPI (Use this with 320x240 resolution web cam's). Files are stored in media/images in subfolders by max files.
-* [picam480 and webcam480](https://github.com/pageauc/rpi-speed-camera/blob/master/plugins/picam480.py) ***default*** - This takes 480p SD standard definition video stream and 640x480 speed images that is best with a single core RPI (Use this with 640x480 resolution web cam's) Files are stored in media/images in subfolders by max files.
-* [picam720 and webcam720](https://github.com/pageauc/rpi-speed-camera/blob/master/plugins/picam720.py)  - This takes a 720p HD high definition video stream and 1280x720 speed images that works best with a quad core RPI
-* [picam1080](https://github.com/pageauc/rpi-speed-camera/blob/master/plugins/picam1080.py) ***Experimental*** - This takes a 1080p HD video stream and 1920x1080 speed images that works best with a quad core RPI.  Note performance will not be the best. Files are stored in media/images in subfolders by max files.
-* [secpicam480 and secwebcam480](https://github.com/pageauc/speed-camera/blob/master/plugins/secpicam480.py) - ***Security Camera Plugins*** This takes 480p SD standard definition video stream and 640x480 speed images designed for security camera usage that is best with a single core RPI (Use this with 640x480 resolution web cam's). This puts files in media/security and recent in media/recent/security with No Sub Folders.  There is an rclone-security-sync-recent.sh that will sync files to a remote storage drive. ***NOTE:*** No Calibration is required since this feature is using motion tracking and not utilizing speed data.
+* [picam240](https://github.com/pageauc/speed-camera/blob/master/source/plugins/picam240.py)  - This takes 240p SD standard definition video stream and 320x240 speed images that is best choice for single core RPI (Use this with 320x240 resolution web cam's). Files are stored in media/images in subfolders by max files.
+* [picam480 and webcam480](https://github.com/pageauc/speed-camera/blob/master/source/plugins/picam480.py) ***default*** - This takes 480p SD standard definition video stream and 640x480 speed images that is best with a single core RPI (Use this with 640x480 resolution web cam's) Files are stored in media/images in subfolders by max files.
+* [picam720 and webcam720](https://github.com/pageauc/speed-camera/blob/master/source/plugins/picam720.py)  - This takes a 720p HD high definition video stream and 1280x720 speed images that works best with a quad core RPI
+* [picam1080](https://github.com/pageauc/speed-camera/blob/master/source/plugins/picam1080.py) ***Experimental*** - This takes a 1080p HD video stream and 1920x1080 speed images that works best with a quad core RPI.  Note performance will not be the best. Files are stored in media/images in subfolders by max files.
+* [secpicam480 and secwebcam480](https://github.com/pageauc/speed-camera/blob/master/source/plugins/secpicam480.py) - ***Security Camera Plugins*** This takes 480p SD standard definition video stream and 640x480 speed images designed for security camera usage that is best with a single core RPI (Use this with 640x480 resolution web cam's). This puts files in media/security and recent in media/recent/security with No Sub Folders.  There is an rclone-security-sync-recent.sh that will sync files to a remote storage drive. ***NOTE:*** No Calibration is required since this feature is using motion tracking and not utilizing speed data.
 
-To change or disable a plugin edit [***config.py***](https://github.com/pageauc/speed-camera/blob/master/config.py)
+To change or disable a plugin edit [***config.py***](https://github.com/pageauc/speed-camera/blob/master/source/config.py)
 using ***menubox.sh*** SETTINGS menu or nano file directly to change settings below as required.
 
     # Plugins overlay the config.py variable settings
@@ -53,4 +53,4 @@ If a plugin file does not have a variable you want to manage for the plugin, the
 You can create your own plugin or edit an existing one.    
 ***IMPORTANT:*** Do NOT delete the ___***init***___.***py*** file since it is required for plugins to be imported.
 
-[How to Calibrate](https://github.com/pageauc/rpi-speed-camera/wiki/Calibrate-Camera-for-Distance)
+[How to Calibrate](https://github.com/pageauc/speed-camera/wiki/Calibrate-Camera-for-Distance)
