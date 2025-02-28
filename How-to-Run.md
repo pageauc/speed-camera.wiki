@@ -29,7 +29,7 @@ IMPORTANT: Make sure no other instances of speed-cam.py and/or webserver.py are 
 Also eg python3 speed-cam.py  
 
 4. ./speed-cam.sh or ./speed-web.sh will start, stop, status programs as background tasks so you can exit ssh or terminal session
-and continue running in background. see [supervisor Readme.md](https://raw.github.com/pageauc/speed-camera/master/source/supervisor/Readme.md)
+and continue running in background. For Details See [supervisor Readme.md](https://raw.github.com/pageauc/speed-camera/master/source/supervisor/Readme.md)
 
  
 To run speed-cam.py as a background task or on boot from /etc/rc.local then
