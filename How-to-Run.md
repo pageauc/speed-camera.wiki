@@ -25,11 +25,11 @@ IMPORTANT: Make sure no other instances of speed-cam.py and/or webserver.py are 
 
 2. [./menubox.sh](https://github.com/pageauc/speed-camera/wiki/How-to-Run#admin-with-menuboxsh) is a whiptail menu system that has menu picks to stop, start and display status
 
-3. ./speed-cam.py or ./websever.py runs scripts directly from command line. Useful for debugging. 
+3. ./speed-cam.py or ./speed-web.py runs scripts directly from command line. Useful for debugging. 
 Also eg python3 speed-cam.py  
 
 4. ./speed-cam.sh or ./speed-web.sh will start, stop, status programs as background tasks so you can exit ssh or terminal session
-and continue running in background
+and continue running in background. see [supervisor Readme.md](https://raw.github.com/pageauc/speed-camera/master/supervisor/Readme.md)
 
  
 To run speed-cam.py as a background task or on boot from /etc/rc.local then
@@ -69,4 +69,4 @@ From 9 Advanced Options select AA GL Driver then enable driver and reboot
 
 
 
-[How to Change Settings](https://github.com/pageauc/rpi-speed-camera/wiki/Admin-and-Settings) 
+[How to Change Settings](https://github.com/pageauc/speed-camera/wiki/Admin-and-Settings) 
