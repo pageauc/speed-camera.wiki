@@ -17,7 +17,7 @@ Edit config.py and verify variable verbose = True
 ## How to Run 
 
 There are several ways to start speed-cam.py and/or webserver.py
-1. [./run.sh](https://github.com/pageauc/speed-camera/wiki/How-to-use-run.sh) can run speed-cam.py and websever.py  as background tasks using supervisorctrl service. This will attempt autostart if running.
+1. [./speed-cam.sh](https://github.com/pageauc/speed-camera/wiki/How-to-use-run.sh) can run speed-cam.py and websever.py  as background tasks using supervisorctrl service. This will attempt autostart if running.
 Logs are sent to /var/log/ 
 ./run.sh install creates symbolic links from ~/speed-cam/supervisor to /etc/supervisor/conf.d folder. This is required to initialize supervisorctl.    
 IMPORTANT: Make sure no other instances of speed-cam.py and/or webserver.py are running.  Disable any cron jobs or other boot startup processes.
@@ -28,7 +28,7 @@ IMPORTANT: Make sure no other instances of speed-cam.py and/or webserver.py are 
 3. ./speed-cam.py or ./websever.py runs scripts directly from command line. Useful for debugging. 
 Also eg python3 speed-cam.py  
 
-4. ./speed-cam.sh or ./webserver.sh will start, stop, status programs as background tasks so you can exit ssh or terminal session
+4. ./speed-cam.sh or ./speed-web.sh will start, stop, status programs as background tasks so you can exit ssh or terminal session
 and continue running in background
 
  
