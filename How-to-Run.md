@@ -7,7 +7,6 @@ If you do not wish to see speed camera verbose tracking data you can run [menubo
 
     cd ~/speed-camera
     ./menubox.sh
-
 ## How to Run and view verbose log messages
 Edit config.py and verify variable VERBOSE = True
 
