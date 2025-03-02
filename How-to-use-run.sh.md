@@ -1,3 +1,7 @@
+## Notice
+run.sh has been removed in the latest speed-camera release. It has been replaced by speed-cam.sh and speed-web.sh.
+For details see https://github.com/pageauc/speed-camera/tree/master/source/supervisor
+
 ## Introduction
 
 run.sh uses supervisorctl service to start, stop, status, Etc speed-cam.py and webserver.py per the configuration files in the supervisor folder.
