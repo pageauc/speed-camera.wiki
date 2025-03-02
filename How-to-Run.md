@@ -25,7 +25,6 @@ If running in background under supervisorctl you can view tail of logs per
     ./speed-web.sh log
 
 ## How to Run 
-
 There are several ways to start speed-cam.py and/or speed-web.py
 1. [./speed-cam.sh](https://github.com/pageauc/speed-camera/wiki/How-to-use-run.sh) can run speed-cam.py and speed-web.py  as background tasks using supervisorctrl service. This will attempt autostart if running.
 Logs are sent to /var/log/ 
@@ -54,5 +53,4 @@ Then add line below before the exit line then ctrl-x y to save and reboot to tes
 
     /home/pi/speed-camera/speed-cam.sh status
    
-
 [How to Change Settings](https://github.com/pageauc/speed-camera/wiki/Admin-and-Settings) 
