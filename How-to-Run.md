@@ -26,8 +26,7 @@ If running in background under supervisorctl you can view tail of logs per
 
 ## How to Run 
 There are several ways to start speed-cam.py and/or speed-web.py
-1. [./speed-cam.sh](https://github.com/pageauc/speed-camera/wiki/How-to-use-run.sh) can run speed-cam.py and speed-web.py  as background tasks using supervisorctrl service. This will attempt autostart if running.
-Logs are sent to /var/log/ 
+1. [./speed-cam.sh start]( https://github.com/pageauc/speed-camera/tree/master/source/supervisor) can run speed-cam.py and speed-web.sh for speed-web.py as background tasks using supervisorctrl service. 
 ***./speed-cam.sh install*** and ***./speed-web.sh install*** create symbolic links from ~/speed-cam/supervisor to /etc/supervisor/conf.d folder. This is required to initialize supervisorctl.    
 IMPORTANT: Make sure no other instances of speed-cam.py and/or speed-web.py are running.  Disable any cron jobs or other boot startup processes.
  For details see link above.
